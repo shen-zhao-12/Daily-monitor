@@ -2,7 +2,7 @@
  "id": "2026-11-29-zaobao",
  "title": "线口监测早报 · 2026年11月29日(周日)",
  "shift": "早报",
- "date": "2026-11-29 00:06",
+ "date": "2026-11-29 00:47",
  "docx": "../briefings/线口监测早报-2026-11-29.docx",
  "sections": {
   "AI/大模型": [
@@ -108,7 +108,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜概念股合计A股市值达1.84万亿元，机构资金加仓16股",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0ec11d4201b4d8beafab95fe31&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261128A09F0O00&c=5042929532206247201&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b6c90c48579c5419b85b26c206&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261128A09F0O00&c=5042929532206247201&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 14:08",
     "summary": "",
@@ -118,19 +118,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "多家企业发布AI眼镜新品 机构资金加仓16只概念股",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0ec11d4201b4d8beafab95fe31&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107577131_115433&c=17955594069939965537&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "11-28 12:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "AI新消费赛道密集上新！机构资金加仓16股",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0ec11d4201b4d8beafab95fe31&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611283942352767.html&c=17647569755364038072&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b6c90c48579c5419b85b26c206&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611283942352767.html&c=17647569755364038072&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 12:11",
     "summary": "",
@@ -141,7 +130,7 @@
    {
     "beat": "AI/大模型",
     "title": "“百镜大战”打了一年，AI眼镜厂商开始做减法",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0ec11d4201b4d8beafab95fe31&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-28%2fdoc-inkahvky7285932.shtml&c=16549010969778159766&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b6c90c48579c5419b85b26c206&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-28%2fdoc-inkahvky7285932.shtml&c=16549010969778159766&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 11:48",
     "summary": "",
@@ -152,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "证明黎曼猜想之后，Anthropic未发布AI模型强到令人恐惧",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0de3c7473fb1e45cd987828357&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34556477&c=8404410455021319950&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b48a45493d9baa3e1c129d3d42&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34556477&c=8404410455021319950&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 09:13",
     "summary": "",
@@ -163,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "14.9克无屏无摄像头 AI眼镜先说服近视用户换眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0ec11d4201b4d8beafab95fe31&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107378507_362225&c=12473756080358249738&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b6c90c48579c5419b85b26c206&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107378507_362225&c=12473756080358249738&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 00:20",
     "summary": "",
@@ -174,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "我国发布 地球大模型引擎SUICEV0.1版",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0de3c7473fb1e45cd987828357&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E6%2588%2591%25E5%259B%25BD%25E5%258F%2591%25E5%25B8%2583-%25E5%259C%25B0%25E7%2590%2583%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25BC%2595%25E6%2593%258Esuicev01%25E7%2589%2588%2far-AA2ionJl&c=9966222783762620680&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b48a45493d9baa3e1c129d3d42&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E6%2588%2591%25E5%259B%25BD%25E5%258F%2591%25E5%25B8%2583-%25E5%259C%25B0%25E7%2590%2583%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25BC%2595%25E6%2593%258Esuicev01%25E7%2589%2588%2far-AA2ionJl&c=9966222783762620680&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-27 20:47",
     "summary": "",
@@ -185,9 +174,20 @@
    {
     "beat": "AI/大模型",
     "title": "心眸科技郭于晨：AI眼镜行业正在“价值回归”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0ec11d4201b4d8beafab95fe31&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261127A0EUBR00&c=5767069741008206389&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b6c90c48579c5419b85b26c206&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261127A0EUBR00&c=5767069741008206389&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-27 19:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜退货率最高70%：让用户摘下来的，可能不只是重量",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b6c90c48579c5419b85b26c206&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107257486_122572770&c=1176049096316422347&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-27 17:28",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -207,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "视频丨首个农耕文明领域大模型“天稷”发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0de3c7473fb1e45cd987828357&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8yO9zWL1mob&c=4464129887005186438&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b48a45493d9baa3e1c129d3d42&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8yO9zWL1mob&c=4464129887005186438&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-27 09:43",
     "summary": "",
@@ -229,7 +229,7 @@
    {
     "beat": "AI/大模型",
     "title": "从尝鲜到实用：AI眼镜的2026，补贴推了一把，功能决定下半场",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0afc0ec11d4201b4d8beafab95fe31&url=https%3a%2f%2fnews.cheaa.com%2f2026%2f1127%2f662095.shtml&c=7337795585393525113&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b05b6c90c48579c5419b85b26c206&url=https%3a%2f%2fnews.cheaa.com%2f2026%2f1127%2f662095.shtml&c=7337795585393525113&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-27 08:17",
     "summary": "",
@@ -352,7 +352,7 @@
    "IT之家(60)",
    "GameLook(6)",
    "HackerNews(2)",
-   "Bing新闻(12)"
+   "Bing新闻(11)"
   ],
   "fail": [
    "36氪(no entries)"
