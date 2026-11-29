@@ -1,0 +1,286 @@
+{
+ "id": "2026-11-30-zaobao",
+ "title": "线口监测早报 · 2026年11月30日(周一)",
+ "shift": "早报",
+ "date": "2026-11-30 00:10",
+ "docx": "../briefings/线口监测早报-2026-11-30.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+    "url": "https://www.ithome.com/1/034/243.htm",
+    "source": "IT之家",
+    "time": "11-29 23:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
+    "url": "https://www.ithome.com/1/034/228.htm",
+    "source": "IT之家",
+    "time": "11-29 22:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "闪鳞 11.3L 小机箱 S400AIR 在售：兼容 BKB 与标准 ITX 主板，349 元起",
+    "url": "https://www.ithome.com/1/034/226.htm",
+    "source": "IT之家",
+    "time": "11-29 21:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
+    "url": "https://www.ithome.com/1/034/218.htm",
+    "source": "IT之家",
+    "time": "11-29 20:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
+    "url": "https://www.ithome.com/1/034/215.htm",
+    "source": "IT之家",
+    "time": "11-29 20:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "VAIO 更新 S13 和 Pro PG 笔记本：英特尔 Wildcat Lake 平台、重量不到 1kg",
+    "url": "https://www.ithome.com/1/034/162.htm",
+    "source": "IT之家",
+    "time": "11-29 17:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+    "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "source": "Hacker News",
+    "time": "11-29 16:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "source": "Hacker News",
+    "time": "11-29 16:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+    "url": "https://www.ithome.com/1/034/152.htm",
+    "source": "IT之家",
+    "time": "11-29 16:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+    "url": "https://www.ithome.com/1/034/150.htm",
+    "source": "IT之家",
+    "time": "11-29 16:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "2026年智能眼镜对比实测：从VR到AR，为什么我最终选了夸克AI显示眼镜S1？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c4e75ff064ec8a2f00df7d3fd1b89&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107960734_122645258&c=11117250018618649678&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-29 15:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "source": "Hacker News",
+    "time": "11-29 04:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "语音优先AI眼镜在2026年：当摄像头与显示屏超出所需",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c4e75ff064ec8a2f00df7d3fd1b89&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107737825_447547&c=14928942348117398898&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-29 00:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“百镜大战”打了一年，AI眼镜厂商开始做减法",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c4e75ff064ec8a2f00df7d3fd1b89&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-28%2fdoc-inkahvky7285932.shtml&c=16549010969778159766&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-28 11:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "证明黎曼猜想之后，Anthropic未发布AI模型强到令人恐惧",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c4e73e5ac48a496e71b8e0d7eeeb6&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34556477&c=8404410455021319950&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-28 09:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+    "url": "https://www.ithome.com/1/034/205.htm",
+    "source": "IT之家",
+    "time": "11-29 19:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+    "url": "https://www.ithome.com/1/034/200.htm",
+    "source": "IT之家",
+    "time": "11-29 19:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
+    "url": "https://www.ithome.com/1/034/213.htm",
+    "source": "IT之家",
+    "time": "11-29 20:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "优步收购德国外卖巨头 Delivery Hero 要约获 87.13% 股本支持，交易预计 2027 年下半年完成",
+    "url": "https://www.ithome.com/1/034/217.htm",
+    "source": "IT之家",
+    "time": "11-29 20:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "网易《逆水寒》手游藏品被全球最大计算机博物馆永久收藏",
+    "url": "https://www.ithome.com/1/034/212.htm",
+    "source": "IT之家",
+    "time": "11-29 20:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《影之刃零》游戏更新：降低内存占用、优化战斗自动锁定逻辑，修复大量错误",
+    "url": "https://www.ithome.com/1/034/170.htm",
+    "source": "IT之家",
+    "time": "11-29 17:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《三位一体》系列游戏 Steam 平台 1 折特卖，《三位一体 1》国区仅 4.8 元",
+    "url": "https://www.ithome.com/1/034/141.htm",
+    "source": "IT之家",
+    "time": "11-29 15:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费",
+    "url": "https://www.ithome.com/1/034/159.htm",
+    "source": "IT之家",
+    "time": "11-29 16:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(0)",
+   "HackerNews(5)",
+   "Bing新闻(4)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
