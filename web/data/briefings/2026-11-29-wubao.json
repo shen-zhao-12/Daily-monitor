@@ -2,10 +2,43 @@
  "id": "2026-11-29-wubao",
  "title": "线口监测午报 · 2026年11月29日(周日)",
  "shift": "午报",
- "date": "2026-11-29 15:34",
+ "date": "2026-11-29 16:48",
  "docx": "../briefings/线口监测午报-2026-11-29.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+    "url": "https://www.ithome.com/1/034/152.htm",
+    "source": "IT之家",
+    "time": "11-29 16:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+    "url": "https://www.ithome.com/1/034/150.htm",
+    "source": "IT之家",
+    "time": "11-29 16:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+    "url": "https://www.ithome.com/1/034/132.htm",
+    "source": "IT之家",
+    "time": "11-29 15:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
@@ -63,61 +96,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
-    "url": "https://www.ithome.com/1/034/049.htm",
-    "source": "IT之家",
-    "time": "11-29 08:38",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
-    "url": "https://www.ithome.com/1/034/041.htm",
-    "source": "IT之家",
-    "time": "11-29 07:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
-    "url": "https://www.ithome.com/1/034/039.htm",
-    "source": "IT之家",
-    "time": "11-29 07:50",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
-    "url": "https://www.ithome.com/1/034/038.htm",
-    "source": "IT之家",
-    "time": "11-29 07:46",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
-    "url": "https://www.ithome.com/1/034/036.htm",
-    "source": "IT之家",
-    "time": "11-29 07:35",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Gmail \"Send as\" ends January 2027",
     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
     "source": "Hacker News",
@@ -129,8 +107,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "2026年智能眼镜对比实测：从VR到AR，为什么我最终选了夸克AI显示眼镜S1？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0be70284a74f2e90d1106c8f5d7bb6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107960734_122645258&c=11117250018618649678&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-29 01:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "AI眼镜概念股合计A股市值达1.84万亿元，机构资金加仓16股",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd590a1bc473292f3394b0b39aa4d&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261128A09F0O00&c=5042929532206247201&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0be70284a74f2e90d1106c8f5d7bb6&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261128A09F0O00&c=5042929532206247201&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 14:08",
     "summary": "",
@@ -141,7 +130,7 @@
    {
     "beat": "AI/大模型",
     "title": "“百镜大战”打了一年，AI眼镜厂商开始做减法",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd590a1bc473292f3394b0b39aa4d&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-28%2fdoc-inkahvky7285932.shtml&c=16549010969778159766&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0be70284a74f2e90d1106c8f5d7bb6&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-28%2fdoc-inkahvky7285932.shtml&c=16549010969778159766&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 11:48",
     "summary": "",
@@ -152,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "证明黎曼猜想之后，Anthropic未发布AI模型强到令人恐惧",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd58f76454e74be86a12949ee92ed&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34556477&c=8404410455021319950&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0be700a361425da63ae0d1e0d12d6a&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34556477&c=8404410455021319950&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-28 09:13",
     "summary": "",
@@ -162,19 +151,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "14.9克无屏无摄像头 AI眼镜先说服近视用户换眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd590a1bc473292f3394b0b39aa4d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107378507_362225&c=12473756080358249738&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "11-28 00:20",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "地球大模型引擎SUICE V0.1发布！2026年自然语言查卫星成真",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd58f76454e74be86a12949ee92ed&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107371764_122066679&c=10299220560087899046&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0be700a361425da63ae0d1e0d12d6a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107371764_122066679&c=10299220560087899046&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-27 23:40",
     "summary": "",
@@ -185,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "心眸科技郭于晨：AI眼镜行业正在“价值回归”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd590a1bc473292f3394b0b39aa4d&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261127A0EUBR00&c=5767069741008206389&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0be70284a74f2e90d1106c8f5d7bb6&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261127A0EUBR00&c=5767069741008206389&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-27 19:29",
     "summary": "",
@@ -196,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜退货率最高70%：让用户摘下来的，可能不只是重量",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd590a1bc473292f3394b0b39aa4d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107257486_122572770&c=1176049096316422347&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0be70284a74f2e90d1106c8f5d7bb6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107257486_122572770&c=1176049096316422347&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-27 17:28",
     "summary": "",
@@ -208,7 +186,18 @@
   "机器人/AI硬件": [
    {
     "beat": "机器人/AI硬件",
-    "title": "优必选发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”",
+    "title": "Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停",
+    "url": "https://www.ithome.com/1/034/131.htm",
+    "source": "IT之家",
+    "time": "11-29 15:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%",
     "url": "https://www.ithome.com/1/034/100.htm",
     "source": "IT之家",
     "time": "11-29 14:53",
@@ -227,57 +216,44 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
-    "url": "https://www.ithome.com/1/034/056.htm",
-    "source": "IT之家",
-    "time": "11-29 09:23",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
-    "url": "https://www.ithome.com/1/034/034.htm",
-    "source": "IT之家",
-    "time": "11-29 07:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [
-   {
-    "beat": "无人驾驶/低空/智慧出行",
-    "title": "华为乾崑智驾生活圈官宣将支持全国 40 万个停车场便捷缴费，预计今年年底实现",
-    "url": "https://www.ithome.com/1/034/055.htm",
-    "source": "IT之家",
-    "time": "11-29 09:22",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
-  "电商/直播/即时零售": [
-   {
-    "beat": "电商/直播/即时零售",
-    "title": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏",
-    "url": "https://www.ithome.com/1/034/040.htm",
-    "source": "IT之家",
-    "time": "11-29 07:52",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《三位一体》系列游戏 Steam 平台 1 折特卖，《三位一体 1》国区仅 4.8 元",
+    "url": "https://www.ithome.com/1/034/141.htm",
+    "source": "IT之家",
+    "time": "11-29 15:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Keychron 渴创推出 G6HE 光磁微动电竞鼠标，499 元起",
+    "url": "https://www.ithome.com/1/034/139.htm",
+    "source": "IT之家",
+    "time": "11-29 15:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Netflix《刺客信条》真人剧集导演承诺：作品将忠于游戏原作世界观",
+    "url": "https://www.ithome.com/1/034/129.htm",
+    "source": "IT之家",
+    "time": "11-29 15:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "《恶意不息》游戏 12 月 17 日开启公开测试，提供 24 种职业 +384 种特质",
@@ -323,19 +299,7 @@
     "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": [
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
-    "url": "https://www.ithome.com/1/034/043.htm",
-    "source": "IT之家",
-    "time": "11-29 08:02",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ]
+  "消费/以旧换新/新餐饮": []
  },
  "flash": [],
  "stats": {
