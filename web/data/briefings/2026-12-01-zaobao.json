@@ -2,7 +2,7 @@
  "id": "2026-12-01-zaobao",
  "title": "线口监测早报 · 2026年12月01日(周二)",
  "shift": "早报",
- "date": "2026-12-01 04:08",
+ "date": "2026-12-01 05:15",
  "docx": "../briefings/线口监测早报-2026-12-01.docx",
  "sections": {
   "AI/大模型": [
@@ -130,7 +130,7 @@
    {
     "beat": "AI/大模型",
     "title": "2026世界市长对话·乌鲁木齐：讯飞AI眼镜获多国嘉宾关注，跨语言交流更自然",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dd7df99e343ee8a606a6438d75ff0&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261130A0E9ET00&c=13670548170381523705&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0de78e68bf475b916d024e3582ea77&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261130A0E9ET00&c=13670548170381523705&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-30 18:56",
     "summary": "",
@@ -203,6 +203,17 @@
     "grade": "C",
     "local": false,
     "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国农科院发布国内首款蔬菜智能育种专业大模型“智远” |今日 AI 与智能体行业动态",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0de78d4a864dd5a661e2b673307ce5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108258690_585328&c=17448209596203213623&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-30 11:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
    }
   ],
   "机器人/AI硬件": [
@@ -248,17 +259,6 @@
     "url": "https://www.ithome.com/1/034/708.htm",
     "source": "IT之家",
     "time": "11-30 20:23",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "电商/直播/即时零售",
-    "title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
-    "url": "http://www.gamelook.com.cn/2026/11/607522/",
-    "source": "GameLook",
-    "time": "11-30 19:00",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -351,12 +351,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(6)",
-   "HackerNews(3)",
+   "HackerNews(6)",
    "Bing新闻(7)"
   ],
   "fail": [
-   "36氪(no entries)"
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
   ]
  }
 }
