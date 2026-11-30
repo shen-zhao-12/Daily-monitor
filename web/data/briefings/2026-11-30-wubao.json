@@ -2,10 +2,87 @@
  "id": "2026-11-30-wubao",
  "title": "线口监测午报 · 2026年11月30日(周一)",
  "shift": "午报",
- "date": "2026-11-30 16:31",
+ "date": "2026-11-30 17:53",
  "docx": "../briefings/线口监测午报-2026-11-30.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求",
+    "url": "https://www.ithome.com/1/034/585.htm",
+    "source": "IT之家",
+    "time": "11-30 17:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏",
+    "url": "https://www.ithome.com/1/034/583.htm",
+    "source": "IT之家",
+    "time": "11-30 17:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三星电子副总裁：全球 AI 基建规模远超预期，PCIe Gen6 固态硬盘加速量产",
+    "url": "https://www.ithome.com/1/034/579.htm",
+    "source": "IT之家",
+    "time": "11-30 17:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "日本人工智能独角兽 Sakana AI CEO 称基础模型为贬值最快资产，计划 2027 年推出 Sawara",
+    "url": "https://www.ithome.com/1/034/577.htm",
+    "source": "IT之家",
+    "time": "11-30 17:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布：手机交办、云端电脑执行",
+    "url": "https://www.ithome.com/1/034/569.htm",
+    "source": "IT之家",
+    "time": "11-30 16:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为音频九大黑科技公布：自研第三代音频 AI 芯片、星闪连接、射频天线技术等",
+    "url": "https://www.ithome.com/1/034/566.htm",
+    "source": "IT之家",
+    "time": "11-30 16:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三星成立直属 CTO 的健康 AI 研究小组，推动可穿戴设备创新",
+    "url": "https://www.ithome.com/1/034/564.htm",
+    "source": "IT之家",
+    "time": "11-30 16:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀杀入生图榜第 11",
@@ -85,10 +162,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "安森美携手长城电源，共同开发面向下一代 AI 数据中心的先进电源解决方案",
-    "url": "https://www.ithome.com/1/034/406.htm",
-    "source": "IT之家",
-    "time": "11-30 14:00",
+    "title": "爆卖240万套！这款“AI当内鬼”的游戏，竟然荣获“国家级大奖”？",
+    "url": "http://www.gamelook.com.cn/2026/11/607505/",
+    "source": "GameLook",
+    "time": "11-30 11:59",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -96,10 +173,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "AI 数据中心建到家门口，欧洲多地民众抗议",
-    "url": "https://www.ithome.com/1/034/396.htm",
-    "source": "IT之家",
-    "time": "11-30 13:04",
+    "title": "游戏大厂猛攻AI，PUBG开发商首曝开源AI大语言模型“Raon-1 Mini”",
+    "url": "http://www.gamelook.com.cn/2026/11/607497/",
+    "source": "GameLook",
+    "time": "11-30 11:18",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -108,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "小米AI眼镜2代或12月中旬上市 与小米18标准版同步发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34857def4e6199e744673d6e742c&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259C2%25E4%25BB%25A3%25E6%2588%259612%25E6%259C%2588%25E4%25B8%25AD%25E6%2597%25AC%25E4%25B8%258A%25E5%25B8%2582-%25E4%25B8%258E%25E5%25B0%258F%25E7%25B1%25B318%25E6%25A0%2587%25E5%2587%2586%25E7%2589%2588%25E5%2590%258C%25E6%25AD%25A5%25E5%258F%2591%25E5%25B8%2583%2far-AA2iw1g6&c=13430210371730754820&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d47aeff454b05b56ad04b90b01037&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259C2%25E4%25BB%25A3%25E6%2588%259612%25E6%259C%2588%25E4%25B8%25AD%25E6%2597%25AC%25E4%25B8%258A%25E5%25B8%2582-%25E4%25B8%258E%25E5%25B0%258F%25E7%25B1%25B318%25E6%25A0%2587%25E5%2587%2586%25E7%2589%2588%25E5%2590%258C%25E6%25AD%25A5%25E5%258F%2591%25E5%25B8%2583%2far-AA2iw1g6&c=13430210371730754820&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-30 03:53",
     "summary": "",
@@ -130,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "视觉处理AI SoC厂商酷芯微电子启动港股招股，2025年AR眼镜市场排名第二，预计12月8日上市",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34857def4e6199e744673d6e742c&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f%25E8%25A7%2586%25E8%25A7%2589%25E5%25A4%2584%25E7%2590%2586ai-soc%25E5%258E%2582%25E5%2595%2586%25E9%2585%25B7%25E8%258A%25AF%25E5%25BE%25AE%25E7%2594%25B5%25E5%25AD%2590%25E5%2590%25AF%25E5%258A%25A8%25E6%25B8%25AF%25E8%2582%25A1%25E6%258B%259B%25E8%2582%25A1-2025%25E5%25B9%25B4ar%25E7%259C%25BC%25E9%2595%259C%25E5%25B8%2582%25E5%259C%25BA%25E6%258E%2592%25E5%2590%258D%25E7%25AC%25AC%25E4%25BA%258C-%25E9%25A2%2584%25E8%25AE%25A112%25E6%259C%25888%25E6%2597%25A5%25E4%25B8%258A%25E5%25B8%2582%2far-AA2ivJ4O&c=6751498347906801442&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d47aeff454b05b56ad04b90b01037&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f%25E8%25A7%2586%25E8%25A7%2589%25E5%25A4%2584%25E7%2590%2586ai-soc%25E5%258E%2582%25E5%2595%2586%25E9%2585%25B7%25E8%258A%25AF%25E5%25BE%25AE%25E7%2594%25B5%25E5%25AD%2590%25E5%2590%25AF%25E5%258A%25A8%25E6%25B8%25AF%25E8%2582%25A1%25E6%258B%259B%25E8%2582%25A1-2025%25E5%25B9%25B4ar%25E7%259C%25BC%25E9%2595%259C%25E5%25B8%2582%25E5%259C%25BA%25E6%258E%2592%25E5%2590%258D%25E7%25AC%25AC%25E4%25BA%258C-%25E9%25A2%2584%25E8%25AE%25A112%25E6%259C%25888%25E6%2597%25A5%25E4%25B8%258A%25E5%25B8%2582%2far-AA2ivJ4O&c=6751498347906801442&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-30 02:09",
     "summary": "",
@@ -141,7 +218,7 @@
    {
     "beat": "AI/大模型",
     "title": "3TB统一显存池，国产FPGA另辟大模型推理新路径：雪湖科技发布O2异构一体机",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34830d41483aa9745ba5316f4708&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f3tb%25E7%25BB%259F%25E4%25B8%2580%25E6%2598%25BE%25E5%25AD%2598%25E6%25B1%25A0-%25E5%259B%25BD%25E4%25BA%25A7fpga%25E5%258F%25A6%25E8%25BE%259F%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%258E%25A8%25E7%2590%2586%25E6%2596%25B0%25E8%25B7%25AF%25E5%25BE%2584-%25E9%259B%25AA%25E6%25B9%2596%25E7%25A7%2591%25E6%258A%2580%25E5%258F%2591%25E5%25B8%2583o2%25E5%25BC%2582%25E6%259E%2584%25E4%25B8%2580%25E4%25BD%2593%25E6%259C%25BA%2far-AA2iv1Nc&c=11593531276625381177&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d47ac09904d91add27ffe438c3720&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f3tb%25E7%25BB%259F%25E4%25B8%2580%25E6%2598%25BE%25E5%25AD%2598%25E6%25B1%25A0-%25E5%259B%25BD%25E4%25BA%25A7fpga%25E5%258F%25A6%25E8%25BE%259F%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%258E%25A8%25E7%2590%2586%25E6%2596%25B0%25E8%25B7%25AF%25E5%25BE%2584-%25E9%259B%25AA%25E6%25B9%2596%25E7%25A7%2591%25E6%258A%2580%25E5%258F%2591%25E5%25B8%2583o2%25E5%25BC%2582%25E6%259E%2584%25E4%25B8%2580%25E4%25BD%2593%25E6%259C%25BA%2far-AA2iv1Nc&c=11593531276625381177&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-30 01:56",
     "summary": "",
@@ -163,72 +240,16 @@
    {
     "beat": "AI/大模型",
     "title": "集邦咨询：AR眼镜迈向规模化发展 AI生态整合与供应链革新驱动市场增长",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34857def4e6199e744673d6e742c&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261130A0AKAB00&c=1718211099361617982&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d47aeff454b05b56ad04b90b01037&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261130A0AKAB00&c=1718211099361617982&mkt=en-us",
     "source": "Bing新闻",
     "time": "11-30 00:31",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "一副AI眼镜背后有多强的产业链？深圳7家AI眼镜产业链集体登陆AIE电子展，创新力量集结！",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34857def4e6199e744673d6e742c&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108132048_121124378&c=7510880433899351062&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "11-30 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": true,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "DeepSeek刷新纪录！中国大模型周调用量是海外模型9倍",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34830d41483aa9745ba5316f4708&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108305855_114986&c=2725753065180535229&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "11-29 23:41",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "是美国的11.9倍！中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高，腾讯混元冲进前二",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34830d41483aa9745ba5316f4708&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108214106_115362&c=16193524981049737094&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "11-29 20:41",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "从泳池到法庭：全球联网AI眼镜限制潮如何重划隐私与算力边界",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d34857def4e6199e744673d6e742c&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108137704_128075&c=1850630916196643066&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "11-29 18:33",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
-  "机器人/AI硬件": [
-   {
-    "beat": "机器人/AI硬件",
-    "title": "奕境汽车官宣与宇树科技战略合作，消息称机器人将进店帮忙卖车",
-    "url": "https://www.ithome.com/1/034/397.htm",
-    "source": "IT之家",
-    "time": "11-30 13:13",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
+  "机器人/AI硬件": [],
   "无人驾驶/低空/智慧出行": [
    {
     "beat": "无人驾驶/低空/智慧出行",
@@ -236,17 +257,6 @@
     "url": "https://www.ithome.com/1/034/561.htm",
     "source": "IT之家",
     "time": "11-30 16:24",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "无人驾驶/低空/智慧出行",
-    "title": "香港网约车驾驶许可证即日起开放当地民众网上申请，不设发放数量上限",
-    "url": "https://www.ithome.com/1/034/411.htm",
-    "source": "IT之家",
-    "time": "11-30 14:14",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -267,6 +277,28 @@
    }
   ],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "摩尔线程完成腾讯混元 Hy4 模型训练适配",
+    "url": "https://www.ithome.com/1/034/582.htm",
+    "source": "IT之家",
+    "time": "11-30 17:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯 WorkBuddy：混元 Hy4 flash 限免延期至 12 月 31 日",
+    "url": "https://www.ithome.com/1/034/565.htm",
+    "source": "IT之家",
+    "time": "11-30 16:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "游戏改编电影《愤怒的小鸟 3》内地定档 12 月 31 日上映，中文版预告发布",
@@ -291,10 +323,10 @@
    },
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "网易 UU 远程官宣鸿蒙端内测开启，后续会陆续上线按键映射、终端等功能",
-    "url": "https://www.ithome.com/1/034/405.htm",
-    "source": "IT之家",
-    "time": "11-30 13:57",
+    "title": "一边挖小行星，一边碎钞，两款Steam趣味增量游戏杀出重围！",
+    "url": "http://www.gamelook.com.cn/2026/11/607446/",
+    "source": "GameLook",
+    "time": "11-30 10:17",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -302,51 +334,28 @@
    },
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "米哈游法务部：《原神》私服民事判决生效，适用惩罚性赔偿判赔私服制售者 230 万元",
-    "url": "https://www.ithome.com/1/034/402.htm",
-    "source": "IT之家",
-    "time": "11-30 13:40",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "卡普空《怪物猎人：荒野》任天堂 Switch 2 版本开启预载，游戏 12 月 4 日发售",
-    "url": "https://www.ithome.com/1/034/401.htm",
-    "source": "IT之家",
-    "time": "11-30 13:38",
+    "title": "从”裁缝铺”到”深空当铺”，海外华人独立游戏今年特别猛？",
+    "url": "http://www.gamelook.com.cn/2026/11/607407/",
+    "source": "GameLook",
+    "time": "11-30 08:34",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": [
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "仅比 7 代闲鱼二手贵千元：苹果 iPad mini 8 教育国补换新 3 重优惠后 3999 元起",
-    "url": "https://www.ithome.com/1/034/410.htm",
-    "source": "IT之家",
-    "time": "11-30 14:13",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ]
+  "消费/以旧换新/新餐饮": []
  },
  "flash": [],
  "stats": {
   "ok": [
    "IT之家(60)",
-   "HackerNews(3)",
-   "Bing新闻(8)"
+   "GameLook(5)",
+   "HackerNews(4)",
+   "Bing新闻(7)"
   ],
   "fail": [
-   "36氪(no entries)",
-   "GameLook(HTTP 502)"
+   "36氪(no entries)"
   ]
  }
 }
