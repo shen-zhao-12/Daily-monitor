@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-01-zaobao",
+ "title": "线口监测早报 · 2026年12月01日(周二)",
+ "shift": "早报",
+ "date": "2026-12-01 04:08",
+ "docx": "../briefings/线口监测早报-2026-12-01.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+    "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+    "source": "Hacker News",
+    "time": "12-01 02:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "可维修模块化手机 Fairphone 6+ 获 Android 17 系统更新，App 启动速度最高提升 38%",
+    "url": "https://www.ithome.com/1/034/728.htm",
+    "source": "IT之家",
+    "time": "11-30 22:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic CEO 阿莫迪呼吁加强前沿 AI 监管，宣称已推迟下一代模型预训练、提升安全性",
+    "url": "https://www.ithome.com/1/034/727.htm",
+    "source": "IT之家",
+    "time": "11-30 22:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri AI 回答",
+    "url": "https://www.ithome.com/1/034/726.htm",
+    "source": "IT之家",
+    "time": "11-30 22:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求",
+    "url": "https://www.ithome.com/1/034/724.htm",
+    "source": "IT之家",
+    "time": "11-30 22:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream",
+    "url": "https://www.ithome.com/1/034/718.htm",
+    "source": "IT之家",
+    "time": "11-30 21:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果推出 5 款（RED）特别版新品：含 AirPods Max 2、Apple Watch Series 12 等",
+    "url": "https://www.ithome.com/1/034/715.htm",
+    "source": "IT之家",
+    "time": "11-30 21:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
+    "url": "https://www.ithome.com/1/034/703.htm",
+    "source": "IT之家",
+    "time": "11-30 19:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
+    "url": "https://www.ithome.com/1/034/702.htm",
+    "source": "IT之家",
+    "time": "11-30 19:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称“AI 原生”",
+    "url": "https://www.ithome.com/1/034/691.htm",
+    "source": "IT之家",
+    "time": "11-30 19:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "7999 元：联想 ThinkBook 14 AI 办公本开启预约，酷睿 7 350 处理器",
+    "url": "https://www.ithome.com/1/034/661.htm",
+    "source": "IT之家",
+    "time": "11-30 18:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "2026世界市长对话·乌鲁木齐：讯飞AI眼镜获多国嘉宾关注，跨语言交流更自然",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dd7df99e343ee8a606a6438d75ff0&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261130A0E9ET00&c=13670548170381523705&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-30 18:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "理想 AI 眼镜 Livis 11 月 OTA 升级：新增自适应音量、录音标记功能",
+    "url": "https://www.ithome.com/1/034/659.htm",
+    "source": "IT之家",
+    "time": "11-30 18:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？",
+    "url": "https://www.ithome.com/1/034/651.htm",
+    "source": "IT之家",
+    "time": "11-30 18:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私",
+    "url": "https://www.ithome.com/1/034/635.htm",
+    "source": "IT之家",
+    "time": "11-30 17:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限",
+    "url": "https://www.ithome.com/1/034/599.htm",
+    "source": "IT之家",
+    "time": "11-30 17:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求",
+    "url": "https://www.ithome.com/1/034/585.htm",
+    "source": "IT之家",
+    "time": "11-30 17:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏",
+    "url": "https://www.ithome.com/1/034/583.htm",
+    "source": "IT之家",
+    "time": "11-30 17:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网",
+    "url": "https://www.ithome.com/1/034/730.htm",
+    "source": "IT之家",
+    "time": "11-30 23:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施",
+    "url": "https://www.ithome.com/1/034/714.htm",
+    "source": "IT之家",
+    "time": "11-30 21:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则",
+    "url": "https://www.ithome.com/1/034/712.htm",
+    "source": "IT之家",
+    "time": "11-30 20:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "市场监管总局：17.7 万名外卖骑手加入食品安全监督员队伍",
+    "url": "https://www.ithome.com/1/034/708.htm",
+    "source": "IT之家",
+    "time": "11-30 20:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
+    "url": "http://www.gamelook.com.cn/2026/11/607522/",
+    "source": "GameLook",
+    "time": "11-30 19:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
+    "url": "https://www.ithome.com/1/034/731.htm",
+    "source": "IT之家",
+    "time": "11-30 23:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏《影之刃零》上线整一个月：制作人梁其伟发文致谢，新的玩法正在研发中",
+    "url": "https://www.ithome.com/1/034/710.htm",
+    "source": "IT之家",
+    "time": "11-30 20:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "205 款游戏获批，国家新闻出版署公布 11 月国产网络游戏审批名单",
+    "url": "https://www.ithome.com/1/034/709.htm",
+    "source": "IT之家",
+    "time": "11-30 20:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug",
+    "url": "https://www.ithome.com/1/034/701.htm",
+    "source": "IT之家",
+    "time": "11-30 19:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "达尔优 AE5 抓握电竞鼠标开售：重约 55g，到手价 299 元起",
+    "url": "https://www.ithome.com/1/034/697.htm",
+    "source": "IT之家",
+    "time": "11-30 19:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "摩尔线程完成腾讯混元 Hy4 模型训练适配",
+    "url": "https://www.ithome.com/1/034/582.htm",
+    "source": "IT之家",
+    "time": "11-30 17:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "忆联推出消费级 QLC M.2 固态硬盘 AE631，提供 10GB/s 顺序性能",
+    "url": "https://www.ithome.com/1/034/662.htm",
+    "source": "IT之家",
+    "time": "11-30 19:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(6)",
+   "HackerNews(3)",
+   "Bing新闻(7)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
