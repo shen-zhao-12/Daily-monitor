@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-02-zaobao",
+ "title": "线口监测早报 · 2026年12月02日(周三)",
+ "shift": "早报",
+ "date": "2026-12-02 00:10",
+ "docx": "../briefings/线口监测早报-2026-12-02.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
+    "url": "https://www.ithome.com/1/035/348.htm",
+    "source": "IT之家",
+    "time": "12-01 22:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性",
+    "url": "https://www.ithome.com/1/035/345.htm",
+    "source": "IT之家",
+    "time": "12-01 22:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Nothing 详解 Ear (note) 耳机配套应用程序 Essential：支持 AI 转录与 MCP 连接器",
+    "url": "https://www.ithome.com/1/035/342.htm",
+    "source": "IT之家",
+    "time": "12-01 22:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为 HarmonyOS 7 系统 AI 快捷栏折叠屏、平板适配效果抢先看，默认位于桌面底部区域右侧",
+    "url": "https://www.ithome.com/1/035/336.htm",
+    "source": "IT之家",
+    "time": "12-01 21:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OceanBase 首轮融资将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
+    "url": "https://www.ithome.com/1/035/320.htm",
+    "source": "IT之家",
+    "time": "12-01 20:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯光子推出 AI 互动影游 App“造化工坊”：打通 PC 创作 + 移动游玩，已上线 661 款作品",
+    "url": "https://www.ithome.com/1/035/315.htm",
+    "source": "IT之家",
+    "time": "12-01 20:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
+    "url": "https://www.ithome.com/1/035/314.htm",
+    "source": "IT之家",
+    "time": "12-01 20:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "source": "Hacker News",
+    "time": "12-01 20:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
+    "url": "https://www.ithome.com/1/035/296.htm",
+    "source": "IT之家",
+    "time": "12-01 19:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "英伟达 Cerebras 牵手，共推异构 AI 推理算力组合",
+    "url": "https://www.ithome.com/1/035/216.htm",
+    "source": "IT之家",
+    "time": "12-01 18:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大的没来老的复活了 DeepSeek官网闹乌龙：V3.2大模型又发布一次",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ef17deef041b7871749790fd494ea&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E8%25BD%25AF%25E4%25BB%25B6%2f%25E5%25A4%25A7%25E7%259A%2584%25E6%25B2%25A1%25E6%259D%25A5%25E8%2580%2581%25E7%259A%2584%25E5%25A4%258D%25E6%25B4%25BB%25E4%25BA%2586-deepseek%25E5%25AE%2598%25E7%25BD%2591%25E9%2597%25B9%25E4%25B9%258C%25E9%25BE%2599-v3-2%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2588%25E5%258F%2591%25E5%25B8%2583%25E4%25B8%2580%25E6%25AC%25A1%2far-AA2iCCCH&c=13721378890856292636&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-01 12:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "仅8%认可AI，中国游戏圈为何不见“反AI浪潮”？",
+    "url": "http://www.gamelook.com.cn/2026/12/607594/",
+    "source": "GameLook",
+    "time": "12-01 11:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "source": "Hacker News",
+    "time": "12-01 11:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大模型是怎样炼成的？—— 中国电信直播国产万卡大模型训练过程",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ef17deef041b7871749790fd494ea&url=https%3a%2f%2fwww.news.cn%2finfo%2f20261201%2fb3aa9bb166e540f889e8d1362aed4dcb%2fc.html&c=8129466215656586588&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-01 10:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "奔驰与Meta达成战略合作 将AI眼镜融入汽车数字化体验",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ef17f01e44ac18ea3853c3085dd1f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261201A0FJ1J00&c=12674067998111410557&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-01 08:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "source": "Hacker News",
+    "time": "12-01 03:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "阿里千问音频团队发布决策型音频大模型Qwen-Audio-Jev！2026年AI听觉革命来了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ef17deef041b7871749790fd494ea&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108360116_122066679&c=3032092218409692891&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-30 14:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "爆卖240万套！这款“AI当内鬼”的游戏，竟然荣获“国家级大奖”？",
+    "url": "http://www.gamelook.com.cn/2026/11/607505/",
+    "source": "GameLook",
+    "time": "11-30 11:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国农科院发布国内首款蔬菜智能育种专业大模型“智远” |今日 AI 与智能体行业动态",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ef17deef041b7871749790fd494ea&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108258690_585328&c=17448209596203213623&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "11-30 11:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "游戏大厂猛攻AI，PUBG开发商首曝开源AI大语言模型“Raon-1 Mini”",
+    "url": "http://www.gamelook.com.cn/2026/11/607497/",
+    "source": "GameLook",
+    "time": "11-30 11:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
+    "url": "https://www.ithome.com/1/035/352.htm",
+    "source": "IT之家",
+    "time": "12-01 22:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
+    "url": "http://www.gamelook.com.cn/2026/11/607522/",
+    "source": "GameLook",
+    "time": "11-30 19:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Steam 一周游戏销量榜：《赛博朋克 2077》登顶全球、《荒野大镖客 2》国区称王，《GTA 5》再上榜",
+    "url": "https://www.ithome.com/1/035/358.htm",
+    "source": "IT之家",
+    "time": "12-01 22:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "因版权问题，受经典 MMORPG《仙境传说》启发的同人游戏《RO Survivors》将于 12 月 3 日关服",
+    "url": "https://www.ithome.com/1/035/332.htm",
+    "source": "IT之家",
+    "time": "12-01 21:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "虚拟现实社交平台 Somnium Space 将上线 Dreamport 功能，整合多款游戏 VR 模组实现多人联机",
+    "url": "https://www.ithome.com/1/035/317.htm",
+    "source": "IT之家",
+    "time": "12-01 20:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "LPL捧杯11天后，《英雄联盟电竞经理》宣告停服：走过了4年半的一生",
+    "url": "http://www.gamelook.com.cn/2026/12/607559/",
+    "source": "GameLook",
+    "time": "12-01 10:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏老兵开发13款COD后被裁，痛斥：“不推荐入行游戏圈、无稳定工作”",
+    "url": "http://www.gamelook.com.cn/2026/12/607616/",
+    "source": "GameLook",
+    "time": "12-01 10:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "“讲故事的游戏太难卖”！4人苦熬3年不到1000份销量，吐槽：“高好评毫无帮助”",
+    "url": "http://www.gamelook.com.cn/2026/12/607603/",
+    "source": "GameLook",
+    "time": "12-01 10:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "一边挖小行星，一边碎钞，两款Steam趣味增量游戏杀出重围！",
+    "url": "http://www.gamelook.com.cn/2026/11/607446/",
+    "source": "GameLook",
+    "time": "11-30 10:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "2K 75Hz 到手价 499 元：优派“VA24B11-2K”23.8 英寸显示器发售（国补后 474.5 元）",
+    "url": "https://www.ithome.com/1/035/322.htm",
+    "source": "IT之家",
+    "time": "12-01 21:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(12)",
+   "HackerNews(6)",
+   "Bing新闻(9)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
