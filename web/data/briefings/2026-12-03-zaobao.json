@@ -2,10 +2,21 @@
  "id": "2026-12-03-zaobao",
  "title": "线口监测早报 · 2026年12月03日(周四)",
  "shift": "早报",
- "date": "2026-12-03 05:38",
+ "date": "2026-12-03 06:45",
  "docx": "../briefings/线口监测早报-2026-12-03.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "source": "Hacker News",
+    "time": "12-03 05:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "Anthropic and OpenAI should release their secret internal models",
@@ -19,10 +30,21 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Fortnite is now available on Linux through Proton",
-    "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+    "title": "AI adoption is an org design problem",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
     "source": "Hacker News",
-    "time": "12-03 01:42",
+    "time": "12-03 02:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "source": "Hacker News",
+    "time": "12-03 00:35",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -56,6 +78,17 @@
     "url": "https://www.ithome.com/1/036/035.htm",
     "source": "IT之家",
     "time": "12-02 22:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "source": "Hacker News",
+    "time": "12-02 22:48",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -108,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "把产品经理聊瘦50斤后，他们做了一副没有摄像头的AI眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b108ff00a10486d88cc3f0a9dacbea5&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A09TTX00&c=18270338293257608794&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b109f8d46dc4a71abce31218616c0c9&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A09TTX00&c=18270338293257608794&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-02 14:24",
     "summary": "",
@@ -118,8 +151,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "Mercedes-Benz拟打通Meta AI智能眼镜与车辆联动：导航语音进眼镜，音乐仍走车载音响",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b109f8d46dc4a71abce31218616c0c9&url=https%3a%2f%2fwww.digitaltoday.co.kr%2fcn%2fview%2f133760%2fmercedes-benz-to-link-meta-ai-smart-glasses-to-cars-from-2027-navigation-on-glasses-music-on-speakers&c=3805164797294263851&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-02 11:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "广深珠莞四城新品亮相AIE电子展，AI眼镜、机器人等集中发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b108ff00a10486d88cc3f0a9dacbea5&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612023945324683.html&c=14116579640643689991&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b109f8d46dc4a71abce31218616c0c9&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612023945324683.html&c=14116579640643689991&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-02 00:00",
     "summary": "",
@@ -130,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "直击格科微业绩会：2亿像素图像传感器量产出货 新增产能承接车规、AI眼镜等需求",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b108ff00a10486d88cc3f0a9dacbea5&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612023945192140.html&c=2642682238380043980&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b109f8d46dc4a71abce31218616c0c9&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612023945192140.html&c=2642682238380043980&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-02 00:00",
     "summary": "",
@@ -140,54 +184,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b108ff00a10486d88cc3f0a9dacbea5&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-01%2fdoc-inkarxcw7390529.shtml&c=6087891663674945968&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-01 22:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "奔驰×Meta引爆2026智能座舱革命！AI眼镜首次直连汽车，‘第三屏’时代来了",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b108ff00a10486d88cc3f0a9dacbea5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1109020485_122066679&c=15583455546516295926&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b109f8d46dc4a71abce31218616c0c9&url=https%3a%2f%2fwww.sohu.com%2fa%2f1109020485_122066679&c=15583455546516295926&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-01 22:03",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "梅赛德斯-奔驰将把车内部分音频传送至 Meta AI 智能眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b108ff00a10486d88cc3f0a9dacbea5&url=https%3a%2f%2fwww.unite.ai%2fzh-cn%2fmercedes-benz-will-route-selected-in-car-audio-to-meta-ai-glasses%2f&c=16907483887158307392&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-01 18:48",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "大的没来老的复活了 DeepSeek官网闹乌龙：V3.2大模型又发布一次",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b108feef8fc40a88a9d5ae5b1d403bb&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E8%25BD%25AF%25E4%25BB%25B6%2f%25E5%25A4%25A7%25E7%259A%2584%25E6%25B2%25A1%25E6%259D%25A5%25E8%2580%2581%25E7%259A%2584%25E5%25A4%258D%25E6%25B4%25BB%25E4%25BA%2586-deepseek%25E5%25AE%2598%25E7%25BD%2591%25E9%2597%25B9%25E4%25B9%258C%25E9%25BE%2599-v3-2%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2588%25E5%258F%2591%25E5%25B8%2583%25E4%25B8%2580%25E6%25AC%25A1%2far-AA2iCCCH&c=13721378890856292636&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-01 12:44",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "仅8%认可AI，中国游戏圈为何不见“反AI浪潮”？",
-    "url": "http://www.gamelook.com.cn/2026/12/607594/",
-    "source": "GameLook",
-    "time": "12-01 11:20",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -351,7 +351,7 @@
   "ok": [
    "IT之家(60)",
    "GameLook(13)",
-   "HackerNews(5)",
+   "HackerNews(9)",
    "Bing新闻(8)"
   ],
   "fail": [
