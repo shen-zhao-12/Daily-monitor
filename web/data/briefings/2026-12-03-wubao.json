@@ -2,10 +2,43 @@
  "id": "2026-12-03-wubao",
  "title": "线口监测午报 · 2026年12月03日(周四)",
  "shift": "午报",
- "date": "2026-12-03 16:55",
+ "date": "2026-12-03 18:07",
  "docx": "../briefings/线口监测午报-2026-12-03.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "AI 挑战工程机械特技：5 吨装载机双轮平衡、原地旋转，英特尔等机构参与研究",
+    "url": "https://www.ithome.com/1/036/473.htm",
+    "source": "IT之家",
+    "time": "12-03 17:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Instagram 出手整治逼真 AI 内容：未标注将被限流",
+    "url": "https://www.ithome.com/1/036/439.htm",
+    "source": "IT之家",
+    "time": "12-03 17:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "2199 → 1525 元：华为 Sound X5 智能音箱国补直降，全新悦彰音质 + 鸿蒙 AI 随时响应",
+    "url": "https://www.ithome.com/1/036/428.htm",
+    "source": "IT之家",
+    "time": "12-03 17:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "Steam《壁纸引擎》遭 AI 投毒：攻击者刷好评、操纵投票提高曝光率",
@@ -85,54 +118,21 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "消息称 Meta 接近达成数百亿美元协议，拟从 Crux AI 租赁谷歌 TPU",
-    "url": "https://www.ithome.com/1/036/255.htm",
-    "source": "IT之家",
-    "time": "12-03 14:32",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI、苹果、微软、Anthropic 等美国八巨头联合呼吁，尽快迁往 NIST 后量子密码标准",
-    "url": "https://www.ithome.com/1/036/243.htm",
-    "source": "IT之家",
-    "time": "12-03 13:39",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI 称 ChatGPT AI 周活用户超 12 亿，付费用户超过 1 亿",
-    "url": "https://www.ithome.com/1/036/242.htm",
-    "source": "IT之家",
-    "time": "12-03 13:34",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Jeff Dean's startup raises $1.2B",
-    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-    "source": "Hacker News",
-    "time": "12-03 12:29",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Supercell CEO访谈：“AI时代不需要200万款新游戏，而是10款精品”",
     "url": "http://www.gamelook.com.cn/2026/12/607788/",
     "source": "GameLook",
     "time": "12-03 09:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Meta AI眼镜将直接与部分梅赛德斯—奔驰车型集成",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b113f667ed1462d88ecc7f6e1e2b71e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fautos%2f%25E9%2580%259A%25E7%2594%25A8%2fmeta-ai%25E7%259C%25BC%25E9%2595%259C%25E5%25B0%2586%25E7%259B%25B4%25E6%258E%25A5%25E4%25B8%258E%25E9%2583%25A8%25E5%2588%2586%25E6%25A2%2585%25E8%25B5%259B%25E5%25BE%25B7%25E6%2596%25AF-%25E5%25A5%2594%25E9%25A9%25B0%25E8%25BD%25A6%25E5%259E%258B%25E9%259B%2586%25E6%2588%2590%2far-AA2iLKHI&c=15550042112778591615&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-03 05:54",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -184,10 +184,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "芯原戴伟民：端侧AI拐点将至 增量终端市场风景在中国",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b112e7ea44949d48307f12fd9e53450&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-03%2fdoc-inkavuna6358172.shtml&c=12527824066781258769&mkt=en-us",
+    "title": "大模型天才，集体转向机器人",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b113f6568e14f5faae96cccacc87910&url=https%3a%2f%2fwww.huxiu.com%2farticle%2f4910635.html&c=16711483775875790331&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-03 01:28",
+    "time": "12-03 00:55",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -199,17 +199,6 @@
     "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
     "source": "Hacker News",
     "time": "12-03 00:35",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "把产品经理聊瘦50斤后，他们做了一副没有摄像头的AI眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b112e7ea44949d48307f12fd9e53450&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%e6%8a%8a%e4%ba%a7%e5%93%81%e7%bb%8f%e7%90%86%e8%81%8a%e7%98%a650%e6%96%a4%e5%90%8e-%e4%bb%96%e4%bb%ac%e5%81%9a%e4%ba%86%e4%b8%80%e5%89%af%e6%b2%a1%e6%9c%89%e6%91%84%e5%83%8f%e5%a4%b4%e7%9a%84ai%e7%9c%bc%e9%95%9c%2far-AA2iIMJR&c=10967013352452514224&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-02 13:53",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -251,9 +240,43 @@
     "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "我国攻击无人机家族再上新，命名攻击-12",
+    "url": "https://www.ithome.com/1/036/406.htm",
+    "source": "IT之家",
+    "time": "12-03 16:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "“史上最畅销的家用游戏机品牌”，索尼 PlayStation 再获吉尼斯世界纪录",
+    "url": "https://www.ithome.com/1/036/492.htm",
+    "source": "IT之家",
+    "time": "12-03 17:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "库洛首款多人动作游戏《不完全燃烧》首曝 PV 公布，技术性测试招募中",
+    "url": "https://www.ithome.com/1/036/411.htm",
+    "source": "IT之家",
+    "time": "12-03 16:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "经典塔防游戏《植物大战僵尸：重植版》登陆苹果 Apple Arcade，支持 iPhone、Mac 等",
@@ -319,28 +342,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "205款国产7款进口游戏获版号：网易《雾海之下》、B站《三国火凤燎原》过审，三七、朝夕光年在列",
-    "url": "http://www.gamelook.com.cn/2026/12/607773/",
-    "source": "GameLook",
-    "time": "12-02 14:20",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "12月预计27款新游上线：米哈游《星布谷地》乐元素《白银之城》腾讯《异人之下》登场",
-    "url": "http://www.gamelook.com.cn/2026/12/607724/",
-    "source": "GameLook",
-    "time": "12-02 13:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": []
@@ -350,8 +351,8 @@
   "ok": [
    "IT之家(60)",
    "GameLook(15)",
-   "HackerNews(9)",
-   "Bing新闻(5)"
+   "HackerNews(8)",
+   "Bing新闻(8)"
   ],
   "fail": [
    "36氪(no entries)"
