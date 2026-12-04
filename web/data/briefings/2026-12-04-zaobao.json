@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-04-zaobao",
+ "title": "线口监测早报 · 2026年12月04日(周五)",
+ "shift": "早报",
+ "date": "2026-12-04 09:09",
+ "docx": "../briefings/线口监测早报-2026-12-04.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+    "url": "https://www.ithome.com/1/036/705.htm",
+    "source": "IT之家",
+    "time": "12-04 07:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
+    "url": "https://www.ithome.com/1/036/704.htm",
+    "source": "IT之家",
+    "time": "12-04 07:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
+    "url": "https://www.ithome.com/1/036/694.htm",
+    "source": "IT之家",
+    "time": "12-04 07:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥",
+    "url": "https://www.ithome.com/1/036/693.htm",
+    "source": "IT之家",
+    "time": "12-04 07:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
+    "url": "https://www.ithome.com/1/036/690.htm",
+    "source": "IT之家",
+    "time": "12-04 07:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "source": "Hacker News",
+    "time": "12-04 02:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "source": "Hacker News",
+    "time": "12-04 01:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "DeepSeek发布AI风险管理政策，最强模型开源将面临更严审核",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c36c1f4d1a9afe52ffa34efaad&url=https%3a%2f%2fm.yicai.com%2fnews%2f103467307.html&c=11499132598641162263&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 01:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌AI眼镜倒计时！Gemini4Live双模型引爆2026实时语音革命",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110026740_122066679&c=6189972657152599538&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 00:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "上海诠视斩获2026金V奖最佳AR/AI眼镜！空间计算全栈方案引爆行业热搜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110026938_122066679&c=3159828026561582742&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 00:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
+    "url": "https://www.ithome.com/1/036/638.htm",
+    "source": "IT之家",
+    "time": "12-03 22:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
+    "url": "https://www.ithome.com/1/036/635.htm",
+    "source": "IT之家",
+    "time": "12-03 22:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OWC 推出 ThunderBay Dual 双盘位雷电 5 RAID 硬盘盒，最高可扩容 64TB",
+    "url": "https://www.ithome.com/1/036/631.htm",
+    "source": "IT之家",
+    "time": "12-03 22:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "url": "https://github.com/giovantenne/nixorium",
+    "source": "Hacker News",
+    "time": "12-03 22:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米预告 AI 眼镜旗舰新品，预计近期发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.ithome.com%2f1%2f036%2f594.htm&c=7114070777650694292&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-03 20:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国产大模型出海：流量已经到手，钱呢？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c36c1f4d1a9afe52ffa34efaad&url=https%3a%2f%2fwww.sohu.com%2fa%2f1109851935_250147&c=15080329455768094566&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-03 15:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro外观曝光 预计将配备5000万像素摄像头",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E5%25A4%2596%25E8%25A7%2582%25E6%259B%259D%25E5%2585%2589-%25E9%25A2%2584%25E8%25AE%25A1%25E5%25B0%2586%25E9%2585%258D%25E5%25A4%25875000%25E4%25B8%2587%25E5%2583%258F%25E7%25B4%25A0%25E6%2591%2584%25E5%2583%258F%25E5%25A4%25B4%2far-AA2iMZjr&c=7134116332626444423&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-03 14:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望12月10日发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3-ai-%25E7%259C%25BC%25E9%2595%259C-pro-%25E5%25A4%2596%25E8%25A7%2582%25E6%259B%259D%25E5%2585%2589-%25E6%2596%25B0%25E5%25A2%259E%25E7%259C%25BC%25E5%258A%25A8%25E8%25AF%2586%25E5%2588%25AB-%25E6%259C%2589%25E6%259C%259B12%25E6%259C%258810%25E6%2597%25A5%25E5%258F%2591%25E5%25B8%2583%2far-AA2iNja5&c=11750786895659667542&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-03 13:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "PICO谈MR新品与AI眼镜预研路径",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2fpico%25E8%25B0%2588mr%25E6%2596%25B0%25E5%2593%2581%25E4%25B8%258Eai%25E7%259C%25BC%25E9%2595%259C%25E9%25A2%2584%25E7%25A0%2594%25E8%25B7%25AF%25E5%25BE%2584%2far-AA2iNj79&c=1546818040641091694&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-03 12:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Supercell CEO访谈：“AI时代不需要200万款新游戏，而是10款精品”",
+    "url": "http://www.gamelook.com.cn/2026/12/607788/",
+    "source": "GameLook",
+    "time": "12-03 09:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
+    "url": "https://www.ithome.com/1/036/682.htm",
+    "source": "IT之家",
+    "time": "12-04 06:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "第二届华为乾崑智驾公开赛官宣落幕，累计行驶里程突破 8808 万公里",
+    "url": "https://www.ithome.com/1/036/636.htm",
+    "source": "IT之家",
+    "time": "12-03 22:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
+    "url": "https://www.ithome.com/1/036/701.htm",
+    "source": "IT之家",
+    "time": "12-04 07:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《无主之地 3》内置益智游戏解谜成果助力科研，成功帮助研究人员发现两种肠道疾病相关细菌",
+    "url": "https://www.ithome.com/1/036/691.htm",
+    "source": "IT之家",
+    "time": "12-04 07:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
+    "url": "https://www.ithome.com/1/036/673.htm",
+    "source": "IT之家",
+    "time": "12-04 00:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
+    "url": "https://www.ithome.com/1/036/671.htm",
+    "source": "IT之家",
+    "time": "12-04 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "短剧冲击游戏？腾讯网易疯狂干短剧：绿泡泡MAU高达1.6亿",
+    "url": "http://www.gamelook.com.cn/2026/12/607819/",
+    "source": "GameLook",
+    "time": "12-03 09:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏太多，Steam取消2027年2月新品节，开发者怒斥：“砍了所有人的腿”",
+    "url": "http://www.gamelook.com.cn/2026/12/607785/",
+    "source": "GameLook",
+    "time": "12-03 09:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "买量不如卖量？腾讯海外休闲工作室Miniclip推出广告平台，多家休闲大佬跟进",
+    "url": "http://www.gamelook.com.cn/2026/12/607782/",
+    "source": "GameLook",
+    "time": "12-03 09:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "乘联分会：初步统计 11 月全国乘用车市场零售 169.3 万辆，同比下降 24%",
+    "url": "https://www.ithome.com/1/036/632.htm",
+    "source": "IT之家",
+    "time": "12-03 22:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(15)",
+   "HackerNews(7)",
+   "Bing新闻(10)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
