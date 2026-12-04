@@ -1,0 +1,360 @@
+{
+ "id": "2026-12-04-wubao",
+ "title": "线口监测午报 · 2026年12月04日(周五)",
+ "shift": "午报",
+ "date": "2026-12-04 23:51",
+ "docx": "../briefings/线口监测午报-2026-12-04.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "source": "Hacker News",
+    "time": "12-04 21:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "JetBrains 宣布 2027 年 2 月 1 日起涨价，中国大陆除外",
+    "url": "https://www.ithome.com/1/037/272.htm",
+    "source": "IT之家",
+    "time": "12-04 20:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
+    "url": "https://www.ithome.com/1/037/267.htm",
+    "source": "IT之家",
+    "time": "12-04 20:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型",
+    "url": "https://www.ithome.com/1/037/259.htm",
+    "source": "IT之家",
+    "time": "12-04 19:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论",
+    "url": "https://www.ithome.com/1/037/258.htm",
+    "source": "IT之家",
+    "time": "12-04 19:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
+    "url": "https://www.ithome.com/1/037/190.htm",
+    "source": "IT之家",
+    "time": "12-04 18:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台",
+    "url": "https://www.ithome.com/1/037/126.htm",
+    "source": "IT之家",
+    "time": "12-04 17:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
+    "url": "https://www.ithome.com/1/037/122.htm",
+    "source": "IT之家",
+    "time": "12-04 17:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+    "url": "https://www.ithome.com/1/037/120.htm",
+    "source": "IT之家",
+    "time": "12-04 17:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source": "Hacker News",
+    "time": "12-04 15:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "实测MiniMax M4，国产大模型的反围剿",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e17764e24f67bbc7f24fa507d22c&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A08NAQ00&c=9561345802819028608&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 13:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "马斯克直播“用自家AI代练暗黑”：AI做游戏成灾后，AI开始玩游戏？",
+    "url": "http://www.gamelook.com.cn/2026/12/607955/",
+    "source": "GameLook",
+    "time": "12-04 12:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Plain Text Accounting",
+    "url": "https://plaintextaccounting.org/",
+    "source": "Hacker News",
+    "time": "12-04 12:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大模型天才，集体转向机器人",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e17764e24f67bbc7f24fa507d22c&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34621664&c=16565470219651330018&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 11:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "董涛：285B大模型实现完全独立训练",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e17764e24f67bbc7f24fa507d22c&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2591%25A3%25E6%25B6%259B-285b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25AE%259E%25E7%258E%25B0%25E5%25AE%258C%25E5%2585%25A8%25E7%258B%25AC%25E7%25AB%258B%25E8%25AE%25AD%25E7%25BB%2583%2far-AA2iRaFc&c=18002353088174038522&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 10:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "港股大模型股MINIMAX-W狂飙42%！M4发布引爆AI圈，2.74万亿参数杀疯了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e17764e24f67bbc7f24fa507d22c&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110173249_122066679&c=4050643501601777474&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 10:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Steam取消新品节，itch.io揭竿而起“我来办”！玩家：不封AI垃圾有啥用？",
+    "url": "http://www.gamelook.com.cn/2026/12/607876/",
+    "source": "GameLook",
+    "time": "12-04 09:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜新版本发布在即，显示模组引发关注！",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e179747c4243bc2317c140db4343&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110146946_122004016&c=12924929785132728499&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 08:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "source": "Hacker News",
+    "time": "12-04 08:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "对话PICO业务负责人李晓凯：Space Pro 瞄准空间计算，AI 眼镜尚在预研",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e179747c4243bc2317c140db4343&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-04%2fdoc-inkayqim5139728.shtml&c=5963707809692211457&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 05:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜旗舰新品开启1元预定，消息称有望12月10日与小米18同步发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e179747c4243bc2317c140db4343&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110435423_549351&c=3743778048338244136&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 04:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "source": "Hacker News",
+    "time": "12-04 02:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "29克、带屏、不带摄像头，NIMO如何取舍AI眼镜？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12e179747c4243bc2317c140db4343&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A0B25P00&c=15049181438365307315&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 02:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条",
+    "url": "https://www.ithome.com/1/037/262.htm",
+    "source": "IT之家",
+    "time": "12-04 19:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "1996 年经典游戏《异形三部曲》重制版公布：2027 年登陆全平台，保留原版全部 30 个关卡",
+    "url": "https://www.ithome.com/1/037/301.htm",
+    "source": "IT之家",
+    "time": "12-04 22:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
+    "url": "https://www.ithome.com/1/037/284.htm",
+    "source": "IT之家",
+    "time": "12-04 21:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "米哈游推出《绝区零》迷你相机盲盒：1280×720 分辨率，129 元",
+    "url": "https://www.ithome.com/1/037/249.htm",
+    "source": "IT之家",
+    "time": "12-04 19:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "米哈游推出《崩坏：星穹铁道》砂金 · 戏浪机械 / 磁轴键盘，758 元",
+    "url": "https://www.ithome.com/1/037/242.htm",
+    "source": "IT之家",
+    "time": "12-04 18:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
+    "url": "https://www.ithome.com/1/037/232.htm",
+    "source": "IT之家",
+    "time": "12-04 18:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "网易子公司《底特律变人》开发商裁员100人！星战IP新游戏能否平稳落地？",
+    "url": "http://www.gamelook.com.cn/2026/12/607945/",
+    "source": "GameLook",
+    "time": "12-04 09:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(14)",
+   "HackerNews(13)",
+   "Bing新闻(15)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
