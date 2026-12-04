@@ -2,10 +2,76 @@
  "id": "2026-12-04-zaobao",
  "title": "线口监测早报 · 2026年12月04日(周五)",
  "shift": "早报",
- "date": "2026-12-04 09:09",
+ "date": "2026-12-04 10:00",
  "docx": "../briefings/线口监测早报-2026-12-04.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "华为最薄智能手表 WATCH Air 首销：6.9 毫米超薄机身，2499 元起（国补后 2124.2 元起）",
+    "url": "https://www.ithome.com/1/036/745.htm",
+    "source": "IT之家",
+    "time": "12-04 09:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为 Mate 90 Air 手机发售：薄至 6.58mm、麒麟 9020 处理器，4999 元起（国补后 4499 元起）",
+    "url": "https://www.ithome.com/1/036/743.htm",
+    "source": "IT之家",
+    "time": "12-04 09:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Steam取消新品节，itch.io揭竿而起“我来办”！玩家：不封AI垃圾有啥用？",
+    "url": "http://www.gamelook.com.cn/2026/12/607876/",
+    "source": "GameLook",
+    "time": "12-04 09:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "ChatGPT 调整外部链接打开方式引发乌龙，Statcounter AI 机器人市场流量统计出现大幅偏差",
+    "url": "https://www.ithome.com/1/036/725.htm",
+    "source": "IT之家",
+    "time": "12-04 09:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“Facebook 手机”折戟 13 年后，Meta 考虑开发手机形态 Muse AI 硬件",
+    "url": "https://www.ithome.com/1/036/721.htm",
+    "source": "IT之家",
+    "time": "12-04 09:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Meta 称与苹果关系逐渐缓和：对方 AI 布局遇挫为双方合作创造机会",
+    "url": "https://www.ithome.com/1/036/719.htm",
+    "source": "IT之家",
+    "time": "12-04 09:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
@@ -86,9 +152,9 @@
    {
     "beat": "AI/大模型",
     "title": "DeepSeek发布AI风险管理政策，最强模型开源将面临更严审核",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c36c1f4d1a9afe52ffa34efaad&url=https%3a%2f%2fm.yicai.com%2fnews%2f103467307.html&c=11499132598641162263&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121eb6f4ba4cae824c2aee3f670db4&url=https%3a%2f%2fm.yicai.com%2fnews%2f103467307.html&c=11499132598641162263&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-04 01:09",
+    "time": "12-04 01:01",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -96,54 +162,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "谷歌AI眼镜倒计时！Gemini4Live双模型引爆2026实时语音革命",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110026740_122066679&c=6189972657152599538&mkt=en-us",
+    "title": "小米AI眼镜Pro外观曝光 预计将配备5000万像素摄像头",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121eb75e6b41e6a0913324ae367a3b&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E5%25A4%2596%25E8%25A7%2582%25E6%259B%259D%25E5%2585%2589-%25E9%25A2%2584%25E8%25AE%25A1%25E5%25B0%2586%25E9%2585%258D%25E5%25A4%25875000%25E4%25B8%2587%25E5%2583%258F%25E7%25B4%25A0%25E6%2591%2584%25E5%2583%258F%25E5%25A4%25B4%2far-AA2iMZjr&c=7134116332626444423&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-04 00:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "上海诠视斩获2026金V奖最佳AR/AI眼镜！空间计算全栈方案引爆行业热搜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110026938_122066679&c=3159828026561582742&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-04 00:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
-    "url": "https://www.ithome.com/1/036/638.htm",
-    "source": "IT之家",
-    "time": "12-03 22:55",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
-    "url": "https://www.ithome.com/1/036/635.htm",
-    "source": "IT之家",
-    "time": "12-03 22:49",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OWC 推出 ThunderBay Dual 双盘位雷电 5 RAID 硬盘盒，最高可扩容 64TB",
-    "url": "https://www.ithome.com/1/036/631.htm",
-    "source": "IT之家",
-    "time": "12-03 22:23",
+    "time": "12-03 22:57",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -163,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "小米预告 AI 眼镜旗舰新品，预计近期发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.ithome.com%2f1%2f036%2f594.htm&c=7114070777650694292&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121eb75e6b41e6a0913324ae367a3b&url=https%3a%2f%2fwww.ithome.com%2f1%2f036%2f594.htm&c=7114070777650694292&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-03 20:18",
     "summary": "",
@@ -173,10 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "国产大模型出海：流量已经到手，钱呢？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c36c1f4d1a9afe52ffa34efaad&url=https%3a%2f%2fwww.sohu.com%2fa%2f1109851935_250147&c=15080329455768094566&mkt=en-us",
+    "title": "三版本齐发！小米 AI 眼镜 12 月中旬登场，带显示模组是最大亮点",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121eb75e6b41e6a0913324ae367a3b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110130662_100085330&c=14271465202193329679&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-03 15:25",
+    "time": "12-03 18:58",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -184,10 +206,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "小米AI眼镜Pro外观曝光 预计将配备5000万像素摄像头",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E5%25A4%2596%25E8%25A7%2582%25E6%259B%259D%25E5%2585%2589-%25E9%25A2%2584%25E8%25AE%25A1%25E5%25B0%2586%25E9%2585%258D%25E5%25A4%25875000%25E4%25B8%2587%25E5%2583%258F%25E7%25B4%25A0%25E6%2591%2584%25E5%2583%258F%25E5%25A4%25B4%2far-AA2iMZjr&c=7134116332626444423&mkt=en-us",
+    "title": "康冠科技(001308.SZ)：将AIPC和AI眼镜纳入公司的重点发展方向之一",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121eb75e6b41e6a0913324ae367a3b&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25BA%25B7%25E5%2586%25A0%25E7%25A7%2591%25E6%258A%2580001308sz-%25E5%25B0%2586aipc%25E5%2592%258Cai%25E7%259C%25BC%25E9%2595%259C%25E7%25BA%25B3%25E5%2585%25A5%25E5%2585%25AC%25E5%258F%25B8%25E7%259A%2584%25E9%2587%258D%25E7%2582%25B9%25E5%258F%2591%25E5%25B1%2595%25E6%2596%25B9%25E5%2590%2591%25E4%25B9%258B%25E4%25B8%2580%2far-AA2iN9V9&c=6494241010709894677&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-03 14:57",
+    "time": "12-03 14:45",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -196,7 +218,7 @@
    {
     "beat": "AI/大模型",
     "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望12月10日发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3-ai-%25E7%259C%25BC%25E9%2595%259C-pro-%25E5%25A4%2596%25E8%25A7%2582%25E6%259B%259D%25E5%2585%2589-%25E6%2596%25B0%25E5%25A2%259E%25E7%259C%25BC%25E5%258A%25A8%25E8%25AF%2586%25E5%2588%25AB-%25E6%259C%2589%25E6%259C%259B12%25E6%259C%258810%25E6%2597%25A5%25E5%258F%2591%25E5%25B8%2583%2far-AA2iNja5&c=11750786895659667542&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121eb75e6b41e6a0913324ae367a3b&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3-ai-%25E7%259C%25BC%25E9%2595%259C-pro-%25E5%25A4%2596%25E8%25A7%2582%25E6%259B%259D%25E5%2585%2589-%25E6%2596%25B0%25E5%25A2%259E%25E7%259C%25BC%25E5%258A%25A8%25E8%25AF%2586%25E5%2588%25AB-%25E6%259C%2589%25E6%259C%259B12%25E6%259C%258810%25E6%2597%25A5%25E5%258F%2591%25E5%25B8%2583%2far-AA2iNja5&c=11750786895659667542&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-03 13:45",
     "summary": "",
@@ -207,7 +229,7 @@
    {
     "beat": "AI/大模型",
     "title": "PICO谈MR新品与AI眼镜预研路径",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212c43d274151a07ead35f657f2ce&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2fpico%25E8%25B0%2588mr%25E6%2596%25B0%25E5%2593%2581%25E4%25B8%258Eai%25E7%259C%25BC%25E9%2595%259C%25E9%25A2%2584%25E7%25A0%2594%25E8%25B7%25AF%25E5%25BE%2584%2far-AA2iNj79&c=1546818040641091694&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121eb75e6b41e6a0913324ae367a3b&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2fpico%25E8%25B0%2588mr%25E6%2596%25B0%25E5%2593%2581%25E4%25B8%258Eai%25E7%259C%25BC%25E9%2595%259C%25E9%25A2%2584%25E7%25A0%2594%25E8%25B7%25AF%25E5%25BE%2584%2far-AA2iNj79&c=1546818040641091694&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-03 12:39",
     "summary": "",
@@ -240,21 +262,20 @@
     "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
    {
-    "beat": "无人驾驶/低空/智慧出行",
-    "title": "第二届华为乾崑智驾公开赛官宣落幕，累计行驶里程突破 8808 万公里",
-    "url": "https://www.ithome.com/1/036/636.htm",
+    "beat": "游戏/电竞/平台公司",
+    "title": "80 美元买“空卡带”：任天堂《星之卡比：跃然世界》采用游戏密钥卡背后探秘",
+    "url": "https://www.ithome.com/1/036/729.htm",
     "source": "IT之家",
-    "time": "12-03 22:51",
+    "time": "12-04 09:34",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
-   }
-  ],
-  "电商/直播/即时零售": [],
-  "游戏/电竞/平台公司": [
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
@@ -320,40 +341,17 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "买量不如卖量？腾讯海外休闲工作室Miniclip推出广告平台，多家休闲大佬跟进",
-    "url": "http://www.gamelook.com.cn/2026/12/607782/",
-    "source": "GameLook",
-    "time": "12-03 09:31",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": [
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "乘联分会：初步统计 11 月全国乘用车市场零售 169.3 万辆，同比下降 24%",
-    "url": "https://www.ithome.com/1/036/632.htm",
-    "source": "IT之家",
-    "time": "12-03 22:26",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ]
+  "消费/以旧换新/新餐饮": []
  },
  "flash": [],
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(15)",
+   "GameLook(14)",
    "HackerNews(7)",
-   "Bing新闻(10)"
+   "Bing新闻(7)"
   ],
   "fail": [
    "36氪(no entries)"
