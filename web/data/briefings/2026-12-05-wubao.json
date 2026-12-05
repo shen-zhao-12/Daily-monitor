@@ -1,0 +1,359 @@
+{
+ "id": "2026-12-05-wubao",
+ "title": "线口监测午报 · 2026年12月05日(周六)",
+ "shift": "午报",
+ "date": "2026-12-05 15:55",
+ "docx": "../briefings/线口监测午报-2026-12-05.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
+    "url": "https://www.ithome.com/1/037/449.htm",
+    "source": "IT之家",
+    "time": "12-05 15:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+    "url": "https://www.ithome.com/1/037/448.htm",
+    "source": "IT之家",
+    "time": "12-05 15:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软 Edge 浏览器计划下月上线“AI 维修师”",
+    "url": "https://www.ithome.com/1/037/445.htm",
+    "source": "IT之家",
+    "time": "12-05 15:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+    "url": "https://www.ithome.com/1/037/444.htm",
+    "source": "IT之家",
+    "time": "12-05 15:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软 Win11 预览新功能：USB4 串连多台 PC，组团本地跑 AI",
+    "url": "https://www.ithome.com/1/037/420.htm",
+    "source": "IT之家",
+    "time": "12-05 14:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道",
+    "url": "https://www.ithome.com/1/037/401.htm",
+    "source": "IT之家",
+    "time": "12-05 14:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动",
+    "url": "https://www.ithome.com/1/037/397.htm",
+    "source": "IT之家",
+    "time": "12-05 14:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+    "url": "https://www.ithome.com/1/037/370.htm",
+    "source": "IT之家",
+    "time": "12-05 10:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "Hacker News",
+    "time": "12-05 09:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+    "url": "https://www.ithome.com/1/037/359.htm",
+    "source": "IT之家",
+    "time": "12-05 09:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+    "url": "https://www.ithome.com/1/037/356.htm",
+    "source": "IT之家",
+    "time": "12-05 09:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案",
+    "url": "https://www.ithome.com/1/037/352.htm",
+    "source": "IT之家",
+    "time": "12-05 08:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "Hacker News",
+    "time": "12-05 08:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "source": "Hacker News",
+    "time": "12-05 06:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "Hacker News",
+    "time": "12-05 02:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜旗舰新品开启1元预定：或含电致变色与显示版，影像升级至5000万像素",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c368320c41b9922a2a1a6ad19014&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110544397_447547&c=16605904897611674047&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 00:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "Hacker News",
+    "time": "12-05 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "8年手搓60万行代码，这位杭州AI眼镜CEO，把英伟达CUDA护城河挖开了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c368320c41b9922a2a1a6ad19014&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110717137_121627717&c=851941674472021379&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 22:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "对话PICO业务负责人李晓凯：Space Pro 瞄准空间计算，AI 眼镜尚在预研",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c368320c41b9922a2a1a6ad19014&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-04%2fdoc-inkayqim5139728.shtml&c=5963707809692211457&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 19:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "董涛：285B大模型实现完全独立训练",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c36673344dafae1a7def71719921&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2591%25A3%25E6%25B6%259B-285b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25AE%259E%25E7%258E%25B0%25E5%25AE%258C%25E5%2585%25A8%25E7%258B%25AC%25E7%25AB%258B%25E8%25AE%25AD%25E7%25BB%2583%2far-AA2iRaFc&c=18002353088174038522&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 17:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "29克、带屏、不带摄像头，NIMO如何取舍AI眼镜？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c368320c41b9922a2a1a6ad19014&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A0B25P00&c=15049181438365307315&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 16:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source": "Hacker News",
+    "time": "12-04 15:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "实测MiniMax M4，国产大模型的反围剿",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c36673344dafae1a7def71719921&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A08NAQ00&c=9561345802819028608&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 13:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "马斯克直播“用自家AI代练暗黑”：AI做游戏成灾后，AI开始玩游戏？",
+    "url": "http://www.gamelook.com.cn/2026/12/607955/",
+    "source": "GameLook",
+    "time": "12-04 12:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "星辰大模型Xing4.1-Preview正式发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c36673344dafae1a7def71719921&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E6%2598%259F%25E8%25BE%25B0%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bxing4-1-preview%25E6%25AD%25A3%25E5%25BC%258F%25E5%258F%2591%25E5%25B8%2583%2far-AA2iR1GJ&c=10639680983812282297&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 11:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "MiniMax发布3T级别M4：算力限制下，国产模型仍在突进",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c36673344dafae1a7def71719921&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-04%2fdoc-inkaxtcq9661570.shtml&c=14408062747856331740&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 10:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "港股大模型股MINIMAX-W狂飙42%！M4发布引爆AI圈，2.74万亿参数杀疯了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c36673344dafae1a7def71719921&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110173249_122066679&c=4050643501601777474&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 10:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Steam取消新品节，itch.io揭竿而起“我来办”！玩家：不封AI垃圾有啥用？",
+    "url": "http://www.gamelook.com.cn/2026/12/607876/",
+    "source": "GameLook",
+    "time": "12-04 09:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "EA 确认《钢铁侠》实体版包含光盘，游戏内不含微交易",
+    "url": "https://www.ithome.com/1/037/382.htm",
+    "source": "IT之家",
+    "time": "12-05 12:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "“最伟大游戏改编电影”：曝索尼 / 任天堂满意《塞尔达传说》真人电影",
+    "url": "https://www.ithome.com/1/037/376.htm",
+    "source": "IT之家",
+    "time": "12-05 11:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(7)",
+   "HackerNews(9)",
+   "Bing新闻(13)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
