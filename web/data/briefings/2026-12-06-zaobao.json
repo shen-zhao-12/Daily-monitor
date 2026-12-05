@@ -2,7 +2,7 @@
  "id": "2026-12-06-zaobao",
  "title": "线口监测早报 · 2026年12月06日(周日)",
  "shift": "早报",
- "date": "2026-12-06 00:18",
+ "date": "2026-12-06 01:04",
  "docx": "../briefings/线口监测早报-2026-12-06.docx",
  "sections": {
   "AI/大模型": [
@@ -130,9 +130,31 @@
    {
     "beat": "AI/大模型",
     "title": "8年手搓60万行代码，这位杭州AI眼镜CEO，把英伟达CUDA护城河挖开了",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110717137_121627717&c=851941674472021379&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443ff2884e0781ba18cd84c72806&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110717137_121627717&c=851941674472021379&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-05 12:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "计算机历史博物馆推出XR历史特展：从1850年代立体镜到AI智能眼镜，展至2027年3月",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443ff2884e0781ba18cd84c72806&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110873036_447547&c=5100240130688357087&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 10:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "Hacker News",
+    "time": "12-05 09:56",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -163,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "奔驰将集成Meta AI眼镜 2027年初落地MB.OS车型",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443ff2884e0781ba18cd84c72806&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-05 05:28",
     "summary": "",
@@ -174,7 +196,7 @@
    {
     "beat": "AI/大模型",
     "title": "国芯训国模，炫佳发布视频大模型Kino3.0，收官B轮融资",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0BXWE00&c=3859032029649176243&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443e3e2f43a084b2cc8e1a074752&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0BXWE00&c=3859032029649176243&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-05 05:00",
     "summary": "",
@@ -184,30 +206,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "小米AI眼镜旗舰新品开启1元预定：或含电致变色与显示版，影像升级至5000万像素",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110544397_447547&c=16605904897611674047&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-05 00:46",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "url": "https://an.dywa.ng/ecc.html",
-    "source": "Hacker News",
-    "time": "12-05 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "对话PICO业务负责人李晓凯：Space Pro 瞄准空间计算，AI 眼镜尚在预研",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-04%2fdoc-inkayqim5139728.shtml&c=5963707809692211457&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443ff2884e0781ba18cd84c72806&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-04%2fdoc-inkayqim5139728.shtml&c=5963707809692211457&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-04 19:56",
     "summary": "",
@@ -218,7 +218,7 @@
    {
     "beat": "AI/大模型",
     "title": "董涛：285B大模型实现完全独立训练",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2591%25A3%25E6%25B6%259B-285b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25AE%259E%25E7%258E%25B0%25E5%25AE%258C%25E5%2585%25A8%25E7%258B%25AC%25E7%25AB%258B%25E8%25AE%25AD%25E7%25BB%2583%2far-AA2iRaFc&c=18002353088174038522&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443e3e2f43a084b2cc8e1a074752&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2591%25A3%25E6%25B6%259B-285b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25AE%259E%25E7%258E%25B0%25E5%25AE%258C%25E5%2585%25A8%25E7%258B%25AC%25E7%25AB%258B%25E8%25AE%25AD%25E7%25BB%2583%2far-AA2iRaFc&c=18002353088174038522&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-04 17:29",
     "summary": "",
@@ -229,7 +229,7 @@
    {
     "beat": "AI/大模型",
     "title": "29克、带屏、不带摄像头，NIMO如何取舍AI眼镜？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A0B25P00&c=15049181438365307315&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443ff2884e0781ba18cd84c72806&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A0B25P00&c=15049181438365307315&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-04 16:22",
     "summary": "",
@@ -239,32 +239,32 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source": "Hacker News",
+    "time": "12-04 15:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "马斯克直播“用自家AI代练暗黑”：AI做游戏成灾后，AI开始玩游戏？",
+    "url": "http://www.gamelook.com.cn/2026/12/607955/",
+    "source": "GameLook",
+    "time": "12-04 12:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "星辰大模型Xing4.1-Preview正式发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E6%2598%259F%25E8%25BE%25B0%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bxing4-1-preview%25E6%25AD%25A3%25E5%25BC%258F%25E5%258F%2591%25E5%25B8%2583%2far-AA2iR1GJ&c=10639680983812282297&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14443e3e2f43a084b2cc8e1a074752&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E6%2598%259F%25E8%25BE%25B0%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bxing4-1-preview%25E6%25AD%25A3%25E5%25BC%258F%25E5%258F%2591%25E5%25B8%2583%2far-AA2iR1GJ&c=10639680983812282297&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-04 11:50",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "复旦大学附属中山医院、讯飞医疗联合发布观心大模型 CardioMind 2.0，专科 AI 迈向“会思考”新阶段",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E5%25A4%258D%25E6%2597%25A6%25E5%25A4%25A7%25E5%25AD%25A6%25E9%2599%2584%25E5%25B1%259E%25E4%25B8%25AD%25E5%25B1%25B1%25E5%258C%25BB%25E9%2599%25A2-%25E8%25AE%25AF%25E9%25A3%259E%25E5%258C%25BB%25E7%2596%2597%25E8%2581%2594%25E5%2590%2588%25E5%258F%2591%25E5%25B8%2583%25E8%25A7%2582%25E5%25BF%2583%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-cardiomind-2-0-%25E4%25B8%2593%25E7%25A7%2591-ai-%25E8%25BF%2588%25E5%2590%2591-%25E4%25BC%259A%25E6%2580%259D%25E8%2580%2583-%25E6%2596%25B0%25E9%2598%25B6%25E6%25AE%25B5%2far-AA2iQkva&c=12100735077182751181&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-04 06:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "MiniMax飙涨超38%，2.74万亿参数M4旗舰大模型发布! 港股通信息技术ETF汇添富(526030)指数大涨超2%",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2fminimax%25E9%25A3%2599%25E6%25B6%25A8%25E8%25B6%258538-2-74%25E4%25B8%2587%25E4%25BA%25BF%25E5%258F%2582%25E6%2595%25B0m4%25E6%2597%2597%25E8%2588%25B0%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2591%25E5%25B8%2583-%25E6%25B8%25AF%25E8%2582%25A1%25E9%2580%259A%25E4%25BF%25A1%25E6%2581%25AF%25E6%258A%2580%25E6%259C%25AFetf%25E6%25B1%2587%25E6%25B7%25BB%25E5%25AF%258C-526030-%25E6%258C%2587%25E6%2595%25B0%25E5%25A4%25A7%25E6%25B6%25A8%25E8%25B6%25852%2far-AA2iPupp&c=17968302253552897709&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-04 02:11",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -351,12 +351,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "HackerNews(3)",
-   "Bing新闻(13)"
+   "GameLook(7)",
+   "HackerNews(4)",
+   "Bing新闻(12)"
   ],
   "fail": [
-   "36氪(no entries)",
-   "GameLook(HTTP 502)"
+   "36氪(no entries)"
   ]
  }
 }
