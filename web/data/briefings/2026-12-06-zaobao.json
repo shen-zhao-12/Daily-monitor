@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-06-zaobao",
+ "title": "线口监测早报 · 2026年12月06日(周日)",
+ "shift": "早报",
+ "date": "2026-12-06 00:18",
+ "docx": "../briefings/线口监测早报-2026-12-06.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+    "url": "https://www.ithome.com/1/037/556.htm",
+    "source": "IT之家",
+    "time": "12-05 23:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米",
+    "url": "https://www.ithome.com/1/037/539.htm",
+    "source": "IT之家",
+    "time": "12-05 20:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI",
+    "url": "https://www.ithome.com/1/037/535.htm",
+    "source": "IT之家",
+    "time": "12-05 20:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+    "url": "https://www.ithome.com/1/037/528.htm",
+    "source": "IT之家",
+    "time": "12-05 19:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+    "url": "https://www.ithome.com/1/037/527.htm",
+    "source": "IT之家",
+    "time": "12-05 19:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
+    "url": "https://www.ithome.com/1/037/503.htm",
+    "source": "IT之家",
+    "time": "12-05 17:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+    "url": "https://www.ithome.com/1/037/501.htm",
+    "source": "IT之家",
+    "time": "12-05 17:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人",
+    "url": "https://www.ithome.com/1/037/485.htm",
+    "source": "IT之家",
+    "time": "12-05 16:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见",
+    "url": "https://www.ithome.com/1/037/475.htm",
+    "source": "IT之家",
+    "time": "12-05 16:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "日本开发者向数据黑市投放 6 亿条 AI 假信息，故意建漏洞网站诱捕黑客",
+    "url": "https://www.ithome.com/1/037/468.htm",
+    "source": "IT之家",
+    "time": "12-05 16:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失",
+    "url": "https://www.ithome.com/1/037/457.htm",
+    "source": "IT之家",
+    "time": "12-05 15:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "8年手搓60万行代码，这位杭州AI眼镜CEO，把英伟达CUDA护城河挖开了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110717137_121627717&c=851941674472021379&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 12:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "source": "Hacker News",
+    "time": "12-05 09:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "Hacker News",
+    "time": "12-05 08:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "奔驰将集成Meta AI眼镜 2027年初落地MB.OS车型",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 05:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国芯训国模，炫佳发布视频大模型Kino3.0，收官B轮融资",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0BXWE00&c=3859032029649176243&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 05:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜旗舰新品开启1元预定：或含电致变色与显示版，影像升级至5000万像素",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110544397_447547&c=16605904897611674047&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 00:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "Hacker News",
+    "time": "12-05 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "对话PICO业务负责人李晓凯：Space Pro 瞄准空间计算，AI 眼镜尚在预研",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-04%2fdoc-inkayqim5139728.shtml&c=5963707809692211457&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 19:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "董涛：285B大模型实现完全独立训练",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2591%25A3%25E6%25B6%259B-285b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25AE%259E%25E7%258E%25B0%25E5%25AE%258C%25E5%2585%25A8%25E7%258B%25AC%25E7%25AB%258B%25E8%25AE%25AD%25E7%25BB%2583%2far-AA2iRaFc&c=18002353088174038522&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 17:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "29克、带屏、不带摄像头，NIMO如何取舍AI眼镜？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14394a13654c38b8d7baeeab63746e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A0B25P00&c=15049181438365307315&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 16:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "星辰大模型Xing4.1-Preview正式发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E6%2598%259F%25E8%25BE%25B0%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bxing4-1-preview%25E6%25AD%25A3%25E5%25BC%258F%25E5%258F%2591%25E5%25B8%2583%2far-AA2iR1GJ&c=10639680983812282297&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 11:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "复旦大学附属中山医院、讯飞医疗联合发布观心大模型 CardioMind 2.0，专科 AI 迈向“会思考”新阶段",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E5%25A4%258D%25E6%2597%25A6%25E5%25A4%25A7%25E5%25AD%25A6%25E9%2599%2584%25E5%25B1%259E%25E4%25B8%25AD%25E5%25B1%25B1%25E5%258C%25BB%25E9%2599%25A2-%25E8%25AE%25AF%25E9%25A3%259E%25E5%258C%25BB%25E7%2596%2597%25E8%2581%2594%25E5%2590%2588%25E5%258F%2591%25E5%25B8%2583%25E8%25A7%2582%25E5%25BF%2583%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-cardiomind-2-0-%25E4%25B8%2593%25E7%25A7%2591-ai-%25E8%25BF%2588%25E5%2590%2591-%25E4%25BC%259A%25E6%2580%259D%25E8%2580%2583-%25E6%2596%25B0%25E9%2598%25B6%25E6%25AE%25B5%2far-AA2iQkva&c=12100735077182751181&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 06:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "MiniMax飙涨超38%，2.74万亿参数M4旗舰大模型发布! 港股通信息技术ETF汇添富(526030)指数大涨超2%",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1439488de147deae05d120a5049769&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2fminimax%25E9%25A3%2599%25E6%25B6%25A8%25E8%25B6%258538-2-74%25E4%25B8%2587%25E4%25BA%25BF%25E5%258F%2582%25E6%2595%25B0m4%25E6%2597%2597%25E8%2588%25B0%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2591%25E5%25B8%2583-%25E6%25B8%25AF%25E8%2582%25A1%25E9%2580%259A%25E4%25BF%25A1%25E6%2581%25AF%25E6%258A%2580%25E6%259C%25AFetf%25E6%25B1%2587%25E6%25B7%25BB%25E5%25AF%258C-526030-%25E6%258C%2587%25E6%2595%25B0%25E5%25A4%25A7%25E6%25B6%25A8%25E8%25B6%25852%2far-AA2iPupp&c=17968302253552897709&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 02:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务",
+    "url": "https://www.ithome.com/1/037/491.htm",
+    "source": "IT之家",
+    "time": "12-05 17:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "广汽埃安隔空喊话特斯拉比拼辅助驾驶：马斯克称“智驾纽北 2.0”很酷，埃安 N60 曾实现智驾纽北零接管",
+    "url": "https://www.ithome.com/1/037/547.htm",
+    "source": "IT之家",
+    "time": "12-05 21:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "礼来宣布国内首个口服 GLP-1 减重药“穆优达”开卖，电商预售 666 元起",
+    "url": "https://www.ithome.com/1/037/536.htm",
+    "source": "IT之家",
+    "time": "12-05 20:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "荣耀中国区人事调整：林林调任电商部长，“荣耀平板利用哥”接任全场景业务部部长",
+    "url": "https://www.ithome.com/1/037/490.htm",
+    "source": "IT之家",
+    "time": "12-05 17:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《仙剑奇侠传三：重制》游戏官宣正式立项",
+    "url": "https://www.ithome.com/1/037/518.htm",
+    "source": "IT之家",
+    "time": "12-05 18:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "米哈游推出《崩坏：星穹铁道》昔涟往昔的涟漪头戴式耳机，688 元",
+    "url": "https://www.ithome.com/1/037/455.htm",
+    "source": "IT之家",
+    "time": "12-05 15:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "HackerNews(3)",
+   "Bing新闻(13)"
+  ],
+  "fail": [
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
+  ]
+ }
+}
