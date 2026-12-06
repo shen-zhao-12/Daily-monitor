@@ -1,0 +1,273 @@
+{
+ "id": "2026-12-07-zaobao",
+ "title": "线口监测早报 · 2026年12月07日(周一)",
+ "shift": "早报",
+ "date": "2026-12-07 00:18",
+ "docx": "../briefings/线口监测早报-2026-12-07.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+    "url": "https://www.ithome.com/1/037/792.htm",
+    "source": "IT之家",
+    "time": "12-06 23:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
+    "url": "https://www.ithome.com/1/037/778.htm",
+    "source": "IT之家",
+    "time": "12-06 21:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
+    "url": "https://www.ithome.com/1/037/763.htm",
+    "source": "IT之家",
+    "time": "12-06 19:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况",
+    "url": "https://www.ithome.com/1/037/753.htm",
+    "source": "IT之家",
+    "time": "12-06 18:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日",
+    "url": "https://www.ithome.com/1/037/751.htm",
+    "source": "IT之家",
+    "time": "12-06 18:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
+    "url": "https://www.ithome.com/1/037/721.htm",
+    "source": "IT之家",
+    "time": "12-06 17:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "source": "Hacker News",
+    "time": "12-06 12:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "source": "Hacker News",
+    "time": "12-06 10:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国内大模型公司集体盯上机器人 拥抱具身智能新趋势",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae208834c0f97511da59ab66e0e&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261206%2f50007843_all.html&c=7697523182904727227&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-06 10:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source": "Hacker News",
+    "time": "12-06 01:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Meta与德国盲人协会DBSV合作：共同研究AI眼镜对视障人士的实际效用",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110873228_447547&c=7986015030051921731&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-06 00:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "全球每2副AI眼镜1副“东莞造”",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%25A8%25E7%2590%2583%25E6%25AF%258F2%25E5%2589%25AFai%25E7%259C%25BC%25E9%2595%259C1%25E5%2589%25AF-%25E4%25B8%259C%25E8%258E%259E%25E9%2580%25A0%2far-AA2iWN50&c=17293519744494435723&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-06 00:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "奔驰将集成Meta AI眼镜 2027年初落地MB.OS车型",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 19:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜旗舰新品开启1元预定：或含电致变色与显示版，影像升级至5000万像素",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110544397_447547&c=16605904897611674047&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-05 00:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
+    "url": "https://www.ithome.com/1/037/777.htm",
+    "source": "IT之家",
+    "time": "12-06 21:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质",
+    "url": "https://www.ithome.com/1/037/713.htm",
+    "source": "IT之家",
+    "time": "12-06 17:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "2027 款岚图泰山 12 月 8 日上市：华为乾崑智驾 + 鸿蒙座舱，预售 43.99 万元",
+    "url": "https://www.ithome.com/1/037/769.htm",
+    "source": "IT之家",
+    "time": "12-06 21:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地",
+    "url": "https://www.ithome.com/1/037/704.htm",
+    "source": "IT之家",
+    "time": "12-06 16:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
+    "url": "https://www.ithome.com/1/037/781.htm",
+    "source": "IT之家",
+    "time": "12-06 22:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "英伟达 Game Ready 621.47 驱动引发用户投诉：黑屏、多款虚幻 5 游戏崩溃",
+    "url": "https://www.ithome.com/1/037/760.htm",
+    "source": "IT之家",
+    "time": "12-06 19:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "上映 17 天，大逃杀电影《饥饿游戏：收获日出》中国内地票房破 8000 万",
+    "url": "https://www.ithome.com/1/037/710.htm",
+    "source": "IT之家",
+    "time": "12-06 16:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+    "url": "https://www.ithome.com/1/037/707.htm",
+    "source": "IT之家",
+    "time": "12-06 16:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(0)",
+   "HackerNews(9)",
+   "Bing新闻(6)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
