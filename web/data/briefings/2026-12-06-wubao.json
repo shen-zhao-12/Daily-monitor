@@ -2,10 +2,21 @@
  "id": "2026-12-06-wubao",
  "title": "线口监测午报 · 2026年12月06日(周日)",
  "shift": "午报",
- "date": "2026-12-06 15:41",
+ "date": "2026-12-06 16:54",
  "docx": "../briefings/线口监测午报-2026-12-06.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题",
+    "url": "https://www.ithome.com/1/037/692.htm",
+    "source": "IT之家",
+    "time": "12-06 15:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU",
@@ -118,21 +129,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑",
-    "url": "https://www.ithome.com/1/037/607.htm",
-    "source": "IT之家",
-    "time": "12-06 10:06",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
-    "url": "https://www.ithome.com/1/037/593.htm",
-    "source": "IT之家",
-    "time": "12-06 09:06",
+    "title": "通用大模型冲击机器人操作 具身智能公司重估路线",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522da1152477a9a8a7e6a40832f9f&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E9%2580%259A%25E7%2594%25A8%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%2586%25B2%25E5%2587%25BB%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E6%2593%258D%25E4%25BD%259C-%25E5%2585%25B7%25E8%25BA%25AB%25E6%2599%25BA%25E8%2583%25BD%25E5%2585%25AC%25E5%258F%25B8%25E9%2587%258D%25E4%25BC%25B0%25E8%25B7%25AF%25E7%25BA%25BF%2far-AA2iXngh&c=13163306761392519529&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-06 04:24",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -152,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "Meta与德国盲人协会DBSV合作：共同研究AI眼镜对视障人士的实际效用",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15119c2d554701b0c126629406c0cd&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110873228_447547&c=7986015030051921731&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522dc61314588a4dd805851f432bf&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110873228_447547&c=7986015030051921731&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-06 00:36",
     "summary": "",
@@ -163,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "全球每2副AI眼镜1副“东莞造”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15119c2d554701b0c126629406c0cd&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%25A8%25E7%2590%2583%25E6%25AF%258F2%25E5%2589%25AFai%25E7%259C%25BC%25E9%2595%259C1%25E5%2589%25AF-%25E4%25B8%259C%25E8%258E%259E%25E9%2580%25A0%2far-AA2iWN50&c=17293519744494435723&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522dc61314588a4dd805851f432bf&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%25A8%25E7%2590%2583%25E6%25AF%258F2%25E5%2589%25AFai%25E7%259C%25BC%25E9%2595%259C1%25E5%2589%25AF-%25E4%25B8%259C%25E8%258E%259E%25E9%2580%25A0%2far-AA2iWN50&c=17293519744494435723&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-06 00:24",
     "summary": "",
@@ -174,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "国内大模型公司集体盯上机器人 拥抱具身智能新趋势",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15119a124c4985a37f95a5885bddda&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261206%2f50007843_all.html&c=7697523182904727227&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522da1152477a9a8a7e6a40832f9f&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261206%2f50007843_all.html&c=7697523182904727227&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-05 20:13",
     "summary": "",
@@ -185,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "奔驰将集成Meta AI眼镜 2027年初落地MB.OS车型",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15119c2d554701b0c126629406c0cd&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522dc61314588a4dd805851f432bf&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-05 19:30",
     "summary": "",
@@ -195,10 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "当大模型与具身智能握手，「混合AI」又近了一步",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15119a124c4985a37f95a5885bddda&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110640166_390251&c=12025462537338228284&mkt=en-us",
+    "title": "小米AI眼镜旗舰新品开启1元预定：或含电致变色与显示版，影像升级至5000万像素",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522dc61314588a4dd805851f432bf&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110544397_447547&c=16605904897611674047&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-05 09:02",
+    "time": "12-05 00:46",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -206,30 +206,51 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "小米AI眼镜旗舰新品开启1元预定：或含电致变色与显示版，影像升级至5000万像素",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15119c2d554701b0c126629406c0cd&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110544397_447547&c=16605904897611674047&mkt=en-us",
+    "title": "对话PICO业务负责人李晓凯：Space Pro 瞄准空间计算，AI 眼镜尚在预研",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522dc61314588a4dd805851f432bf&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-04%2fdoc-inkayqim5139728.shtml&c=5963707809692211457&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-05 00:46",
+    "time": "12-04 19:56",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
-   }
-  ],
-  "机器人/AI硬件": [
+   },
    {
-    "beat": "机器人/AI硬件",
-    "title": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
-    "url": "https://www.ithome.com/1/037/591.htm",
-    "source": "IT之家",
-    "time": "12-06 08:59",
+    "beat": "AI/大模型",
+    "title": "董涛：285B大模型实现完全独立训练",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1522da1152477a9a8a7e6a40832f9f&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2591%25A3%25E6%25B6%259B-285b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25AE%259E%25E7%258E%25B0%25E5%25AE%258C%25E5%2585%25A8%25E7%258B%25AC%25E7%25AB%258B%25E8%25AE%25AD%25E7%25BB%2583%2far-AA2iRaFc&c=18002353088174038522&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-04 17:29",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
+  "机器人/AI硬件": [],
   "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地",
+    "url": "https://www.ithome.com/1/037/704.htm",
+    "source": "IT之家",
+    "time": "12-06 16:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "中国电信启动低空新型基础设施建设工程，并成立全国飞行服务运营团队",
+    "url": "https://www.ithome.com/1/037/690.htm",
+    "source": "IT之家",
+    "time": "12-06 15:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "无人驾驶/低空/智慧出行",
     "title": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
@@ -244,6 +265,28 @@
   ],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "上映 17 天，大逃杀电影《饥饿游戏：收获日出》中国内地票房破 8000 万",
+    "url": "https://www.ithome.com/1/037/710.htm",
+    "source": "IT之家",
+    "time": "12-06 16:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+    "url": "https://www.ithome.com/1/037/707.htm",
+    "source": "IT之家",
+    "time": "12-06 16:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "2026 年 EA 永久关停 15 款游戏，《圣歌》《真实赛车 3》等在列",
@@ -261,39 +304,6 @@
     "url": "https://www.ithome.com/1/037/648.htm",
     "source": "IT之家",
     "time": "12-06 12:12",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "威世智收购桌游定制平台 Hero Forge，未来有望直接推出《龙与地下城》官方微缩游戏模型",
-    "url": "https://www.ithome.com/1/037/603.htm",
-    "source": "IT之家",
-    "time": "12-06 09:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "《仙剑奇侠传四：重制》游戏硬件配置要求曝光，最低需 RTX 2060 SUPER 显卡",
-    "url": "https://www.ithome.com/1/037/602.htm",
-    "source": "IT之家",
-    "time": "12-06 09:50",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "VR Games Showcase 特别活动定档 12 月 9 日，将展示超 20 款虚拟现实游戏作品",
-    "url": "https://www.ithome.com/1/037/601.htm",
-    "source": "IT之家",
-    "time": "12-06 09:46",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -322,28 +332,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起",
-    "url": "https://www.ithome.com/1/037/611.htm",
-    "source": "IT之家",
-    "time": "12-06 10:33",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "泰坦军团“G3280W”31.5 英寸显示器发售：4K 240HZ QD-OLED 配双扬，5555 元（国补后 4999.5 元）",
-    "url": "https://www.ithome.com/1/037/590.htm",
-    "source": "IT之家",
-    "time": "12-06 08:58",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ]
  },
@@ -353,7 +341,7 @@
    "IT之家(60)",
    "GameLook(0)",
    "HackerNews(6)",
-   "Bing新闻(8)"
+   "Bing新闻(9)"
   ],
   "fail": [
    "36氪(no entries)"
