@@ -2,7 +2,7 @@
  "id": "2026-12-07-zaobao",
  "title": "线口监测早报 · 2026年12月07日(周一)",
  "shift": "早报",
- "date": "2026-12-07 00:18",
+ "date": "2026-12-07 00:59",
  "docx": "../briefings/线口监测早报-2026-12-07.docx",
  "sections": {
   "AI/大模型": [
@@ -12,6 +12,17 @@
     "url": "https://www.ithome.com/1/037/792.htm",
     "source": "IT之家",
     "time": "12-06 23:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "source": "Hacker News",
+    "time": "12-06 22:46",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -85,6 +96,17 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "阿里千问AI眼镜N1系列推送OTA 1.8.0：新增通话/媒体录音、视频超级夜景与瞬间抓拍",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b159473133542a1bfff00dd0381e6ff&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111166401_447547&c=11430065849333688985&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-06 10:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
     "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
     "source": "Hacker News",
@@ -97,7 +119,7 @@
    {
     "beat": "AI/大模型",
     "title": "国内大模型公司集体盯上机器人 拥抱具身智能新趋势",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae208834c0f97511da59ab66e0e&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261206%2f50007843_all.html&c=7697523182904727227&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b159471fcfb490389f918db65caec87&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261206%2f50007843_all.html&c=7697523182904727227&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-06 10:13",
     "summary": "",
@@ -119,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "Meta与德国盲人协会DBSV合作：共同研究AI眼镜对视障人士的实际效用",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110873228_447547&c=7986015030051921731&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b159473133542a1bfff00dd0381e6ff&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110873228_447547&c=7986015030051921731&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-06 00:36",
     "summary": "",
@@ -130,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "全球每2副AI眼镜1副“东莞造”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%25A8%25E7%2590%2583%25E6%25AF%258F2%25E5%2589%25AFai%25E7%259C%25BC%25E9%2595%259C1%25E5%2589%25AF-%25E4%25B8%259C%25E8%258E%259E%25E9%2580%25A0%2far-AA2iWN50&c=17293519744494435723&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b159473133542a1bfff00dd0381e6ff&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%25A8%25E7%2590%2583%25E6%25AF%258F2%25E5%2589%25AFai%25E7%259C%25BC%25E9%2595%259C1%25E5%2589%25AF-%25E4%25B8%259C%25E8%258E%259E%25E9%2580%25A0%2far-AA2iWN50&c=17293519744494435723&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-06 00:24",
     "summary": "",
@@ -141,20 +163,9 @@
    {
     "beat": "AI/大模型",
     "title": "奔驰将集成Meta AI眼镜 2027年初落地MB.OS车型",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b159473133542a1bfff00dd0381e6ff&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261205A0C66F00&c=7948005562438880042&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-05 19:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "小米AI眼镜旗舰新品开启1元预定：或含电致变色与显示版，影像升级至5000万像素",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ae4556843f3a481cd782ba2dbc3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1110544397_447547&c=16605904897611674047&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-05 00:46",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -263,8 +274,8 @@
   "ok": [
    "IT之家(60)",
    "GameLook(0)",
-   "HackerNews(9)",
-   "Bing新闻(6)"
+   "HackerNews(11)",
+   "Bing新闻(5)"
   ],
   "fail": [
    "36氪(no entries)"
