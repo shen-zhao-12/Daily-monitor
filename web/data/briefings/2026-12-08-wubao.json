@@ -2,10 +2,21 @@
  "id": "2026-12-08-wubao",
  "title": "线口监测午报 · 2026年12月08日(周二)",
  "shift": "午报",
- "date": "2026-12-08 18:58",
+ "date": "2026-12-08 19:52",
  "docx": "../briefings/线口监测午报-2026-12-08.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "因苹果审核收紧：氛围编程平台 Anything 将于 12 月 11 日停止 AI 应用构建，明年 1 月关闭托管服务",
+    "url": "https://www.ithome.com/1/038/838.htm",
+    "source": "IT之家",
+    "time": "12-08 19:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序",
@@ -63,8 +74,30 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "阿里巴巴新一代视频生成大模型HappyWan正式发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ef9f7f3c4b22accdc60a4ea779c7&url=https%3a%2f%2fwww.yicai.com%2fnews%2f103471890.html&c=9951008156020606339&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 11:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "阿里发布HappyWan视频大模型 单次可生成45秒成片",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ef9f7f3c4b22accdc60a4ea779c7&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fentertainment%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E9%2598%25BF%25E9%2587%258C%25E5%258F%2591%25E5%25B8%2583happywan%25E8%25A7%2586%25E9%25A2%2591%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-%25E5%258D%2595%25E6%25AC%25A1%25E5%258F%25AF%25E7%2594%259F%25E6%2588%259045%25E7%25A7%2592%25E6%2588%2590%25E7%2589%2587%2far-AA2j6k3H&c=11361541091914358807&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 10:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "阿里视频大模型HappyWan发布：45秒直出，一次成片",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2d927cb493c8bb095d6e83bb0fc&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111732032_121627717&c=77648351053220961&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ef9f7f3c4b22accdc60a4ea779c7&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111732032_121627717&c=77648351053220961&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-08 09:33",
     "summary": "",
@@ -75,7 +108,7 @@
    {
     "beat": "AI/大模型",
     "title": "阿里新一代视频生成大模型HappyWan发布；张朝阳：AI算法的投资回报仍是问题｜早资道",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2d927cb493c8bb095d6e83bb0fc&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111728021_120952561&c=1795804480931173730&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ef9f7f3c4b22accdc60a4ea779c7&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111728021_120952561&c=1795804480931173730&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-08 09:27",
     "summary": "",
@@ -86,7 +119,7 @@
    {
     "beat": "AI/大模型",
     "title": "虹软科技(688088.SH)：车载、AI眼镜、商拍、具身智能机器人均是公司重点布局方向",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2599%25B9%25E8%25BD%25AF%25E7%25A7%2591%25E6%258A%2580688088sh-%25E8%25BD%25A6%25E8%25BD%25BD-ai%25E7%259C%25BC%25E9%2595%259C-%25E5%2595%2586%25E6%258B%258D-%25E5%2585%25B7%25E8%25BA%25AB%25E6%2599%25BA%25E8%2583%25BD%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E5%259D%2587%25E6%2598%25AF%25E5%2585%25AC%25E5%258F%25B8%25E9%2587%258D%25E7%2582%25B9%25E5%25B8%2583%25E5%25B1%2580%25E6%2596%25B9%25E5%2590%2591%2far-AA2j5RJj&c=4733630215815836835&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17efa075814813ae8029912a1c6d1e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E8%2599%25B9%25E8%25BD%25AF%25E7%25A7%2591%25E6%258A%2580-688088-sh-%25E8%25BD%25A6%25E8%25BD%25BD-ai%25E7%259C%25BC%25E9%2595%259C-%25E5%2595%2586%25E6%258B%258D-%25E5%2585%25B7%25E8%25BA%25AB%25E6%2599%25BA%25E8%2583%25BD%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E5%259D%2587%25E6%2598%25AF%25E5%2585%25AC%25E5%258F%25B8%25E9%2587%258D%25E7%2582%25B9%25E5%25B8%2583%25E5%25B1%2580%25E6%2596%25B9%25E5%2590%2591%2far-AA2j5RJj&c=11138237613739096951&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-08 09:11",
     "summary": "",
@@ -97,7 +130,7 @@
    {
     "beat": "AI/大模型",
     "title": "虹软科技(688088.SH)：以AI眼镜为代表的新一代智能终端正在推动人机交互模式的演进",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%2599%25B9%25E8%25BD%25AF%25E7%25A7%2591%25E6%258A%2580-688088-sh-%25E4%25BB%25A5ai%25E7%259C%25BC%25E9%2595%259C%25E4%25B8%25BA%25E4%25BB%25A3%25E8%25A1%25A8%25E7%259A%2584%25E6%2596%25B0%25E4%25B8%2580%25E4%25BB%25A3%25E6%2599%25BA%25E8%2583%25BD%25E7%25BB%2588%25E7%25AB%25AF%25E6%25AD%25A3%25E5%259C%25A8%25E6%258E%25A8%25E5%258A%25A8%25E4%25BA%25BA%25E6%259C%25BA%25E4%25BA%25A4%25E4%25BA%2592%25E6%25A8%25A1%25E5%25BC%258F%25E7%259A%2584%25E6%25BC%2594%25E8%25BF%259B%2far-AA2j5FBV&c=14749550281683008789&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17efa075814813ae8029912a1c6d1e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%2599%25B9%25E8%25BD%25AF%25E7%25A7%2591%25E6%258A%2580-688088-sh-%25E4%25BB%25A5ai%25E7%259C%25BC%25E9%2595%259C%25E4%25B8%25BA%25E4%25BB%25A3%25E8%25A1%25A8%25E7%259A%2584%25E6%2596%25B0%25E4%25B8%2580%25E4%25BB%25A3%25E6%2599%25BA%25E8%2583%25BD%25E7%25BB%2588%25E7%25AB%25AF%25E6%25AD%25A3%25E5%259C%25A8%25E6%258E%25A8%25E5%258A%25A8%25E4%25BA%25BA%25E6%259C%25BA%25E4%25BA%25A4%25E4%25BA%2592%25E6%25A8%25A1%25E5%25BC%258F%25E7%259A%2584%25E6%25BC%2594%25E8%25BF%259B%2far-AA2j5FBV&c=14749550281683008789&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-08 09:10",
     "summary": "",
@@ -119,20 +152,9 @@
    {
     "beat": "AI/大模型",
     "title": "雷鸟完成C轮引资百亿估值：传统眼镜巨头入局AI眼镜赛道",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E9%259B%25B7%25E9%25B8%259F%25E5%25AE%258C%25E6%2588%2590c%25E8%25BD%25AE%25E5%25BC%2595%25E8%25B5%2584%25E7%2599%25BE%25E4%25BA%25BF%25E4%25BC%25B0%25E5%2580%25BC-%25E4%25BC%25A0%25E7%25BB%259F%25E7%259C%25BC%25E9%2595%259C%25E5%25B7%25A8%25E5%25A4%25B4%25E5%2585%25A5%25E5%25B1%2580ai%25E7%259C%25BC%25E9%2595%259C%25E8%25B5%259B%25E9%2581%2593%2far-AA2j5zgP&c=8320334910241644022&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17efa075814813ae8029912a1c6d1e&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E9%259B%25B7%25E9%25B8%259F%25E5%25AE%258C%25E6%2588%2590c%25E8%25BD%25AE%25E5%25BC%2595%25E8%25B5%2584%25E7%2599%25BE%25E4%25BA%25BF%25E4%25BC%25B0%25E5%2580%25BC-%25E4%25BC%25A0%25E7%25BB%259F%25E7%259C%25BC%25E9%2595%259C%25E5%25B7%25A8%25E5%25A4%25B4%25E5%2585%25A5%25E5%25B1%2580ai%25E7%259C%25BC%25E9%2595%259C%25E8%25B5%259B%25E9%2581%2593%2far-AA2j5zgP&c=8320334910241644022&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-08 07:19",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "莫界科技融资10亿：造出最轻有显AI眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fnews.sina.cn%2fsx%2f2026-12-08%2fdetail-inkckxvs6095452.d.html%3fvt%3d4&c=16711868161417695148&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-08 02:43",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -201,6 +223,28 @@
    }
   ],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "军事模拟游戏《战争雷霆》将于明年关闭旗下官方论坛，社区整体迁至 Discord",
+    "url": "https://www.ithome.com/1/038/834.htm",
+    "source": "IT之家",
+    "time": "12-08 18:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Sensor Tower：2026 年 11 月中国手游厂商全球吸金 19 亿美元，腾讯蝉联榜首、米哈游收入环比增长 78%",
+    "url": "https://www.ithome.com/1/038/831.htm",
+    "source": "IT之家",
+    "time": "12-08 18:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "前《魔兽世界》首席设计师的游戏《Arkheron》将关服：8000 万美元、六年开发，最终仅上线 35 天",
@@ -288,39 +332,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "短剧爆火，“手游短剧化”是下一个游戏圈金矿？",
-    "url": "http://www.gamelook.com.cn/2026/12/608129/",
-    "source": "GameLook",
-    "time": "12-08 10:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "“万物皆可自走棋”，七年后游戏圈变成现实？",
-    "url": "http://www.gamelook.com.cn/2026/12/608112/",
-    "source": "GameLook",
-    "time": "12-08 10:55",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "游戏变地砖！玩家热议上海徐汇“游戏星光大道”，米哈游叠纸鹰角莉莉丝齐登场",
-    "url": "http://www.gamelook.com.cn/2026/12/608162/",
-    "source": "GameLook",
-    "time": "12-08 10:44",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": [
@@ -334,17 +345,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "2199 → 国补后 1159 元：虎牌 TIGER 进口 IH 电磁加热土锅釜电饭煲 12.12 新低",
-    "url": "https://www.ithome.com/1/038/675.htm",
-    "source": "IT之家",
-    "time": "12-08 15:53",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ]
  },
@@ -352,12 +352,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(16)",
    "HackerNews(3)",
    "Bing新闻(14)"
   ],
   "fail": [
-   "36氪(no entries)"
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
   ]
  }
 }
