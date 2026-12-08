@@ -1,0 +1,363 @@
+{
+ "id": "2026-12-08-wubao",
+ "title": "线口监测午报 · 2026年12月08日(周二)",
+ "shift": "午报",
+ "date": "2026-12-08 18:58",
+ "docx": "../briefings/线口监测午报-2026-12-08.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序",
+    "url": "https://www.ithome.com/1/038/777.htm",
+    "source": "IT之家",
+    "time": "12-08 17:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
+    "url": "https://www.ithome.com/1/038/774.htm",
+    "source": "IT之家",
+    "time": "12-08 17:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称 AI 内容创作平台 Higgsfield 估值四个月翻两倍，已接近 150 亿美元",
+    "url": "https://www.ithome.com/1/038/759.htm",
+    "source": "IT之家",
+    "time": "12-08 17:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为 Mate XTs 非凡大师等机型 HarmonyOS 7.0.0.130 版本升级不限量开放，新增 AI 快捷栏等",
+    "url": "https://www.ithome.com/1/038/741.htm",
+    "source": "IT之家",
+    "time": "12-08 17:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "《雷曼：传奇再叙》藏彩蛋，暗讽某些游戏公司大量使用 AI",
+    "url": "https://www.ithome.com/1/038/701.htm",
+    "source": "IT之家",
+    "time": "12-08 16:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "阿里视频大模型HappyWan发布：45秒直出，一次成片",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2d927cb493c8bb095d6e83bb0fc&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111732032_121627717&c=77648351053220961&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 09:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "阿里新一代视频生成大模型HappyWan发布；张朝阳：AI算法的投资回报仍是问题｜早资道",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2d927cb493c8bb095d6e83bb0fc&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111728021_120952561&c=1795804480931173730&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 09:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "虹软科技(688088.SH)：车载、AI眼镜、商拍、具身智能机器人均是公司重点布局方向",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E8%2599%25B9%25E8%25BD%25AF%25E7%25A7%2591%25E6%258A%2580688088sh-%25E8%25BD%25A6%25E8%25BD%25BD-ai%25E7%259C%25BC%25E9%2595%259C-%25E5%2595%2586%25E6%258B%258D-%25E5%2585%25B7%25E8%25BA%25AB%25E6%2599%25BA%25E8%2583%25BD%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E5%259D%2587%25E6%2598%25AF%25E5%2585%25AC%25E5%258F%25B8%25E9%2587%258D%25E7%2582%25B9%25E5%25B8%2583%25E5%25B1%2580%25E6%2596%25B9%25E5%2590%2591%2far-AA2j5RJj&c=4733630215815836835&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 09:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "虹软科技(688088.SH)：以AI眼镜为代表的新一代智能终端正在推动人机交互模式的演进",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%2599%25B9%25E8%25BD%25AF%25E7%25A7%2591%25E6%258A%2580-688088-sh-%25E4%25BB%25A5ai%25E7%259C%25BC%25E9%2595%259C%25E4%25B8%25BA%25E4%25BB%25A3%25E8%25A1%25A8%25E7%259A%2584%25E6%2596%25B0%25E4%25B8%2580%25E4%25BB%25A3%25E6%2599%25BA%25E8%2583%25BD%25E7%25BB%2588%25E7%25AB%25AF%25E6%25AD%25A3%25E5%259C%25A8%25E6%258E%25A8%25E5%258A%25A8%25E4%25BA%25BA%25E6%259C%25BA%25E4%25BA%25A4%25E4%25BA%2592%25E6%25A8%25A1%25E5%25BC%258F%25E7%259A%2584%25E6%25BC%2594%25E8%25BF%259B%2far-AA2j5FBV&c=14749550281683008789&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 09:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "source": "Hacker News",
+    "time": "12-08 07:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "雷鸟完成C轮引资百亿估值：传统眼镜巨头入局AI眼镜赛道",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E9%259B%25B7%25E9%25B8%259F%25E5%25AE%258C%25E6%2588%2590c%25E8%25BD%25AE%25E5%25BC%2595%25E8%25B5%2584%25E7%2599%25BE%25E4%25BA%25BF%25E4%25BC%25B0%25E5%2580%25BC-%25E4%25BC%25A0%25E7%25BB%259F%25E7%259C%25BC%25E9%2595%259C%25E5%25B7%25A8%25E5%25A4%25B4%25E5%2585%25A5%25E5%25B1%2580ai%25E7%259C%25BC%25E9%2595%259C%25E8%25B5%259B%25E9%2581%2593%2far-AA2j5zgP&c=8320334910241644022&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 07:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "莫界科技融资10亿：造出最轻有显AI眼镜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e2dab87a4e7cbb8d0663391c8cb0&url=https%3a%2f%2fnews.sina.cn%2fsx%2f2026-12-08%2fdetail-inkckxvs6095452.d.html%3fvt%3d4&c=16711868161417695148&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 02:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
+    "url": "https://www.ithome.com/1/038/767.htm",
+    "source": "IT之家",
+    "time": "12-08 17:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "千寻智能开源具身基础模型 Spirit v1.8：预训练 500 小时性能超上代 5000 小时版本",
+    "url": "https://www.ithome.com/1/038/765.htm",
+    "source": "IT之家",
+    "time": "12-08 17:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "国内首个智驾险在北京试点落地：首批覆盖小米、理想、赛力斯等八家车企",
+    "url": "https://www.ithome.com/1/038/822.htm",
+    "source": "IT之家",
+    "time": "12-08 18:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "李斌：蔚来二手车智驾常态付费订阅用户约 8000 人，渗透率接近 20%",
+    "url": "https://www.ithome.com/1/038/744.htm",
+    "source": "IT之家",
+    "time": "12-08 17:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "日本电商平台 PAL CLOSET 遭黑客攻击，约 960 万条会员信息泄露",
+    "url": "https://www.ithome.com/1/038/735.htm",
+    "source": "IT之家",
+    "time": "12-08 17:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "前《魔兽世界》首席设计师的游戏《Arkheron》将关服：8000 万美元、六年开发，最终仅上线 35 天",
+    "url": "https://www.ithome.com/1/038/828.htm",
+    "source": "IT之家",
+    "time": "12-08 18:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "卡普空：《鬼武者：剑之道》游戏销量突破 200 万",
+    "url": "https://www.ithome.com/1/038/827.htm",
+    "source": "IT之家",
+    "time": "12-08 18:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "3v3 格斗游戏《恐龙战队：能量之战》在线服务将于 12 月 31 日关闭，玩家仍可游玩离线模式",
+    "url": "https://www.ithome.com/1/038/826.htm",
+    "source": "IT之家",
+    "time": "12-08 18:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "TGA 2026 亮相：腾讯《穿越火线：潜伏》先导预告公开，CF 买断制单机叙事游戏",
+    "url": "https://www.ithome.com/1/038/803.htm",
+    "source": "IT之家",
+    "time": "12-08 18:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "国内首家：腾讯 WorkBuddy 宣布接入苹果 Keynote 讲演、Pages 文稿与 Numbers 表格",
+    "url": "https://www.ithome.com/1/038/783.htm",
+    "source": "IT之家",
+    "time": "12-08 17:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "消息称 Valve 旗下多款使用初代 Source 引擎的游戏存在远程代码执行漏洞，已被黑客用于实际攻击",
+    "url": "https://www.ithome.com/1/038/763.htm",
+    "source": "IT之家",
+    "time": "12-08 17:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "EPOMAKER 推出 Strike 入耳式游戏耳机：11mm 动圈单元，0.78mm 2-Pin 接口",
+    "url": "https://www.ithome.com/1/038/713.htm",
+    "source": "IT之家",
+    "time": "12-08 16:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯《归环》「再日谈测试」开启招募，PC 推荐 i7-10700、16GB 内存及 RTX 3060 级配置",
+    "url": "https://www.ithome.com/1/038/704.htm",
+    "source": "IT之家",
+    "time": "12-08 16:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "短剧爆火，“手游短剧化”是下一个游戏圈金矿？",
+    "url": "http://www.gamelook.com.cn/2026/12/608129/",
+    "source": "GameLook",
+    "time": "12-08 10:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "“万物皆可自走棋”，七年后游戏圈变成现实？",
+    "url": "http://www.gamelook.com.cn/2026/12/608112/",
+    "source": "GameLook",
+    "time": "12-08 10:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏变地砖！玩家热议上海徐汇“游戏星光大道”，米哈游叠纸鹰角莉莉丝齐登场",
+    "url": "http://www.gamelook.com.cn/2026/12/608162/",
+    "source": "GameLook",
+    "time": "12-08 10:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "乘联分会报告披露小米汽车 11 月销量数据：零售 / 批发均为 51,254 辆",
+    "url": "https://www.ithome.com/1/038/720.htm",
+    "source": "IT之家",
+    "time": "12-08 16:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "2199 → 国补后 1159 元：虎牌 TIGER 进口 IH 电磁加热土锅釜电饭煲 12.12 新低",
+    "url": "https://www.ithome.com/1/038/675.htm",
+    "source": "IT之家",
+    "time": "12-08 15:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(16)",
+   "HackerNews(3)",
+   "Bing新闻(14)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
