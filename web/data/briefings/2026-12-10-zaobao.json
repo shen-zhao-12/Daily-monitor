@@ -2,10 +2,43 @@
  "id": "2026-12-10-zaobao",
  "title": "线口监测早报 · 2026年12月10日(周四)",
  "shift": "早报",
- "date": "2026-12-10 06:19",
+ "date": "2026-12-10 07:21",
  "docx": "../briefings/线口监测早报-2026-12-10.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 公布 ChatGPT 单次查询能耗数据：耗电中位数约 0.33 瓦时",
+    "url": "https://www.ithome.com/1/039/579.htm",
+    "source": "IT之家",
+    "time": "12-10 07:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "source": "Hacker News",
+    "time": "12-10 05:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "source": "Hacker News",
+    "time": "12-10 05:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "France bill would jail Monero and crypto-mixer users for five years",
@@ -63,17 +96,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "18款新品将首发，“东莞AI与美好生活新品发布会”12月4日登陆澳门",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e6e4074b93917e329926e87633&url=https%3a%2f%2fwww.xkb.com.cn%2farticleDetail%2f542522&c=15691538412575148138&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-09 22:18",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "谷歌推出企业版 Gemini 智能体：支持 OpenAI、Anthropic 模型，可自动选择底层 AI",
     "url": "https://www.ithome.com/1/039/527.htm",
     "source": "IT之家",
@@ -118,17 +140,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "深度体验Rokid与夸克AI眼镜：智能眼镜功能如何重塑日常通勤与创作？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e6e4074b93917e329926e87633&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112560839_122645258&c=16031121871602193811&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-09 20:18",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入",
     "url": "https://www.ithome.com/1/039/488.htm",
     "source": "IT之家",
@@ -151,10 +162,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Rapidus 发布 Rapidus DREAM，整合仿真、数字孪生与 AI",
-    "url": "https://www.ithome.com/1/039/483.htm",
-    "source": "IT之家",
-    "time": "12-09 19:18",
+    "title": "中国电信发布星辰大模型新版本 国产算力训练加速智能体落地",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e283d543458b8db10e5487afc5a4&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E4%25B8%25AD%25E5%259B%25BD%25E7%2594%25B5%25E4%25BF%25A1%25E5%258F%2591%25E5%25B8%2583%25E6%2598%259F%25E8%25BE%25B0%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%2596%25B0%25E7%2589%2588%25E6%259C%25AC-%25E5%259B%25BD%25E4%25BA%25A7%25E7%25AE%2597%25E5%258A%259B%25E8%25AE%25AD%25E7%25BB%2583%25E5%258A%25A0%25E9%2580%259F%25E6%2599%25BA%25E8%2583%25BD%25E4%25BD%2593%25E8%2590%25BD%25E5%259C%25B0%2far-AA2jdb3t&c=9472960846225791975&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 18:14",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -163,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e501e24227b1abbf4f273184ae&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34660975&c=16868285176860255461&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e283d543458b8db10e5487afc5a4&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34660975&c=16868285176860255461&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-09 16:29",
     "summary": "",
@@ -173,10 +184,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "小米 AI 眼镜 Pro 拥有持续环境感知能力，12 月 10 日发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e6e4074b93917e329926e87633&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3-ai-%25E7%259C%25BC%25E9%2595%259C-pro-%25E6%258B%25A5%25E6%259C%2589%25E6%258C%2581%25E7%25BB%25AD%25E7%258E%25AF%25E5%25A2%2583%25E6%2584%259F%25E7%259F%25A5%25E8%2583%25BD%25E5%258A%259B-12-%25E6%259C%2588-10-%25E6%2597%25A5%25E5%258F%2591%25E5%25B8%2583%2far-AA2j9cjd&c=13373179911866284947&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-09 01:25",
+    "title": "月入7亿，三消手游大佬Playrix要砍到900人！四年裁8成、原因是AI太能打？",
+    "url": "http://www.gamelook.com.cn/2026/12/608337/",
+    "source": "GameLook",
+    "time": "12-09 08:55",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -184,10 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "深瞳丨AI眼镜产业呼唤协同开放应用生态",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e6e4074b93917e329926e87633&url=https%3a%2f%2fwww.stdaily.com%2fweb%2fgdxw%2f2026-12%2f09%2fcontent_627228.html&c=3188430443457597628&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-09 00:01",
+    "title": "AI 把 Steam 塞爆之后，V 社开始查作业：最低配置写不全，别想过审",
+    "url": "http://www.gamelook.com.cn/2026/12/608262/",
+    "source": "GameLook",
+    "time": "12-09 08:54",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -195,32 +206,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "“出国旅游时会成为必备品吧？”……试戴无需掏手机的Gentle Monster AI眼镜[现场]",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e6e4074b93917e329926e87633&url=https%3a%2f%2fwww.mk.co.kr%2fcn%2fbusiness%2f12228991&c=1243767036042312937&mkt=en-us",
+    "title": "小米AI眼镜Pro定档12月10日 环境感知与Vlog升级",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e284501848d4b4cadb5ef15a67a8&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E5%25AE%259A%25E6%25A1%25A312%25E6%259C%258810%25E6%2597%25A5-%25E7%258E%25AF%25E5%25A2%2583%25E6%2584%259F%25E7%259F%25A5%25E4%25B8%258Evlog%25E5%258D%2587%25E7%25BA%25A7%2far-AA2j9Kpj&c=17057548906396264504&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-09 00:01",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "讯飞AI眼镜双12年末礼遇：国补到手3799元起，商务礼赠跨境新选",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e6e4074b93917e329926e87633&url=https%3a%2f%2fwww.ithome.com%2f1%2f038%2f805.htm&c=3419973845102075447&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-08 18:05",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI智能眼镜爆火2026！歌尔股份紧急澄清：不碰自主品牌，专注做‘隐形冠军’",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d3e6e4074b93917e329926e87633&url=https%3a%2f%2fwww.sohu.com%2fa%2f1111963156_122066679&c=18366515141371122092&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-08 16:00",
+    "time": "12-09 02:48",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -310,6 +299,17 @@
     "grade": "C",
     "local": false,
     "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏圈惨剧：4年200家工作室倒闭，37%被收购之后关停！",
+    "url": "http://www.gamelook.com.cn/2026/12/608342/",
+    "source": "GameLook",
+    "time": "12-09 07:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": [
@@ -352,12 +352,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
+   "GameLook(15)",
    "HackerNews(5)",
    "Bing新闻(10)"
   ],
   "fail": [
-   "36氪(no entries)",
-   "GameLook(HTTP 502)"
+   "36氪(no entries)"
   ]
  }
 }
