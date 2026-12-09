@@ -1,0 +1,363 @@
+{
+ "id": "2026-12-09-wubao",
+ "title": "线口监测午报 · 2026年12月09日(周三)",
+ "shift": "午报",
+ "date": "2026-12-09 19:32",
+ "docx": "../briefings/线口监测午报-2026-12-09.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控”",
+    "url": "https://www.ithome.com/1/039/486.htm",
+    "source": "IT之家",
+    "time": "12-09 19:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Rapidus 发布 Rapidus DREAM，整合仿真、数字孪生与 AI",
+    "url": "https://www.ithome.com/1/039/483.htm",
+    "source": "IT之家",
+    "time": "12-09 19:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国信通院 12 月“方升”大模型评测结果揭晓：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模",
+    "url": "https://www.ithome.com/1/039/458.htm",
+    "source": "IT之家",
+    "time": "12-09 18:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦",
+    "url": "https://www.ithome.com/1/039/455.htm",
+    "source": "IT之家",
+    "time": "12-09 18:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为回应余承东不再直接负责 AI 大模型业务传闻：相关说法不实",
+    "url": "https://www.ithome.com/1/039/232.htm",
+    "source": "IT之家",
+    "time": "12-09 15:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国 AI 模型加速抢占编程市场：OpenRouter 开源模型份额反超闭源模型，OpenAI、Anthropic 降价应对竞争",
+    "url": "https://www.ithome.com/1/039/226.htm",
+    "source": "IT之家",
+    "time": "12-09 15:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "月入7亿，三消手游大佬Playrix要砍到900人！四年裁8成、原因是AI太能打？",
+    "url": "http://www.gamelook.com.cn/2026/12/608337/",
+    "source": "GameLook",
+    "time": "12-09 08:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 把 Steam 塞爆之后，V 社开始查作业：最低配置写不全，别想过审",
+    "url": "http://www.gamelook.com.cn/2026/12/608262/",
+    "source": "GameLook",
+    "time": "12-09 08:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "source": "Hacker News",
+    "time": "12-09 04:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "深圳10亿美元独角兽，AI眼镜出货100万台",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261209A0E4MW00&c=17042220660132390225&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 04:13",
+    "summary": "",
+    "grade": "C",
+    "local": true,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "理想AI眼镜传独立融资，范皓宇任负责人",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261209A0D30800&c=3793279133253656396&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 03:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro定档12月10日 环境感知与Vlog升级",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E5%25AE%259A%25E6%25A1%25A312%25E6%259C%258810%25E6%2597%25A5-%25E7%258E%25AF%25E5%25A2%2583%25E6%2584%259F%25E7%259F%25A5%25E4%25B8%258Evlog%25E5%258D%2587%25E7%25BA%25A7%2far-AA2j9Kpj&c=17057548906396264504&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 02:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "I am curious about the anti-AI motivations",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "source": "Hacker News",
+    "time": "12-09 02:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "智能眼镜行业周报(12.01 - 12.08) : AI行业动态",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112480251_115035&c=8789187130058519287&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 02:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米 AI 眼镜 Pro 拥有持续环境感知能力，12 月 10 日发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3-ai-%25E7%259C%25BC%25E9%2595%259C-pro-%25E6%258B%25A5%25E6%259C%2589%25E6%258C%2581%25E7%25BB%25AD%25E7%258E%25AF%25E5%25A2%2583%25E6%2584%259F%25E7%259F%25A5%25E8%2583%25BD%25E5%258A%259B-12-%25E6%259C%2588-10-%25E6%2597%25A5%25E5%258F%2591%25E5%25B8%2583%2far-AA2j9cjd&c=13373179911866284947&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 01:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "游戏成AI+图形学落地样本？图形学顶会揭示最新应用案例",
+    "url": "http://www.gamelook.com.cn/2026/12/608246/",
+    "source": "GameLook",
+    "time": "12-09 01:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "source": "Hacker News",
+    "time": "12-09 01:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三星与谷歌AI眼镜登陆韩国市场：联手对抗Meta与中国对手，主打Galaxy生态",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112104395_447547&c=10346105622325338305&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 00:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“出国旅游时会成为必备品吧？”……试戴无需掏手机的Gentle Monster AI眼镜[现场]",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fwww.mk.co.kr%2fcn%2fbusiness%2f12228991&c=1243767036042312937&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-09 00:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "讯飞AI眼镜双12年末礼遇：国补到手3799元起，商务礼赠跨境新选",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193c6d93d44c5dadcd12788e9cded1&url=https%3a%2f%2fwww.ithome.com%2f1%2f038%2f805.htm&c=3419973845102075447&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-08 18:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
+    "url": "https://www.ithome.com/1/039/459.htm",
+    "source": "IT之家",
+    "time": "12-09 19:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”",
+    "url": "https://www.ithome.com/1/039/352.htm",
+    "source": "IT之家",
+    "time": "12-09 17:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "灵巧手公司达显身手机器人完成数亿元人民币融资",
+    "url": "https://www.ithome.com/1/039/336.htm",
+    "source": "IT之家",
+    "time": "12-09 17:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "文远知行发布新一代世界模型 WeRide GENESIS 2.0，自动驾驶研发效率大幅提升",
+    "url": "https://www.ithome.com/1/039/312.htm",
+    "source": "IT之家",
+    "time": "12-09 16:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "俞敏洪官宣成立新东方电商学堂，曾表示不是为了挣钱、而是为了让中国主播整体水平提高",
+    "url": "https://www.ithome.com/1/039/256.htm",
+    "source": "IT之家",
+    "time": "12-09 16:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "联想拯救者预告 200W 多口屏显充电器：游戏本 / 平板 / 手机同充",
+    "url": "https://www.ithome.com/1/039/412.htm",
+    "source": "IT之家",
+    "time": "12-09 18:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏圈惨剧：4年200家工作室倒闭，37%被收购之后关停！",
+    "url": "http://www.gamelook.com.cn/2026/12/608342/",
+    "source": "GameLook",
+    "time": "12-09 07:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "短剧爆火，“手游短剧化”是下一个游戏圈金矿？",
+    "url": "http://www.gamelook.com.cn/2026/12/608129/",
+    "source": "GameLook",
+    "time": "12-08 10:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "“万物皆可自走棋”，七年后游戏圈变成现实？",
+    "url": "http://www.gamelook.com.cn/2026/12/608112/",
+    "source": "GameLook",
+    "time": "12-08 10:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "王兴称美团 2027 年加大线下零售推进力度，消息称覆盖零食便利、生鲜超市、加盟酒店",
+    "url": "https://www.ithome.com/1/039/443.htm",
+    "source": "IT之家",
+    "time": "12-09 18:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(16)",
+   "HackerNews(7)",
+   "Bing新闻(14)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
