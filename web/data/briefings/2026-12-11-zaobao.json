@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-11-zaobao",
+ "title": "线口监测早报 · 2026年12月11日(周五)",
+ "shift": "早报",
+ "date": "2026-12-11 07:58",
+ "docx": "../briefings/线口监测早报-2026-12-11.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "“读心术”照进现实：Meta 发布新 AI，扫一下大脑就能还原画面和声音",
+    "url": "https://www.ithome.com/1/040/212.htm",
+    "source": "IT之家",
+    "time": "12-11 07:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 砸重金扩充 IPO 筹备团队，有关岗位最高可获 32.5 万美元基本薪酬",
+    "url": "https://www.ithome.com/1/040/211.htm",
+    "source": "IT之家",
+    "time": "12-11 07:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌为 Fitbit Air 无屏健身手环推送更新：新增 12 种运动模式、引入游泳心率监测功能",
+    "url": "https://www.ithome.com/1/040/210.htm",
+    "source": "IT之家",
+    "time": "12-11 07:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌家居 AI 学会“记事”：记住你家宠物长相，随时调录像帮你寻宠",
+    "url": "https://www.ithome.com/1/040/209.htm",
+    "source": "IT之家",
+    "time": "12-11 07:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音，为每个词添加时间戳",
+    "url": "https://www.ithome.com/1/040/207.htm",
+    "source": "IT之家",
+    "time": "12-11 06:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果 HomeView 智能家居显示屏获推 27.3 版本系统更新：新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能",
+    "url": "https://www.ithome.com/1/040/205.htm",
+    "source": "IT之家",
+    "time": "12-11 06:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "24 小时为你在线打工：Anthropic 开放主动式 AI 智能体 Claude Duet",
+    "url": "https://www.ithome.com/1/040/203.htm",
+    "source": "IT之家",
+    "time": "12-11 06:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "宇树科技王兴兴：个人非常看好太空算力，它能让人类文明真正变成星际文明",
+    "url": "https://www.ithome.com/1/040/196.htm",
+    "source": "IT之家",
+    "time": "12-10 23:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 购物也能货比三家：苹果 Siri 联合创始人拟制定 AI 购物智能体开放协议，希望能帮消费者争取到最优惠的价格",
+    "url": "https://www.ithome.com/1/040/189.htm",
+    "source": "IT之家",
+    "time": "12-10 23:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌AI眼镜登场，直面Meta竞争。它值得买吗？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3cab85004c528eb98e970f1c8a22&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113096955_122014422&c=7291722578299722902&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 22:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "江波龙：已实现 30B-MoE 模型在智能手机上完整部署，PC 端 AI 模型规模提升 3.2 倍",
+    "url": "https://www.ithome.com/1/040/145.htm",
+    "source": "IT之家",
+    "time": "12-10 21:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro：引领智能穿戴新潮流",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3cab85004c528eb98e970f1c8a22&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113098788_122066678&c=6467762138399779417&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 21:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜画质这次真没凑合！小米AI眼镜Pro首发评测：旗舰大底配4K防抖 戴着拍Vlog直接出片",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3cab85004c528eb98e970f1c8a22&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261210A0EMHM00&c=7116067414624476544&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 21:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
+    "url": "https://www.ithome.com/1/040/134.htm",
+    "source": "IT之家",
+    "time": "12-10 20:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "江西70后文科生：把公司卖给阿里，做AI眼镜，网传冲击百亿独角兽",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3cab85004c528eb98e970f1c8a22&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261210A0D29H00&c=4841919195733252808&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 18:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "信通院发布大模型评测 国产模型跻身全球前十",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3caadbfa4718b54f5d852a8fa428&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113022088_121451769&c=8827120463890010115&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 17:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "高通官宣：小米AI眼镜Pro搭载第一代骁龙AR1+ 支持端侧模型",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3cab85004c528eb98e970f1c8a22&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E9%25AB%2598%25E9%2580%259A%25E5%25AE%2598%25E5%25AE%25A3-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E6%2590%25AD%25E8%25BD%25BD%25E7%25AC%25AC%25E4%25B8%2580%25E4%25BB%25A3%25E9%25AA%2581%25E9%25BE%2599ar1-%25E6%2594%25AF%25E6%258C%2581%25E7%25AB%25AF%25E4%25BE%25A7%25E6%25A8%25A1%25E5%259E%258B%2far-AA2jhTUb&c=4036412099420722562&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 16:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro发布：眼动追踪+虹膜支付 2799元起",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3cab85004c528eb98e970f1c8a22&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E5%258F%2591%25E5%25B8%2583-%25E7%259C%25BC%25E5%258A%25A8%25E8%25BF%25BD%25E8%25B8%25AA-%25E8%2599%25B9%25E8%2586%259C%25E6%2594%25AF%25E4%25BB%2598-2799%25E5%2585%2583%25E8%25B5%25B7%2far-AA2jh1hy&c=7921984060173575815&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 12:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "36 岁的宇树王兴兴当选浙江省科协副主席",
+    "url": "https://www.ithome.com/1/040/141.htm",
+    "source": "IT之家",
+    "time": "12-10 21:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "网友为博流量编造“无人机打药坑害百姓”谣言，被公安机关依法行政处罚",
+    "url": "https://www.ithome.com/1/040/202.htm",
+    "source": "IT之家",
+    "time": "12-11 06:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《星球大战：旧共和国武士重制版》游戏预告片泄露，首发有望加入 XBOX Game Pass",
+    "url": "https://www.ithome.com/1/040/217.htm",
+    "source": "IT之家",
+    "time": "12-11 07:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "转动摇杆刷社媒：开发者为 Playdate 游戏机推出第三方 Bluesky 客户端",
+    "url": "https://www.ithome.com/1/040/216.htm",
+    "source": "IT之家",
+    "time": "12-11 07:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 游戏商城 2026 圣诞 15 连送第一弹：育碧《碧海黑帆》豪华版免费领",
+    "url": "https://www.ithome.com/1/040/191.htm",
+    "source": "IT之家",
+    "time": "12-10 23:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《控制：共振》游戏更新 1.5 版本：新增拍照模式、剧情模型，PS5 版支持 QSSR",
+    "url": "https://www.ithome.com/1/040/190.htm",
+    "source": "IT之家",
+    "time": "12-10 23:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "华为路由官宣升级鸿蒙 HarmonyOS 7 系统，新增星闪电竞专链、优化一键寒暑假模式等",
+    "url": "https://www.ithome.com/1/040/175.htm",
+    "source": "IT之家",
+    "time": "12-10 22:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "洛天依加盟，网易逆水寒 2027 国风虚拟演唱会定档 12 月 25 日",
+    "url": "https://www.ithome.com/1/040/152.htm",
+    "source": "IT之家",
+    "time": "12-10 21:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏延迟最高降低 74%，英伟达 Reflex 2 新技术可“提前展示”下一帧",
+    "url": "https://www.ithome.com/1/040/138.htm",
+    "source": "IT之家",
+    "time": "12-10 20:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "微信小游戏新爆款！《我要去修行》杀入畅销榜Top 10，文字RPG的“文艺复兴”？",
+    "url": "http://www.gamelook.com.cn/2026/12/608415/",
+    "source": "GameLook",
+    "time": "12-10 12:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "IT早报 1211：中央定调明年继续“国补”；开源项目 iDroid 在安卓手机上运行 iOS 27；玛莎拉蒂官宣与鸿蒙智行、江淮、引望合作；Xiaomi18 发布...",
+    "url": "https://www.ithome.com/1/040/215.htm",
+    "source": "IT之家",
+    "time": "12-11 07:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "亚马逊消费者买到“换盖版”AMD R7 9800X3D：包装完好，序列号也匹配",
+    "url": "https://www.ithome.com/1/040/142.htm",
+    "source": "IT之家",
+    "time": "12-10 21:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(12)",
+   "HackerNews(4)",
+   "Bing新闻(11)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
