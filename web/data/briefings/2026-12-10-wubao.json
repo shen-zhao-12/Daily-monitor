@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-10-wubao",
+ "title": "线口监测午报 · 2026年12月10日(周四)",
+ "shift": "午报",
+ "date": "2026-12-10 22:31",
+ "docx": "../briefings/线口监测午报-2026-12-10.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "江波龙：已实现 30B-MoE 模型在智能手机上完整部署，PC 端 AI 模型规模提升 3.2 倍",
+    "url": "https://www.ithome.com/1/040/145.htm",
+    "source": "IT之家",
+    "time": "12-10 21:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
+    "url": "https://www.ithome.com/1/040/134.htm",
+    "source": "IT之家",
+    "time": "12-10 20:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制",
+    "url": "https://www.ithome.com/1/040/115.htm",
+    "source": "IT之家",
+    "time": "12-10 19:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
+    "url": "https://www.ithome.com/1/040/101.htm",
+    "source": "IT之家",
+    "time": "12-10 19:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC",
+    "url": "https://www.ithome.com/1/040/057.htm",
+    "source": "IT之家",
+    "time": "12-10 18:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
+    "url": "https://www.ithome.com/1/040/041.htm",
+    "source": "IT之家",
+    "time": "12-10 18:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相",
+    "url": "https://www.ithome.com/1/040/024.htm",
+    "source": "IT之家",
+    "time": "12-10 17:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "雷军晒小米 AI 眼镜 Pro 智能识别能力：提供金融级虹膜支付，支付宝确认支持 AI 付功能",
+    "url": "https://www.ithome.com/1/040/023.htm",
+    "source": "IT之家",
+    "time": "12-10 17:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro发布：眼动追踪+虹膜支付 2799元起",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ab7cadd3d4345bfe44d99d8c58a3d&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E5%258F%2591%25E5%25B8%2583-%25E7%259C%25BC%25E5%258A%25A8%25E8%25BF%25BD%25E8%25B8%25AA-%25E8%2599%25B9%25E8%2586%259C%25E6%2594%25AF%25E4%25BB%2598-2799%25E5%2585%2583%25E8%25B5%25B7%2far-AA2jh1hy&c=7921984060173575815&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 12:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro正式发布 第一人称4K相机 售价2799元",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ab7cadd3d4345bfe44d99d8c58a3d&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E6%25AD%25A3%25E5%25BC%258F%25E5%258F%2591%25E5%25B8%2583-%25E7%25AC%25AC%25E4%25B8%2580%25E4%25BA%25BA%25E7%25A7%25B04k%25E7%259B%25B8%25E6%259C%25BA-%25E5%2594%25AE%25E4%25BB%25B72799%25E5%2585%2583%2far-AA2jhlri&c=6872754735486766235&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 11:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "source": "Hacker News",
+    "time": "12-10 10:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro搭载眼动追踪：2颗红外灯+2颗微型相机",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ab7cadd3d4345bfe44d99d8c58a3d&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-10%2fdoc-inkcrfuq9713463.shtml&c=3827414535266831530&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 10:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Roblox AI创作工具Build全球发布！成本骤降90%，已制作30万款游戏",
+    "url": "http://www.gamelook.com.cn/2026/12/608380/",
+    "source": "GameLook",
+    "time": "12-10 09:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "《酒鬼女神的酒诡》Steam在线11万！曾害怕AI抄袭取消试玩，终成爆款！",
+    "url": "http://www.gamelook.com.cn/2026/12/608348/",
+    "source": "GameLook",
+    "time": "12-10 09:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "source": "Hacker News",
+    "time": "12-10 08:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro发布，开启智能生活新篇章！",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ab7cadd3d4345bfe44d99d8c58a3d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113088618_122004016&c=4975831976213240777&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-10 07:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "36 岁的宇树王兴兴当选浙江省科协副主席",
+    "url": "https://www.ithome.com/1/040/141.htm",
+    "source": "IT之家",
+    "time": "12-10 21:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "北京交通部门指导网约车平台开展车内“异味”治理",
+    "url": "https://www.ithome.com/1/040/108.htm",
+    "source": "IT之家",
+    "time": "12-10 19:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌溉系统",
+    "url": "https://www.ithome.com/1/040/012.htm",
+    "source": "IT之家",
+    "time": "12-10 17:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "洛天依加盟，网易逆水寒 2027 国风虚拟演唱会定档 12 月 25 日",
+    "url": "https://www.ithome.com/1/040/152.htm",
+    "source": "IT之家",
+    "time": "12-10 21:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏延迟最高降低 74%，英伟达 Reflex 2 新技术可“提前展示”下一帧",
+    "url": "https://www.ithome.com/1/040/138.htm",
+    "source": "IT之家",
+    "time": "12-10 20:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "不只能给书影音打分，“豆瓣游戏”页面正式上线",
+    "url": "https://www.ithome.com/1/040/112.htm",
+    "source": "IT之家",
+    "time": "12-10 19:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "微信小游戏新爆款！《我要去修行》杀入畅销榜Top 10，文字RPG的“文艺复兴”？",
+    "url": "http://www.gamelook.com.cn/2026/12/608415/",
+    "source": "GameLook",
+    "time": "12-10 12:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "80国夺冠！腾讯押中新休闲游戏大佬？腾讯休闲战略暗藏广告帝国",
+    "url": "http://www.gamelook.com.cn/2026/12/608371/",
+    "source": "GameLook",
+    "time": "12-10 10:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯子公司Key社发讣告：麻枝准因咽癌逝世，享年51岁",
+    "url": "http://www.gamelook.com.cn/2026/12/608378/",
+    "source": "GameLook",
+    "time": "12-10 09:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏发布10天见光死！前暴雪首席创意官工作室Bonfire倒闭：烧光8000万美元",
+    "url": "http://www.gamelook.com.cn/2026/12/608370/",
+    "source": "GameLook",
+    "time": "12-10 09:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "亚马逊消费者买到“换盖版”AMD R7 9800X3D：包装完好，序列号也匹配",
+    "url": "https://www.ithome.com/1/040/142.htm",
+    "source": "IT之家",
+    "time": "12-10 21:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "中央定调明年继续“国补”",
+    "url": "https://www.ithome.com/1/040/127.htm",
+    "source": "IT之家",
+    "time": "12-10 20:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "雀巢确认数据泄露，涉及员工、消费者、合作伙伴",
+    "url": "https://www.ithome.com/1/040/109.htm",
+    "source": "IT之家",
+    "time": "12-10 19:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "小米 18 新机 24 期免息，9.9 元预约锁定 365 天只换不修权益，以旧换新至高补贴 1400 元",
+    "url": "https://www.ithome.com/1/040/029.htm",
+    "source": "IT之家",
+    "time": "12-10 17:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(16)",
+   "HackerNews(7)",
+   "Bing新闻(13)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
