@@ -2,16 +2,60 @@
  "id": "2026-12-13-zaobao",
  "title": "线口监测早报 · 2026年12月13日(周日)",
  "shift": "早报",
- "date": "2026-12-13 07:01",
+ "date": "2026-12-13 07:58",
  "docx": "../briefings/线口监测早报-2026-12-13.docx",
  "sections": {
   "AI/大模型": [
    {
     "beat": "AI/大模型",
-    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-    "source": "Hacker News",
-    "time": "12-13 05:35",
+    "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+    "url": "https://www.ithome.com/1/041/070.htm",
+    "source": "IT之家",
+    "time": "12-13 07:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
+    "url": "https://www.ithome.com/1/041/068.htm",
+    "source": "IT之家",
+    "time": "12-13 07:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
+    "url": "https://www.ithome.com/1/041/067.htm",
+    "source": "IT之家",
+    "time": "12-13 07:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+    "url": "https://www.ithome.com/1/041/065.htm",
+    "source": "IT之家",
+    "time": "12-13 07:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
+    "url": "https://www.ithome.com/1/041/063.htm",
+    "source": "IT之家",
+    "time": "12-13 07:08",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -96,63 +140,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "广汽埃安 2027 款 AION i60 激光雷达版上市三个月，累计交付突破 2 万台",
-    "url": "https://www.ithome.com/1/040/974.htm",
-    "source": "IT之家",
-    "time": "12-12 16:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展",
-    "url": "https://www.ithome.com/1/040/973.htm",
-    "source": "IT之家",
-    "time": "12-12 16:32",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
-    "url": "https://www.ithome.com/1/040/972.htm",
-    "source": "IT之家",
-    "time": "12-12 16:32",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
-    "url": "https://www.ithome.com/1/040/962.htm",
-    "source": "IT之家",
-    "time": "12-12 15:49",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "source": "Hacker News",
-    "time": "12-12 14:09",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Rokid发布Color AI眼镜 彩色显示配智能戒指",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114037147_121423427&c=14852549413542269771&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114037147_121423427&c=14852549413542269771&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-12 13:32",
     "summary": "",
@@ -162,8 +151,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "OpenAI时隔24天发布GPT-6.3 奥特曼为上一代模型致歉",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa2f47546db9002b40dbfce6765&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612123954190837.html&c=11340089742981789667&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-12 11:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "小米发布新一代AI眼镜，为其最高端眼镜产品",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113797647_121134737&c=4039879568221201136&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113797647_121134737&c=4039879568221201136&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-12 11:08",
     "summary": "",
@@ -174,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "雷鸟AI眼镜升级：全彩光机缩至0.15立方厘米，iO+首发",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f%25E9%259B%25B7%25E9%25B8%259Fai%25E7%259C%25BC%25E9%2595%259C%25E5%258D%2587%25E7%25BA%25A7-%25E5%2585%25A8%25E5%25BD%25A9%25E5%2585%2589%25E6%259C%25BA%25E7%25BC%25A9%25E8%2587%25B30-15%25E7%25AB%258B%25E6%2596%25B9%25E5%258E%2598%25E7%25B1%25B3-io-%25E9%25A6%2596%25E5%258F%2591%2far-AA2jp9lv&c=5233802724065713656&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f%25E9%259B%25B7%25E9%25B8%259Fai%25E7%259C%25BC%25E9%2595%259C%25E5%258D%2587%25E7%25BA%25A7-%25E5%2585%25A8%25E5%25BD%25A9%25E5%2585%2589%25E6%259C%25BA%25E7%25BC%25A9%25E8%2587%25B30-15%25E7%25AB%258B%25E6%2596%25B9%25E5%258E%2598%25E7%25B1%25B3-io-%25E9%25A6%2596%25E5%258F%2591%2far-AA2jp9lv&c=5233802724065713656&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-12 08:02",
     "summary": "",
@@ -185,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜密集上新 全彩显示成下一个竞争锚点",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612123954231066.html&c=2009671268392730896&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612123954231066.html&c=2009671268392730896&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-11 23:59",
     "summary": "",
@@ -195,10 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2fwww.leiphone.com%2fcategory%2findustrynews%2fRvaJVqi8h7oycfG0.html&c=656994256487888981&mkt=en-us",
+    "title": "像造芯片一样造光波导：45g、接近万元，全彩AI眼镜提前亮相",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261211A0FZ0700&c=14951468625539403388&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-11 19:28",
+    "time": "12-11 21:37",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -206,21 +206,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "2799元！小米AI眼镜Pro来了：双摄+眼动追踪，小步慢跑式升级",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261211A0DV0600&c=4083709888261640887&mkt=en-us",
+    "title": "【百强透视】理想（02015.HK）AI眼镜“单飞”：一次产品验证之后的理性分拆",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261211A0ARKC00&c=7500529575302615512&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-11 17:39",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "小米年底放大招！2799元最强AI眼镜登场，4K拍摄、16小时续航，还能识别视线焦点",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261211A0CSP800&c=4668042804625182877&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-11 16:09",
+    "time": "12-11 13:44",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -229,9 +218,20 @@
    {
     "beat": "AI/大模型",
     "title": "万元级国产AI眼镜王炸!雷鸟iO+用上芯片光刻工艺、自研4B大模型，联合腾讯阿里字节搞定生态",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd23e030847be8a61aee298439450&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E4%25B8%2587%25E5%2585%2583%25E7%25BA%25A7%25E5%259B%25BD%25E4%25BA%25A7ai%25E7%259C%25BC%25E9%2595%259C%25E7%258E%258B%25E7%2582%25B8-%25E9%259B%25B7%25E9%25B8%259Fio-%25E7%2594%25A8%25E4%25B8%258A%25E8%258A%25AF%25E7%2589%2587%25E5%2585%2589%25E5%2588%25BB%25E5%25B7%25A5%25E8%2589%25BA-%25E8%2587%25AA%25E7%25A0%25944b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-%25E8%2581%2594%25E5%2590%2588%25E8%2585%25BE%25E8%25AE%25AF%25E9%2598%25BF%25E9%2587%258C%25E5%25AD%2597%25E8%258A%2582%25E6%2590%259E%25E5%25AE%259A%25E7%2594%259F%25E6%2580%2581%2far-AA2jm8Et&c=11351765008587439341&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E4%25B8%2587%25E5%2585%2583%25E7%25BA%25A7%25E5%259B%25BD%25E4%25BA%25A7ai%25E7%259C%25BC%25E9%2595%259C%25E7%258E%258B%25E7%2582%25B8-%25E9%259B%25B7%25E9%25B8%259Fio-%25E7%2594%25A8%25E4%25B8%258A%25E8%258A%25AF%25E7%2589%2587%25E5%2585%2589%25E5%2588%25BB%25E5%25B7%25A5%25E8%2589%25BA-%25E8%2587%25AA%25E7%25A0%25944b%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-%25E8%2581%2594%25E5%2590%2588%25E8%2585%25BE%25E8%25AE%25AF%25E9%2598%25BF%25E9%2587%258C%25E5%25AD%2597%25E8%258A%2582%25E6%2590%259E%25E5%25AE%259A%25E7%2594%259F%25E6%2580%2581%2far-AA2jm8Et&c=11351765008587439341&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-11 13:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ddfa4780443909f67577db75fbe1f&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E6%258E%25A5%25E5%2585%25A5%25E8%259A%2582%25E8%259A%2581%25E7%2581%25B5%25E5%25BD%25B1-%25E6%2594%25AF%25E6%258C%2581%25E8%2599%25B9%25E8%2586%259C%25E6%2594%25AF%25E4%25BB%2598-%25E5%259F%258E%25E5%25B8%2582%25E4%25BC%25B4%25E6%25B8%25B8%25E8%25A6%2586%25E7%259B%2596%25E5%2585%25A8%25E5%259B%25BD5a%25E6%2599%25AF%25E5%258C%25BA%2far-AA2jmbfl&c=4599998073730674426&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-11 11:29",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -243,28 +243,6 @@
     "url": "http://www.gamelook.com.cn/2026/12/608468/",
     "source": "GameLook",
     "time": "12-11 09:43",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI作弊摧毁游戏生态？二游《影之诗》玩家用AI三天4职业夺冠，所有游戏面临危险",
-    "url": "http://www.gamelook.com.cn/2026/12/608447/",
-    "source": "GameLook",
-    "time": "12-11 09:41",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "SLG大佬P社玩砸了！认错承认“AI撰写游戏文案”，玩家不满机器味",
-    "url": "http://www.gamelook.com.cn/2026/12/608472/",
-    "source": "GameLook",
-    "time": "12-11 09:33",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -284,15 +262,27 @@
     "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "美国配送无人机大规模扩张，居民噪音投诉量激增",
+    "url": "https://www.ithome.com/1/041/061.htm",
+    "source": "IT之家",
+    "time": "12-13 07:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "《巫师 4》TGA 2026 公布首支剧情预告片后愿望单突破百万，Lady Gaga 确认参演游戏",
-    "url": "https://www.ithome.com/1/041/055.htm",
+    "title": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机",
+    "url": "https://www.ithome.com/1/041/069.htm",
     "source": "IT之家",
-    "time": "12-13 06:39",
+    "time": "12-13 07:33",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -300,10 +290,21 @@
    },
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "聚焦游戏赛道：realme 真我推出全新品牌口号“Own Your Game”",
-    "url": "https://www.ithome.com/1/040/966.htm",
+    "title": "部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元",
+    "url": "https://www.ithome.com/1/041/062.htm",
     "source": "IT之家",
-    "time": "12-12 16:14",
+    "time": "12-13 07:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《巫师 4》TGA 2026 公布首支剧情预告片后愿望单突破百万，Lady Gaga 确认参演游戏",
+    "url": "https://www.ithome.com/1/041/055.htm",
+    "source": "IT之家",
+    "time": "12-13 06:39",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -351,8 +352,8 @@
   "ok": [
    "IT之家(60)",
    "GameLook(7)",
-   "HackerNews(2)",
-   "Bing新闻(8)"
+   "HackerNews(0)",
+   "Bing新闻(9)"
   ],
   "fail": [
    "36氪(no entries)"
