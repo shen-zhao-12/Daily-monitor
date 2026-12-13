@@ -2,7 +2,7 @@
  "id": "2026-12-13-wubao",
  "title": "线口监测午报 · 2026年12月13日(周日)",
  "shift": "午报",
- "date": "2026-12-13 21:31",
+ "date": "2026-12-13 22:27",
  "docx": "../briefings/线口监测午报-2026-12-13.docx",
  "sections": {
   "AI/大模型": [
@@ -85,8 +85,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "极刻觅镜 | AI眼镜日报｜雷鸟预发布全彩iO+，Even Realities批三星谷歌时尚联名",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1eab72f1c642c898ce2d14510314a3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114129035_123023378&c=13193232123198567840&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-13 11:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "“零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e9e46d534441b99477fe81c185848&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261213A02A0B00&c=8272824959115058890&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1eab7040f943ed9c22ef5fd0d97176&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261213A02A0B00&c=8272824959115058890&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-13 07:11",
     "summary": "",
@@ -96,30 +107,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "炸场！OpenAI发布新款人工智能模型GPT-6.3 Astra",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e9e46d534441b99477fe81c185848&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-13%2fdoc-inkcycfr3732623.shtml&c=10184029362717964653&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-13 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "欣旺达AI眼镜电池已量产！2026年抢滩AI穿戴电池主战场",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e9e476a974319ae1e8f945c4ed71f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113915236_122066679&c=13520751551370772644&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-12 16:06",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "小米发布新一代AI眼镜，为其最高端眼镜产品",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e9e476a974319ae1e8f945c4ed71f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113797647_121134737&c=4039879568221201136&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1eab72f1c642c898ce2d14510314a3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1113797647_121134737&c=4039879568221201136&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-12 11:08",
     "summary": "",
@@ -129,21 +118,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "雷鸟创新五年研发投入12亿元 AI眼镜2027年谁能抢到主动权？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e9e476a974319ae1e8f945c4ed71f&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612123954179336.html&c=3496157555880832895&mkt=en-us",
+    "title": "AI眼镜密集上新 全彩显示成下一个竞争锚点",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1eab72f1c642c898ce2d14510314a3&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612123954231066.html&c=2009671268392730896&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-11 23:59",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "像造芯片一样造光波导：45g、接近万元，全彩AI眼镜提前亮相",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e9e476a974319ae1e8f945c4ed71f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261211A0FZ0700&c=14951468625539403388&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-11 21:37",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -229,12 +207,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(0)",
-   "HackerNews(1)",
-   "Bing新闻(6)"
+   "HackerNews(2)",
+   "Bing新闻(4)"
   ],
   "fail": [
-   "36氪(no entries)"
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
   ]
  }
 }
