@@ -2,10 +2,32 @@
  "id": "2026-12-14-zaobao",
  "title": "线口监测早报 · 2026年12月14日(周一)",
  "shift": "早报",
- "date": "2026-12-14 06:45",
+ "date": "2026-12-14 07:42",
  "docx": "../briefings/线口监测早报-2026-12-14.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "IT早报 1214：11 月国内手机出货同比降三成；国内多家大模型与华为昇腾达成合作；日本相机对华出货量同比接近腰斩；徐直军称明后年华为终端或遇暂时困难...",
+    "url": "https://www.ithome.com/1/041/277.htm",
+    "source": "IT之家",
+    "time": "12-14 07:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心",
+    "url": "https://www.ithome.com/1/041/269.htm",
+    "source": "IT之家",
+    "time": "12-14 07:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "AI is writing the equivalent of the public internet every 15 days",
@@ -31,7 +53,7 @@
    {
     "beat": "AI/大模型",
     "title": "2799元砍掉屏幕，小米把AI眼镜做成42克的相机",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2006392d4575a1834543e2254f00&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114289361_380810&c=12515528594768313341&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2d77bb884622820b3c4e8f64623d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114289361_380810&c=12515528594768313341&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-13 22:15",
     "summary": "",
@@ -63,41 +85,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
-    "url": "https://www.ithome.com/1/041/188.htm",
-    "source": "IT之家",
-    "time": "12-13 16:34",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
-    "url": "https://www.ithome.com/1/041/182.htm",
-    "source": "IT之家",
-    "time": "12-13 15:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
-    "url": "https://www.ithome.com/1/041/175.htm",
-    "source": "IT之家",
-    "time": "12-13 15:31",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "AI眼镜“百镜大战”正酣：缺少杀手级场景，退货率高于手机平板",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2006392d4575a1834543e2254f00&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114306577_447547&c=4954158824742438603&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2d77bb884622820b3c4e8f64623d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114306577_447547&c=4954158824742438603&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-13 10:26",
     "summary": "",
@@ -128,34 +117,44 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
-    "url": "https://www.ithome.com/1/041/190.htm",
-    "source": "IT之家",
-    "time": "12-13 16:51",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [
-   {
-    "beat": "无人驾驶/低空/智慧出行",
-    "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
-    "url": "https://www.ithome.com/1/041/173.htm",
-    "source": "IT之家",
-    "time": "12-13 15:29",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
+  "无人驾驶/低空/智慧出行": [],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "外媒整理 Epic 游戏商城数据，预测 2026 年度冬季假日免费游戏“每日喜加一”作品类型详情",
+    "url": "https://www.ithome.com/1/041/273.htm",
+    "source": "IT之家",
+    "time": "12-14 07:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "为《GTA 6》谱写史诗配乐，Justice 竟尚未亲自体验游戏",
+    "url": "https://www.ithome.com/1/041/272.htm",
+    "source": "IT之家",
+    "time": "12-14 07:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "《逃离塔科夫》游戏服务器维护时间临时“无限期延长”，官方承诺发放补偿",
+    "url": "https://www.ithome.com/1/041/264.htm",
+    "source": "IT之家",
+    "time": "12-14 06:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "《生化奇兵：典藏版》游戏 Steam 新史低，Steam 国区 24.12 元",
