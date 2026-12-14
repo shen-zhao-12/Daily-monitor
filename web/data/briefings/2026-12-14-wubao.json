@@ -2,7 +2,7 @@
  "id": "2026-12-14-wubao",
  "title": "线口监测午报 · 2026年12月14日(周一)",
  "shift": "午报",
- "date": "2026-12-14 22:17",
+ "date": "2026-12-14 23:41",
  "docx": "../briefings/线口监测午报-2026-12-14.docx",
  "sections": {
   "AI/大模型": [
@@ -129,32 +129,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
-    "url": "https://www.ithome.com/1/041/634.htm",
-    "source": "IT之家",
-    "time": "12-14 16:51",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
-    "url": "https://www.ithome.com/1/041/580.htm",
-    "source": "IT之家",
-    "time": "12-14 16:03",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "国产AI芯片厂商，为何要争抢大模型公司？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa71af9548738bd6626938907816&url=https%3a%2f%2fwww.huxiu.com%2farticle%2f4913319.html&c=10341766141816056232&mkt=en-us",
+    "title": "AI眼镜遮光贴重出江湖：几块钱盖住隐私提示，有店铺已售6万件",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b200e26559f4a63b0c254bf763bdc24&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2fai%25E7%259C%25BC%25E9%2595%259C%25E9%2581%25AE%25E5%2585%2589%25E8%25B4%25B4%25E9%2587%258D%25E5%2587%25BA%25E6%25B1%259F%25E6%25B9%2596-%25E5%2587%25A0%25E5%259D%2597%25E9%2592%25B1%25E7%259B%2596%25E4%25BD%258F%25E9%259A%2590%25E7%25A7%2581%25E6%258F%2590%25E7%25A4%25BA-%25E6%259C%2589%25E5%25BA%2597%25E9%2593%25BA%25E5%25B7%25B2%25E5%2594%25AE6%25E4%25B8%2587%25E4%25BB%25B6%2far-AA2ju5Ik&c=1704806610801116854&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-14 14:17",
+    "time": "12-14 13:52",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -163,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜抢入口：小米谷歌路线不同，手机替代论仍待验证",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2fai%25E7%259C%25BC%25E9%2595%259C%25E6%258A%25A2%25E5%2585%25A5%25E5%258F%25A3-%25E5%25B0%258F%25E7%25B1%25B3%25E8%25B0%25B7%25E6%25AD%258C%25E8%25B7%25AF%25E7%25BA%25BF%25E4%25B8%258D%25E5%2590%258C-%25E6%2589%258B%25E6%259C%25BA%25E6%259B%25BF%25E4%25BB%25A3%25E8%25AE%25BA%25E4%25BB%258D%25E5%25BE%2585%25E9%25AA%258C%25E8%25AF%2581%2far-AA2jvLXS&c=7952089394555796141&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b200e26559f4a63b0c254bf763bdc24&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2fai%25E7%259C%25BC%25E9%2595%259C%25E6%258A%25A2%25E5%2585%25A5%25E5%258F%25A3-%25E5%25B0%258F%25E7%25B1%25B3%25E8%25B0%25B7%25E6%25AD%258C%25E8%25B7%25AF%25E7%25BA%25BF%25E4%25B8%258D%25E5%2590%258C-%25E6%2589%258B%25E6%259C%25BA%25E6%259B%25BF%25E4%25BB%25A3%25E8%25AE%25BA%25E4%25BB%258D%25E5%25BE%2585%25E9%25AA%258C%25E8%25AF%2581%2far-AA2jvLXS&c=7952089394555796141&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-14 10:57",
     "summary": "",
@@ -173,10 +151,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "2799元，眼球追踪，小米AI眼镜进入Next Level",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f2799%25E5%2585%2583-%25E7%259C%25BC%25E7%2590%2583%25E8%25BF%25BD%25E8%25B8%25AA-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259C%25E8%25BF%259B%25E5%2585%25A5next-level%2far-AA2jvhyE&c=5280353540222387357&mkt=en-us",
+    "title": "大模型，更残酷的一仗要来了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b200e25fc4e47388f860027e6d0f028&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fhkstock%2f2026-12-14%2fdoc-inkczzwq4110892.shtml&c=2239365398785347461&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-14 07:59",
+    "time": "12-14 08:02",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -185,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "用GPT-6.3复原圆明园上热搜 作者回应：大模型一定会吞噬一切",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa71af9548738bd6626938907816&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E7%2594%25A8gpt-6-3%25E5%25A4%258D%25E5%258E%259F%25E5%259C%2586%25E6%2598%258E%25E5%259B%25AD%25E4%25B8%258A%25E7%2583%25AD%25E6%2590%259C-%25E4%25BD%259C%25E8%2580%2585%25E5%259B%259E%25E5%25BA%2594-%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E4%25B8%2580%25E5%25AE%259A%25E4%25BC%259A%25E5%2590%259E%25E5%2599%25AC%25E4%25B8%2580%25E5%2588%2587%2far-AA2juFVA&c=10492913108059679064&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b200e25fc4e47388f860027e6d0f028&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2f%25E7%2594%25A8gpt-63%25E5%25A4%258D%25E5%258E%259F%25E5%259C%2586%25E6%2598%258E%25E5%259B%25AD%25E4%25B8%258A%25E7%2583%25AD%25E6%2590%259C-%25E4%25BD%259C%25E8%2580%2585%25E5%259B%259E%25E5%25BA%2594-%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E4%25B8%2580%25E5%25AE%259A%25E4%25BC%259A%25E5%2590%259E%25E5%2599%25AC%25E4%25B8%2580%25E5%2588%2587%2far-AA2juFVA&c=17986612355483531870&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-14 07:11",
     "summary": "",
@@ -195,19 +173,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "AI眼镜遮光贴回潮 拍摄提示与防绕过方案受关注",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fai%25E7%259C%25BC%25E9%2595%259C%25E9%2581%25AE%25E5%2585%2589%25E8%25B4%25B4%25E5%259B%259E%25E6%25BD%25AE-%25E6%258B%258D%25E6%2591%2584%25E6%258F%2590%25E7%25A4%25BA%25E4%25B8%258E%25E9%2598%25B2%25E7%25BB%2595%25E8%25BF%2587%25E6%2596%25B9%25E6%25A1%2588%25E5%258F%2597%25E5%2585%25B3%25E6%25B3%25A8%2far-AA2juvQk&c=5475103281016110789&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-14 06:41",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "李在明戴的眼镜什么牌子？我扒了三天，发现普通人更该关心这五副AI眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114720558_122471764&c=2524463801109858003&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b200e26559f4a63b0c254bf763bdc24&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114720558_122471764&c=2524463801109858003&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-14 05:32",
     "summary": "",
@@ -218,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜盯上3.23亿老年人的生活需求",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261214A0COW400&c=3686741330619028760&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b200e26559f4a63b0c254bf763bdc24&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261214A0COW400&c=3686741330619028760&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-14 02:22",
     "summary": "",
@@ -229,7 +196,7 @@
    {
     "beat": "AI/大模型",
     "title": "“连导航也迎来了全新世界”……T地图在“谷歌·三星AI眼镜”中搭载语音导航",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.mk.co.kr%2fcn%2fbusiness%2f12233749&c=16856982716837672402&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b200e26559f4a63b0c254bf763bdc24&url=https%3a%2f%2fwww.mk.co.kr%2fcn%2fbusiness%2f12233749&c=16856982716837672402&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-14 02:21",
     "summary": "",
@@ -245,17 +212,6 @@
     "url": "https://www.ithome.com/1/041/665.htm",
     "source": "IT之家",
     "time": "12-14 17:44",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
-    "url": "https://www.ithome.com/1/041/611.htm",
-    "source": "IT之家",
-    "time": "12-14 16:10",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -286,17 +242,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "华为、小米、OPPO、vivo、荣耀、字节、腾讯、百度、淘天、快手等签署自律公约，用户可关闭个性化推荐",
-    "url": "https://www.ithome.com/1/041/599.htm",
-    "source": "IT之家",
-    "time": "12-14 16:08",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": [
@@ -321,28 +266,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "明年起我国调整小汽车、摩托车等消费税征收，征税环节从生产、进口后移至零售",
-    "url": "https://www.ithome.com/1/041/627.htm",
-    "source": "IT之家",
-    "time": "12-14 16:23",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "日本家电零售巨头“友都八喜”遭黑客非法入侵，约 1043 万条客户邮箱地址泄露",
-    "url": "https://www.ithome.com/1/041/624.htm",
-    "source": "IT之家",
-    "time": "12-14 16:18",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ]
  },
@@ -351,7 +274,7 @@
   "ok": [
    "IT之家(60)",
    "HackerNews(2)",
-   "Bing新闻(10)"
+   "Bing新闻(8)"
   ],
   "fail": [
    "36氪(no entries)",
