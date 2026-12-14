@@ -1,0 +1,361 @@
+{
+ "id": "2026-12-14-wubao",
+ "title": "线口监测午报 · 2026年12月14日(周一)",
+ "shift": "午报",
+ "date": "2026-12-14 22:17",
+ "docx": "../briefings/线口监测午报-2026-12-14.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "曝 OpenAI 计划在美国得州新建数据中心，地已经租到",
+    "url": "https://www.ithome.com/1/041/779.htm",
+    "source": "IT之家",
+    "time": "12-14 21:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动",
+    "url": "https://www.ithome.com/1/041/773.htm",
+    "source": "IT之家",
+    "time": "12-14 21:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率",
+    "url": "https://www.ithome.com/1/041/766.htm",
+    "source": "IT之家",
+    "time": "12-14 20:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
+    "url": "https://www.ithome.com/1/041/764.htm",
+    "source": "IT之家",
+    "time": "12-14 19:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "FIA 解禁 GPU，F1 自 2028 年起允许将非 CPU 算力用于数字空气动力学开发",
+    "url": "https://www.ithome.com/1/041/761.htm",
+    "source": "IT之家",
+    "time": "12-14 19:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
+    "url": "https://www.ithome.com/1/041/751.htm",
+    "source": "IT之家",
+    "time": "12-14 19:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "安克睡眠耳机 Sleep 4 开售：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
+    "url": "https://www.ithome.com/1/041/749.htm",
+    "source": "IT之家",
+    "time": "12-14 19:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
+    "url": "https://www.ithome.com/1/041/679.htm",
+    "source": "IT之家",
+    "time": "12-14 18:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌 AI 模型 Gemini 4 明年 1 月 12 日起对缓存写入涨价，按基础输入 1.25 倍计价",
+    "url": "https://www.ithome.com/1/041/645.htm",
+    "source": "IT之家",
+    "time": "12-14 17:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Lucid 将召回超 2.7 万辆 Air 电动汽车：副驾安全气囊可能无法展开",
+    "url": "https://www.ithome.com/1/041/644.htm",
+    "source": "IT之家",
+    "time": "12-14 17:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "海光信息预告：明日 HAIC 2026 大会发布芯片新品",
+    "url": "https://www.ithome.com/1/041/643.htm",
+    "source": "IT之家",
+    "time": "12-14 17:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+    "url": "https://www.ithome.com/1/041/634.htm",
+    "source": "IT之家",
+    "time": "12-14 16:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+    "url": "https://www.ithome.com/1/041/580.htm",
+    "source": "IT之家",
+    "time": "12-14 16:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国产AI芯片厂商，为何要争抢大模型公司？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa71af9548738bd6626938907816&url=https%3a%2f%2fwww.huxiu.com%2farticle%2f4913319.html&c=10341766141816056232&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 14:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜抢入口：小米谷歌路线不同，手机替代论仍待验证",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2fai%25E7%259C%25BC%25E9%2595%259C%25E6%258A%25A2%25E5%2585%25A5%25E5%258F%25A3-%25E5%25B0%258F%25E7%25B1%25B3%25E8%25B0%25B7%25E6%25AD%258C%25E8%25B7%25AF%25E7%25BA%25BF%25E4%25B8%258D%25E5%2590%258C-%25E6%2589%258B%25E6%259C%25BA%25E6%259B%25BF%25E4%25BB%25A3%25E8%25AE%25BA%25E4%25BB%258D%25E5%25BE%2585%25E9%25AA%258C%25E8%25AF%2581%2far-AA2jvLXS&c=7952089394555796141&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 10:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "2799元，眼球追踪，小米AI眼镜进入Next Level",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f2799%25E5%2585%2583-%25E7%259C%25BC%25E7%2590%2583%25E8%25BF%25BD%25E8%25B8%25AA-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259C%25E8%25BF%259B%25E5%2585%25A5next-level%2far-AA2jvhyE&c=5280353540222387357&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 07:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "用GPT-6.3复原圆明园上热搜 作者回应：大模型一定会吞噬一切",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa71af9548738bd6626938907816&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E7%2594%25A8gpt-6-3%25E5%25A4%258D%25E5%258E%259F%25E5%259C%2586%25E6%2598%258E%25E5%259B%25AD%25E4%25B8%258A%25E7%2583%25AD%25E6%2590%259C-%25E4%25BD%259C%25E8%2580%2585%25E5%259B%259E%25E5%25BA%2594-%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E4%25B8%2580%25E5%25AE%259A%25E4%25BC%259A%25E5%2590%259E%25E5%2599%25AC%25E4%25B8%2580%25E5%2588%2587%2far-AA2juFVA&c=10492913108059679064&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 07:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜遮光贴回潮 拍摄提示与防绕过方案受关注",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fai%25E7%259C%25BC%25E9%2595%259C%25E9%2581%25AE%25E5%2585%2589%25E8%25B4%25B4%25E5%259B%259E%25E6%25BD%25AE-%25E6%258B%258D%25E6%2591%2584%25E6%258F%2590%25E7%25A4%25BA%25E4%25B8%258E%25E9%2598%25B2%25E7%25BB%2595%25E8%25BF%2587%25E6%2596%25B9%25E6%25A1%2588%25E5%258F%2597%25E5%2585%25B3%25E6%25B3%25A8%2far-AA2juvQk&c=5475103281016110789&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 06:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "李在明戴的眼镜什么牌子？我扒了三天，发现普通人更该关心这五副AI眼镜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114720558_122471764&c=2524463801109858003&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 05:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜盯上3.23亿老年人的生活需求",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261214A0COW400&c=3686741330619028760&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 02:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“连导航也迎来了全新世界”……T地图在“谷歌·三星AI眼镜”中搭载语音导航",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ffa7205c2409ea84ec22c40d72599&url=https%3a%2f%2fwww.mk.co.kr%2fcn%2fbusiness%2f12233749&c=16856982716837672402&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-14 02:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+    "url": "https://www.ithome.com/1/041/665.htm",
+    "source": "IT之家",
+    "time": "12-14 17:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+    "url": "https://www.ithome.com/1/041/611.htm",
+    "source": "IT之家",
+    "time": "12-14 16:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "从早期反馈“不好玩”到销量突破 270 万份，卡普空《识质存在》制作人回顾游戏开发历程",
+    "url": "https://www.ithome.com/1/041/775.htm",
+    "source": "IT之家",
+    "time": "12-14 21:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别",
+    "url": "https://www.ithome.com/1/041/750.htm",
+    "source": "IT之家",
+    "time": "12-14 19:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "华为、小米、OPPO、vivo、荣耀、字节、腾讯、百度、淘天、快手等签署自律公约，用户可关闭个性化推荐",
+    "url": "https://www.ithome.com/1/041/599.htm",
+    "source": "IT之家",
+    "time": "12-14 16:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "vivo S70 系列手机发布：天玑 8450 满血版 / 第四代骁龙 8s 处理器，国补价 2899 元起",
+    "url": "https://www.ithome.com/1/041/765.htm",
+    "source": "IT之家",
+    "time": "12-14 20:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "三部门：小汽车等消费税征收环节后移后，企业不得借税收政策调整恶意调价、虚假宣传",
+    "url": "https://www.ithome.com/1/041/673.htm",
+    "source": "IT之家",
+    "time": "12-14 17:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "明年起我国调整小汽车、摩托车等消费税征收，征税环节从生产、进口后移至零售",
+    "url": "https://www.ithome.com/1/041/627.htm",
+    "source": "IT之家",
+    "time": "12-14 16:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "日本家电零售巨头“友都八喜”遭黑客非法入侵，约 1043 万条客户邮箱地址泄露",
+    "url": "https://www.ithome.com/1/041/624.htm",
+    "source": "IT之家",
+    "time": "12-14 16:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "HackerNews(2)",
+   "Bing新闻(10)"
+  ],
+  "fail": [
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
+  ]
+ }
+}
