@@ -1,0 +1,361 @@
+{
+ "id": "2026-12-15-wubao",
+ "title": "线口监测午报 · 2026年12月15日(周二)",
+ "shift": "午报",
+ "date": "2026-12-15 12:56",
+ "docx": "../briefings/线口监测午报-2026-12-15.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能",
+    "url": "https://www.ithome.com/1/041/978.htm",
+    "source": "IT之家",
+    "time": "12-15 12:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "探索用钻石攻克 AI 芯片散热难题，初创公司 Kara 完成 820 万美元种子轮融资",
+    "url": "https://www.ithome.com/1/041/977.htm",
+    "source": "IT之家",
+    "time": "12-15 12:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "联想 AI 主机 P7 明日正式首发：此芯 P1 SoC + 后摩 M50 dNPU",
+    "url": "https://www.ithome.com/1/041/973.htm",
+    "source": "IT之家",
+    "time": "12-15 12:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "台积电放豪言：目标 2029 年实现最高 830 倍 AI 内存带宽跃升，采用 3D 堆叠 SRAM",
+    "url": "https://www.ithome.com/1/041/970.htm",
+    "source": "IT之家",
+    "time": "12-15 11:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "欧盟拟立法禁止 AI 解雇员工，要求重大雇佣决策必须由人类做出",
+    "url": "https://www.ithome.com/1/041/956.htm",
+    "source": "IT之家",
+    "time": "12-15 11:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”",
+    "url": "https://www.ithome.com/1/041/951.htm",
+    "source": "IT之家",
+    "time": "12-15 11:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍",
+    "url": "https://www.ithome.com/1/041/933.htm",
+    "source": "IT之家",
+    "time": "12-15 11:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI攻破休闲游戏，多家休闲大厂大裁员！收入没崩强行“降本增效”",
+    "url": "http://www.gamelook.com.cn/2026/12/608625/",
+    "source": "GameLook",
+    "time": "12-15 10:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美团 AI 浏览器 Tabbit 2.0 上线，中文名“页问”同步启用",
+    "url": "https://www.ithome.com/1/041/919.htm",
+    "source": "IT之家",
+    "time": "12-15 10:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "富士胶片提醒：别用 AI 魔改固件，会让相机变砖",
+    "url": "https://www.ithome.com/1/041/910.htm",
+    "source": "IT之家",
+    "time": "12-15 10:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "游戏引擎GameMaker发公告对AI说不！坚持人类开发方式",
+    "url": "http://www.gamelook.com.cn/2026/12/608687/",
+    "source": "GameLook",
+    "time": "12-15 09:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "不说话也消耗额度，OpenAI 语音操控电脑新功能 Skydive 后台监听也要花钱",
+    "url": "https://www.ithome.com/1/041/871.htm",
+    "source": "IT之家",
+    "time": "12-15 09:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 整合 Chat 与 Work 功能，简化 ChatGPT 使用体验",
+    "url": "https://www.ithome.com/1/041/870.htm",
+    "source": "IT之家",
+    "time": "12-15 09:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "英国 CMA 发布临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+    "url": "https://www.ithome.com/1/041/862.htm",
+    "source": "IT之家",
+    "time": "12-15 09:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "甲骨文试图驳斥“AI 悲观论”：2027 至 2030 财年投资资金已全部落实",
+    "url": "https://www.ithome.com/1/041/857.htm",
+    "source": "IT之家",
+    "time": "12-15 09:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Cloudflare 宣布与美国头部 AI 企业达成超 86 亿美元 7 年期 CPU 算力交易",
+    "url": "https://www.ithome.com/1/041/852.htm",
+    "source": "IT之家",
+    "time": "12-15 08:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Oracle 官宣美国得克萨斯州阿比林 GW 级 AI 数据中心园区竣工，云容量正提前交付",
+    "url": "https://www.ithome.com/1/041/843.htm",
+    "source": "IT之家",
+    "time": "12-15 08:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米发布新一代AI眼镜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20c8a4c3c045e39f1b83627a6b2931&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25B0%258F%25E7%25B1%25B3%25E5%258F%2591%25E5%25B8%2583%25E6%2596%25B0%25E4%25B8%2580%25E4%25BB%25A3ai%25E7%259C%25BC%25E9%2595%259C%2far-AA2jyHs1&c=2490250705230115730&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-15 02:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI发布新模型 32只概念股成交活跃度提升",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20c8a3f66247a3b7d72027bece4f02&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2frelnews%2fcn%2f2026-12-15%2fdoc-inkecufx2831214.shtml&c=7529880640450956802&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-15 02:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "source": "Hacker News",
+    "time": "12-15 02:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "人适应工具的时代要结束，交互革命开场，AI眼镜抢到了新入口",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20c8a4c3c045e39f1b83627a6b2931&url=https%3a%2f%2fwww.sohu.com%2fa%2f1114820287_122572431&c=9266246317346059770&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-15 02:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "11 月我国工业机器人产量同比增长 17.2%，3D 打印设备产量大增 75.3%",
+    "url": "https://www.ithome.com/1/041/916.htm",
+    "source": "IT之家",
+    "time": "12-15 10:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "95.8万人同时在线，腾讯游戏海外兵团创下“史诗级记录”！",
+    "url": "http://www.gamelook.com.cn/2026/12/608626/",
+    "source": "GameLook",
+    "time": "12-15 10:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "资本如何看短剧冲击游戏？中信：看衰传统休闲、看好大作和极致分发",
+    "url": "http://www.gamelook.com.cn/2026/12/608694/",
+    "source": "GameLook",
+    "time": "12-15 10:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "二游大佬Cygames史诗级灾难：遭黑产猛攻，马娘等游戏急换云服务",
+    "url": "http://www.gamelook.com.cn/2026/12/608705/",
+    "source": "GameLook",
+    "time": "12-15 10:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "开发者重写《CS2》游戏底层机制，单卡最高跑出 945000 FPS",
+    "url": "https://www.ithome.com/1/041/915.htm",
+    "source": "IT之家",
+    "time": "12-15 10:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "套娃行为？玩家将 PS2 模拟器塞进《GTA 6》游戏内主机，还玩上《罪恶都市传奇》",
+    "url": "https://www.ithome.com/1/041/868.htm",
+    "source": "IT之家",
+    "time": "12-15 09:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "任天堂出手整治 eShop 劣质游戏，2027 年 1 月起生效",
+    "url": "https://www.ithome.com/1/041/866.htm",
+    "source": "IT之家",
+    "time": "12-15 09:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "《消费者报告》发布 2026 年美国车主满意度排名：特斯拉登顶，终结 Rivian 三连冠",
+    "url": "https://www.ithome.com/1/041/980.htm",
+    "source": "IT之家",
+    "time": "12-15 12:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "专家解读消费税新政：纯电车不受影响，燃油车税负反而可能下降",
+    "url": "https://www.ithome.com/1/041/860.htm",
+    "source": "IT之家",
+    "time": "12-15 09:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(15)",
+   "HackerNews(5)",
+   "Bing新闻(9)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
