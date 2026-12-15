@@ -2,21 +2,10 @@
  "id": "2026-12-16-zaobao",
  "title": "线口监测早报 · 2026年12月16日(周三)",
  "shift": "早报",
- "date": "2026-12-16 03:35",
+ "date": "2026-12-16 04:21",
  "docx": "../briefings/线口监测早报-2026-12-16.docx",
  "sections": {
   "AI/大模型": [
-   {
-    "beat": "AI/大模型",
-    "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
-    "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
-    "source": "Hacker News",
-    "time": "12-16 00:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
    {
     "beat": "AI/大模型",
     "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
@@ -129,8 +118,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "北京企业AI视频大模型取得新进展，爱诗科技新一代模型登顶国际评测榜单",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a142a41f46f6a94df168ff5a92d0&url=https%3a%2f%2fnews.sina.cn%2f2026-12-15%2fdetail-inkeezzq7439146.d.html%3fvt%3d4&c=14843915034186108748&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-15 18:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "日租45.5元，卖出近千单，谁在悄悄掘金AI眼镜？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196909c7b4b28911f86354a0c59ff&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E6%2597%25A5%25E7%25A7%259F455%25E5%2585%2583-%25E5%258D%2596%25E5%2587%25BA%25E8%25BF%2591%25E5%258D%2583%25E5%258D%2595-%25E8%25B0%2581%25E5%259C%25A8%25E6%2582%2584%25E6%2582%2584%25E6%258E%2598%25E9%2587%2591ai%25E7%259C%25BC%25E9%2595%259C%2far-AA2jykJ5&c=4036198050833423810&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a143a8df4d40ac69f3e675108a0e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E6%2597%25A5%25E7%25A7%259F455%25E5%2585%2583-%25E5%258D%2596%25E5%2587%25BA%25E8%25BF%2591%25E5%258D%2583%25E5%258D%2595-%25E8%25B0%2581%25E5%259C%25A8%25E6%2582%2584%25E6%2582%2584%25E6%258E%2598%25E9%2587%2591ai%25E7%259C%25BC%25E9%2595%259C%2far-AA2jykJ5&c=4036198050833423810&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 17:57",
     "summary": "",
@@ -152,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "极米记得 AI 眼镜 MemoMind One 中框版本发售：无摄像头设计，2999 元",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196909c7b4b28911f86354a0c59ff&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-15%2fdoc-inkeezzp2053087.shtml&c=12685739308312392267&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a143a8df4d40ac69f3e675108a0e&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-15%2fdoc-inkeezzp2053087.shtml&c=12685739308312392267&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 14:41",
     "summary": "",
@@ -163,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜服务生态落地，支付宝集福迎来无感操作",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196909c7b4b28911f86354a0c59ff&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fai%25E7%259C%25BC%25E9%2595%259C%25E6%259C%258D%25E5%258A%25A1%25E7%2594%259F%25E6%2580%2581%25E8%2590%25BD%25E5%259C%25B0-%25E6%2594%25AF%25E4%25BB%2598%25E5%25AE%259D%25E9%259B%2586%25E7%25A6%258F%25E8%25BF%258E%25E6%259D%25A5%25E6%2597%25A0%25E6%2584%259F%25E6%2593%258D%25E4%25BD%259C%2far-AA2jAqhL&c=14182488311552906702&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a143a8df4d40ac69f3e675108a0e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fai%25E7%259C%25BC%25E9%2595%259C%25E6%259C%258D%25E5%258A%25A1%25E7%2594%259F%25E6%2580%2581%25E8%2590%25BD%25E5%259C%25B0-%25E6%2594%25AF%25E4%25BB%2598%25E5%25AE%259D%25E9%259B%2586%25E7%25A6%258F%25E8%25BF%258E%25E6%259D%25A5%25E6%2597%25A0%25E6%2584%259F%25E6%2593%258D%25E4%25BD%259C%2far-AA2jAqhL&c=14182488311552906702&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 11:23",
     "summary": "",
@@ -185,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "AROTI R2 AI眼镜发布！双目显示引爆2026智能穿戴热搜，R1用户免费升级PersonalAgent",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196909c7b4b28911f86354a0c59ff&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115310492_122066679&c=5727608230127663187&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a143a8df4d40ac69f3e675108a0e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115310492_122066679&c=5727608230127663187&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 10:26",
     "summary": "",
@@ -207,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜热度升温深圳华强北商户尝甜头",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196909c7b4b28911f86354a0c59ff&url=http%3a%2f%2fwww.ce.cn%2fcysc%2fnewmain%2fyc%2fjsxw%2f202612%2ft20261215_3330549.shtml&c=11352361699574967195&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a143a8df4d40ac69f3e675108a0e&url=http%3a%2f%2fwww.ce.cn%2fcysc%2fnewmain%2fyc%2fjsxw%2f202612%2ft20261215_3330549.shtml&c=11352361699574967195&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 07:39",
     "summary": "",
@@ -218,7 +218,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜卖爆了，为什么厂商不敢谈日活?",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196909c7b4b28911f86354a0c59ff&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2fai%25E7%259C%25BC%25E9%2595%259C%25E5%258D%2596%25E7%2588%2586%25E4%25BA%2586-%25E4%25B8%25BA%25E4%25BB%2580%25E4%25B9%2588%25E5%258E%2582%25E5%2595%2586%25E4%25B8%258D%25E6%2595%25A2%25E8%25B0%2588%25E6%2597%25A5%25E6%25B4%25BB%2far-AA2jzoYU&c=15784316975923106450&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a143a8df4d40ac69f3e675108a0e&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2fai%25E7%259C%25BC%25E9%2595%259C%25E5%258D%2596%25E7%2588%2586%25E4%25BA%2586-%25E4%25B8%25BA%25E4%25BB%2580%25E4%25B9%2588%25E5%258E%2582%25E5%2595%2586%25E4%25B8%258D%25E6%2595%25A2%25E8%25B0%2588%25E6%2597%25A5%25E6%25B4%25BB%2far-AA2jzoYU&c=15784316975923106450&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 05:12",
     "summary": "",
@@ -229,7 +229,7 @@
    {
     "beat": "AI/大模型",
     "title": "OpenAI发布新模型 32只概念股成交活跃度提升",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21968e9da347aebc2de4bf83d49283&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2frelnews%2fcn%2f2026-12-15%2fdoc-inkecufx2831214.shtml&c=7529880640450956802&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a142a41f46f6a94df168ff5a92d0&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2frelnews%2fcn%2f2026-12-15%2fdoc-inkecufx2831214.shtml&c=7529880640450956802&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 02:50",
     "summary": "",
@@ -350,8 +350,8 @@
   "ok": [
    "IT之家(60)",
    "GameLook(15)",
-   "HackerNews(5)",
-   "Bing新闻(9)"
+   "HackerNews(3)",
+   "Bing新闻(10)"
   ],
   "fail": [
    "36氪(no entries)"
