@@ -2,7 +2,7 @@
  "id": "2026-12-16-wubao",
  "title": "线口监测午报 · 2026年12月16日(周三)",
  "shift": "午报",
- "date": "2026-12-16 19:46",
+ "date": "2026-12-16 20:27",
  "docx": "../briefings/线口监测午报-2026-12-16.docx",
  "sections": {
   "AI/大模型": [
@@ -74,17 +74,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏",
-    "url": "https://www.ithome.com/1/042/845.htm",
-    "source": "IT之家",
-    "time": "12-16 16:05",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "AI attack tools are making margin calls on tech debt",
     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "source": "Hacker News",
@@ -96,8 +85,30 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "冯骥直呼Astra“惨绝人寰”，有人用 AI 12小时做了款《赛博朋克2077》？",
+    "url": "http://www.gamelook.com.cn/2026/12/608772/",
+    "source": "GameLook",
+    "time": "12-16 11:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯又多一个AI神器，《吐司》想让普通玩家”一句话造游戏”！",
+    "url": "http://www.gamelook.com.cn/2026/12/608775/",
+    "source": "GameLook",
+    "time": "12-16 11:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "科技巨头纷纷布局AI眼镜，智能手机的下一个竞争对手出现了？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115384328_121955506&c=5624079276650595604&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b54b954049934a6a419199656a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115384328_121955506&c=5624079276650595604&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-16 06:51",
     "summary": "",
@@ -119,7 +130,7 @@
    {
     "beat": "AI/大模型",
     "title": "从年菜到AI眼镜，广东人的年货清单正在发生什么变化？｜说话算数",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2fnews.southcn.com%2fnode_c979788ddd%2f82ebccb0d0.shtml&c=16329583902798421543&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b54b954049934a6a419199656a&url=https%3a%2f%2fnews.southcn.com%2fnode_c979788ddd%2f82ebccb0d0.shtml&c=16329583902798421543&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-16 04:58",
     "summary": "",
@@ -130,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "23家芯片与IP厂商布局，AI眼镜竞逐低功耗",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261216A0D0J600&c=3644861795940734612&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b54b954049934a6a419199656a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261216A0D0J600&c=3644861795940734612&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-16 03:49",
     "summary": "",
@@ -141,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "深扒小米AI眼镜Pro供应链：核心组件为何交给“行业老二”？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261216A0CTP800&c=335342955872829592&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b54b954049934a6a419199656a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261216A0CTP800&c=335342955872829592&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-16 03:38",
     "summary": "",
@@ -152,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "小米AI眼镜二代发布在即，好上好暂无合作消息",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115632007_122004016&c=13986765644103256524&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b54b954049934a6a419199656a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115632007_122004016&c=13986765644103256524&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-16 01:14",
     "summary": "",
@@ -163,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "大模型强装身体，具身偷补大脑",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0ea3414ede8c71579d733988b6&url=https%3a%2f%2fwww.huxiu.com%2farticle%2f4914006.html&c=456697882465923947&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b3139044ea8f6e020579c65003&url=https%3a%2f%2fwww.huxiu.com%2farticle%2f4914006.html&c=456697882465923947&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-16 01:02",
     "summary": "",
@@ -185,7 +196,7 @@
    {
     "beat": "AI/大模型",
     "title": "机构调研丨端侧AI+世界模型+AI眼镜 这家公司投资视启未来 新一代智能视觉SoC芯片预计明年推出",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612163956877456.html&c=6437711768618060757&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b54b954049934a6a419199656a&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612163956877456.html&c=6437711768618060757&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-16 00:00",
     "summary": "",
@@ -196,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "北京企业AI视频大模型取得新进展，爱诗科技新一代模型登顶国际评测榜单",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0ea3414ede8c71579d733988b6&url=https%3a%2f%2fnews.sina.cn%2f2026-12-15%2fdetail-inkeezzq7439146.d.html%3fvt%3d4&c=14843915034186108748&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2283b3139044ea8f6e020579c65003&url=https%3a%2f%2fnews.sina.cn%2f2026-12-15%2fdetail-inkeezzq7439146.d.html%3fvt%3d4&c=14843915034186108748&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-15 15:57",
     "summary": "",
@@ -206,10 +217,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "AI眼镜卖爆了，为什么厂商不敢谈日活?",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2fai%25E7%259C%25BC%25E9%2595%259C%25E5%258D%2596%25E7%2588%2586%25E4%25BA%2586-%25E4%25B8%25BA%25E4%25BB%2580%25E4%25B9%2588%25E5%258E%2582%25E5%2595%2586%25E4%25B8%258D%25E6%2595%25A2%25E8%25B0%2588%25E6%2597%25A5%25E6%25B4%25BB%2far-AA2jzoYU&c=15784316975923106450&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-15 05:12",
+    "title": "AI攻破休闲游戏，多家休闲大厂大裁员！收入没崩强行“降本增效”",
+    "url": "http://www.gamelook.com.cn/2026/12/608625/",
+    "source": "GameLook",
+    "time": "12-15 10:50",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -217,24 +228,13 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "OpenAI发布全新功能Skydive，对具身智能冲击有多大？机器人ETF汇添富(159213)指数涨超2%冲击六连涨！具身模型何时迎来GPT时刻?",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0ea3414ede8c71579d733988b6&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-12-15%2fdoc-inkeezzp2041124.shtml&c=4228392121917488085&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-15 00:00",
+    "title": "游戏引擎GameMaker发公告对AI说不！坚持人类开发方式",
+    "url": "http://www.gamelook.com.cn/2026/12/608687/",
+    "source": "GameLook",
+    "time": "12-15 09:58",
     "summary": "",
     "grade": "C",
     "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI眼镜热度升温 深圳华强北商户尝甜头",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227a0fe67a41a7ab4455c4eaff3b76&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612153955080821.html&c=7235975118589465272&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-15 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": true,
     "angle": ""
    }
   ],
@@ -275,6 +275,61 @@
     "grade": "C",
     "local": false,
     "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "拳头参投工作室Stratosphere破产！四款游戏连续失败、无力回天",
+    "url": "http://www.gamelook.com.cn/2026/12/608803/",
+    "source": "GameLook",
+    "time": "12-16 11:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "韩国认真帮扶游戏公司：中小公司可享开发费10%税收抵免",
+    "url": "http://www.gamelook.com.cn/2026/12/608766/",
+    "source": "GameLook",
+    "time": "12-16 08:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "95.8万人同时在线，腾讯游戏海外兵团创下“史诗级记录”！",
+    "url": "http://www.gamelook.com.cn/2026/12/608626/",
+    "source": "GameLook",
+    "time": "12-15 10:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "资本如何看短剧冲击游戏？中信：看衰传统休闲、看好大作和极致分发",
+    "url": "http://www.gamelook.com.cn/2026/12/608694/",
+    "source": "GameLook",
+    "time": "12-15 10:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "二游大佬Cygames史诗级灾难：遭黑产猛攻，马娘等游戏急换云服务",
+    "url": "http://www.gamelook.com.cn/2026/12/608705/",
+    "source": "GameLook",
+    "time": "12-15 10:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": [
@@ -295,12 +350,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
+   "GameLook(14)",
    "HackerNews(7)",
    "Bing新闻(11)"
   ],
   "fail": [
-   "36氪(no entries)",
-   "GameLook(HTTP 502)"
+   "36氪(no entries)"
   ]
  }
 }
