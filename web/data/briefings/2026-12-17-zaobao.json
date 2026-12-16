@@ -1,0 +1,361 @@
+{
+ "id": "2026-12-17-zaobao",
+ "title": "线口监测早报 · 2026年12月17日(周四)",
+ "shift": "早报",
+ "date": "2026-12-17 01:53",
+ "docx": "../briefings/线口监测早报-2026-12-17.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "source": "Hacker News",
+    "time": "12-17 00:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "source": "Hacker News",
+    "time": "12-16 23:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
+    "url": "https://www.ithome.com/1/043/180.htm",
+    "source": "IT之家",
+    "time": "12-16 23:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "Hacker News",
+    "time": "12-16 23:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能",
+    "url": "https://www.ithome.com/1/043/166.htm",
+    "source": "IT之家",
+    "time": "12-16 23:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Adobe 推出“一键关闭生成式 AI”功能，支持 Lightroom、Photoshop",
+    "url": "https://www.ithome.com/1/043/160.htm",
+    "source": "IT之家",
+    "time": "12-16 22:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作",
+    "url": "https://www.ithome.com/1/043/158.htm",
+    "source": "IT之家",
+    "time": "12-16 22:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "整合 EA 与 Savvy Games，沙特主权财富基金 PIF 宣布成立 Savvy Entertainment",
+    "url": "https://www.ithome.com/1/043/146.htm",
+    "source": "IT之家",
+    "time": "12-16 21:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划收费 4.99 美元 / 月",
+    "url": "https://www.ithome.com/1/043/144.htm",
+    "source": "IT之家",
+    "time": "12-16 21:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中兴通讯：拟向长鑫存储香港发行 1.48 亿股新 H 股，募资约 26.44 亿港元、用于算力产品研发投入",
+    "url": "https://www.ithome.com/1/043/141.htm",
+    "source": "IT之家",
+    "time": "12-16 21:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700",
+    "url": "https://www.ithome.com/1/043/138.htm",
+    "source": "IT之家",
+    "time": "12-16 20:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Voyage AI 推出语言无损压缩模型 ilogs，速度较最好方案提升 26 倍",
+    "url": "https://www.ithome.com/1/043/137.htm",
+    "source": "IT之家",
+    "time": "12-16 20:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "工信部第三十八批车购税减免目录公布：尚界 Z9 增程版在列，赛力斯赛豆科技首款车型 AIVA ME7 纯电续航 701km",
+    "url": "https://www.ithome.com/1/043/134.htm",
+    "source": "IT之家",
+    "time": "12-16 20:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划",
+    "url": "https://www.ithome.com/1/043/131.htm",
+    "source": "IT之家",
+    "time": "12-16 20:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
+    "url": "https://www.ithome.com/1/043/130.htm",
+    "source": "IT之家",
+    "time": "12-16 20:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
+    "url": "https://www.ithome.com/1/043/119.htm",
+    "source": "IT之家",
+    "time": "12-16 20:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "23家芯片与IP厂商布局，AI眼镜竞逐低功耗",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22d039ed2442379e0460ce8d049c57&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f23%25E5%25AE%25B6%25E8%258A%25AF%25E7%2589%2587%25E4%25B8%258Eip%25E5%258E%2582%25E5%2595%2586%25E5%25B8%2583%25E5%25B1%2580-ai%25E7%259C%25BC%25E9%2595%259C%25E7%25AB%259E%25E9%2580%2590%25E4%25BD%258E%25E5%258A%259F%25E8%2580%2597%2far-AA2jDeLL&c=67729425627700878&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-16 17:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "深扒小米AI眼镜Pro供应链：核心组件为何交给“行业老二”？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22d039ed2442379e0460ce8d049c57&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261216A0CTP800&c=335342955872829592&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-16 17:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "自研DigiWindow技术，「Gyges Labs」发布首款隐形显示AI眼镜｜最前线",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22d039ed2442379e0460ce8d049c57&url=https%3a%2f%2fwww.36kr.com%2fp%2f2949576060379521&c=14170815267544458715&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-16 15:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "source": "Hacker News",
+    "time": "12-16 11:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "冯骥直呼Astra“惨绝人寰”，有人用 AI 12小时做了款《赛博朋克2077》？",
+    "url": "http://www.gamelook.com.cn/2026/12/608772/",
+    "source": "GameLook",
+    "time": "12-16 11:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯又多一个AI神器，《吐司》想让普通玩家”一句话造游戏”！",
+    "url": "http://www.gamelook.com.cn/2026/12/608775/",
+    "source": "GameLook",
+    "time": "12-16 11:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果四款 AI 硬件曝光：眼镜耳机桌面机器人",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22d039ed2442379e0460ce8d049c57&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261216A0FOKH00&c=11277432244506878512&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-16 07:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
+    "url": "https://www.ithome.com/1/043/145.htm",
+    "source": "IT之家",
+    "time": "12-16 21:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
+    "url": "https://www.ithome.com/1/043/078.htm",
+    "source": "IT之家",
+    "time": "12-16 18:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "北汽 L3 级自动驾驶上路通行试点运营满一周年：累计订单里程破 20.8 万公里，0 违章、0 事故",
+    "url": "https://www.ithome.com/1/043/159.htm",
+    "source": "IT之家",
+    "time": "12-16 22:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "网易 MuMu 模拟器持续打击破解软件、山寨网址，配合警方将涉案人员抓捕归案",
+    "url": "https://www.ithome.com/1/043/162.htm",
+    "source": "IT之家",
+    "time": "12-16 22:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "mouse 发布 G TUNE W5 游戏本：15.3\" 机身，1.58kg 质量",
+    "url": "https://www.ithome.com/1/043/153.htm",
+    "source": "IT之家",
+    "time": "12-16 22:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "拳头参投工作室Stratosphere破产！四款游戏连续失败、无力回天",
+    "url": "http://www.gamelook.com.cn/2026/12/608803/",
+    "source": "GameLook",
+    "time": "12-16 11:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "韩国认真帮扶游戏公司：中小公司可享开发费10%税收抵免",
+    "url": "http://www.gamelook.com.cn/2026/12/608766/",
+    "source": "GameLook",
+    "time": "12-16 08:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(14)",
+   "HackerNews(5)",
+   "Bing新闻(7)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
