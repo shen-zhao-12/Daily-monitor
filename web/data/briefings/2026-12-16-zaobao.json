@@ -2,10 +2,65 @@
  "id": "2026-12-16-zaobao",
  "title": "线口监测早报 · 2026年12月16日(周三)",
  "shift": "早报",
- "date": "2026-12-16 10:53",
+ "date": "2026-12-16 11:39",
  "docx": "../briefings/线口监测早报-2026-12-16.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "冯骥直呼Astra“惨绝人寰”，有人用 AI 12小时做了款《赛博朋克2077》？",
+    "url": "http://www.gamelook.com.cn/2026/12/608772/",
+    "source": "GameLook",
+    "time": "12-16 11:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯又多一个AI神器，《吐司》想让普通玩家”一句话造游戏”！",
+    "url": "http://www.gamelook.com.cn/2026/12/608775/",
+    "source": "GameLook",
+    "time": "12-16 11:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "字节跳动 CEO 梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%",
+    "url": "https://www.ithome.com/1/042/620.htm",
+    "source": "IT之家",
+    "time": "12-16 11:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "百度文心智能体平台宣布 12 月 31 日停运，插件、工作流等将无法使用",
+    "url": "https://www.ithome.com/1/042/616.htm",
+    "source": "IT之家",
+    "time": "12-16 10:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软高管：五年后，我们会嘲笑今天的 AI 提示词",
+    "url": "https://www.ithome.com/1/042/614.htm",
+    "source": "IT之家",
+    "time": "12-16 10:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "17 倍能效：OpenAI 首款自研芯片 Jalapeño 交出 AI 推理答卷，硬刚英伟达 Vera Rubin NVL72",
@@ -140,17 +195,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "腾讯又多一个AI神器，《吐司》想让普通玩家”一句话造游戏”！",
-    "url": "http://www.gamelook.com.cn/2026/12/608775/",
-    "source": "GameLook",
-    "time": "12-16 08:40",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
     "url": "https://www.ithome.com/1/042/549.htm",
     "source": "IT之家",
@@ -236,72 +280,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
-    "url": "https://www.ithome.com/1/042/533.htm",
-    "source": "IT之家",
-    "time": "12-16 07:23",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI 提议设立联邦 AI 监管机构，呼吁 AI 发展不能超过人类掌控能力",
-    "url": "https://www.ithome.com/1/042/531.htm",
-    "source": "IT之家",
-    "time": "12-16 07:12",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64 架构设备",
-    "url": "https://www.ithome.com/1/042/526.htm",
-    "source": "IT之家",
-    "time": "12-16 06:50",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI was cheap until we couldn't work without it",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "source": "Hacker News",
-    "time": "12-16 05:57",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "url": "https://jo3-l.dev/posts/chonky-sdk/",
-    "source": "Hacker News",
-    "time": "12-16 00:19",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
-    "url": "https://www.ithome.com/1/042/513.htm",
-    "source": "IT之家",
-    "time": "12-15 23:46",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "机器人/AI硬件": [
@@ -322,10 +300,10 @@
   "游戏/电竞/平台公司": [
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "韩国认真帮扶游戏公司：中小公司可享开发费10%税收抵免",
-    "url": "http://www.gamelook.com.cn/2026/12/608766/",
+    "title": "拳头参投工作室Stratosphere破产！四款游戏连续失败、无力回天",
+    "url": "http://www.gamelook.com.cn/2026/12/608803/",
     "source": "GameLook",
-    "time": "12-16 09:49",
+    "time": "12-16 11:20",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -333,25 +311,48 @@
    },
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
-    "url": "https://www.ithome.com/1/042/511.htm",
+    "title": "爱奇艺、优酷、腾讯视频、芒果 TV 四大平台同步开设“剧好看”专区，采用单点付费模式",
+    "url": "https://www.ithome.com/1/042/610.htm",
     "source": "IT之家",
-    "time": "12-15 23:34",
+    "time": "12-16 10:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "韩国认真帮扶游戏公司：中小公司可享开发费10%税收抵免",
+    "url": "http://www.gamelook.com.cn/2026/12/608766/",
+    "source": "GameLook",
+    "time": "12-16 08:49",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": []
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "国家统计局：11 月新能源乘用车零售渗透率首破 70%",
+    "url": "https://www.ithome.com/1/042/612.htm",
+    "source": "IT之家",
+    "time": "12-16 10:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
  },
  "flash": [],
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(17)",
-   "HackerNews(4)",
-   "Bing新闻(10)"
+   "GameLook(14)",
+   "HackerNews(5)",
+   "Bing新闻(11)"
   ],
   "fail": [
    "36氪(no entries)"
