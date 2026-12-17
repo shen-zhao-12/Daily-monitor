@@ -1,0 +1,360 @@
+{
+ "id": "2026-12-17-wubao",
+ "title": "线口监测午报 · 2026年12月17日(周四)",
+ "shift": "午报",
+ "date": "2026-12-17 13:58",
+ "docx": "../briefings/线口监测午报-2026-12-17.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
+    "url": "https://www.ithome.com/1/043/340.htm",
+    "source": "IT之家",
+    "time": "12-17 13:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应",
+    "url": "https://www.ithome.com/1/043/332.htm",
+    "source": "IT之家",
+    "time": "12-17 12:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频",
+    "url": "https://www.ithome.com/1/043/329.htm",
+    "source": "IT之家",
+    "time": "12-17 11:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+    "url": "https://www.ithome.com/1/043/311.htm",
+    "source": "IT之家",
+    "time": "12-17 11:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
+    "url": "https://www.ithome.com/1/043/295.htm",
+    "source": "IT之家",
+    "time": "12-17 11:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
+    "url": "https://www.ithome.com/1/043/294.htm",
+    "source": "IT之家",
+    "time": "12-17 10:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认",
+    "url": "https://www.ithome.com/1/043/290.htm",
+    "source": "IT之家",
+    "time": "12-17 10:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下",
+    "url": "https://www.ithome.com/1/043/246.htm",
+    "source": "IT之家",
+    "time": "12-17 10:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+    "url": "https://www.ithome.com/1/043/240.htm",
+    "source": "IT之家",
+    "time": "12-17 10:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
+    "url": "https://www.ithome.com/1/043/230.htm",
+    "source": "IT之家",
+    "time": "12-17 09:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
+    "url": "https://www.ithome.com/1/043/228.htm",
+    "source": "IT之家",
+    "time": "12-17 09:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Roblox“疯狂三板斧”！游戏加片头广告，引进拳头大作、AI做游戏大乱斗",
+    "url": "http://www.gamelook.com.cn/2026/12/608831/",
+    "source": "GameLook",
+    "time": "12-17 09:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "蔡浩宇首款AI游戏《星之低语》停服，但米哈游的AI探索并未停下",
+    "url": "http://www.gamelook.com.cn/2026/12/608813/",
+    "source": "GameLook",
+    "time": "12-17 09:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+    "url": "https://www.ithome.com/1/043/225.htm",
+    "source": "IT之家",
+    "time": "12-17 09:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
+    "url": "https://www.ithome.com/1/043/221.htm",
+    "source": "IT之家",
+    "time": "12-17 09:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
+    "url": "https://www.ithome.com/1/043/217.htm",
+    "source": "IT之家",
+    "time": "12-17 09:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》游戏",
+    "url": "https://www.ithome.com/1/043/215.htm",
+    "source": "IT之家",
+    "time": "12-17 08:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
+    "url": "https://www.ithome.com/1/043/212.htm",
+    "source": "IT之家",
+    "time": "12-17 08:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等",
+    "url": "https://www.ithome.com/1/043/208.htm",
+    "source": "IT之家",
+    "time": "12-17 08:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "source": "Hacker News",
+    "time": "12-17 07:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌发布专用安全大模型Gemini Titanium，AI安全赛道迎来“防御即服务”新范式",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b237a189446402e8a607e2c1b293e8c&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%25B0%25B7%25E6%25AD%258C%25E5%258F%2591%25E5%25B8%2583%25E4%25B8%2593%25E7%2594%25A8%25E5%25AE%2589%25E5%2585%25A8%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bgemini-titanium-ai%25E5%25AE%2589%25E5%2585%25A8%25E8%25B5%259B%25E9%2581%2593%25E8%25BF%258E%25E6%259D%25A5-%25E9%2598%25B2%25E5%25BE%25A1%25E5%258D%25B3%25E6%259C%258D%25E5%258A%25A1-%25E6%2596%25B0%25E8%258C%2583%25E5%25BC%258F%2far-AA2jJnET&c=390931315726694090&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-17 01:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+    "url": "https://www.ithome.com/1/043/322.htm",
+    "source": "IT之家",
+    "time": "12-17 11:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "印度公布军用人形机器人",
+    "url": "https://www.ithome.com/1/043/220.htm",
+    "source": "IT之家",
+    "time": "12-17 09:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
+    "url": "https://www.ithome.com/1/043/219.htm",
+    "source": "IT之家",
+    "time": "12-17 09:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "点开网页就能吃鸡：曝《堡垒之夜》游戏正研发网页版",
+    "url": "https://www.ithome.com/1/043/341.htm",
+    "source": "IT之家",
+    "time": "12-17 13:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏《底特律：化身为人》全球销量突破 2000 万份，第四个 500 万份用时不足一年",
+    "url": "https://www.ithome.com/1/043/326.htm",
+    "source": "IT之家",
+    "time": "12-17 11:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+    "url": "https://www.ithome.com/1/043/296.htm",
+    "source": "IT之家",
+    "time": "12-17 11:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "技嘉预热 AORUS MASTER 游戏本：超薄机身，搭载第 4 代英特尔酷睿 Ultra 处理器",
+    "url": "https://www.ithome.com/1/043/270.htm",
+    "source": "IT之家",
+    "time": "12-17 10:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯游戏变阵！IEG发行线再调整，背后是什么逻辑？",
+    "url": "http://www.gamelook.com.cn/2026/12/608878/",
+    "source": "GameLook",
+    "time": "12-17 10:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "中日游戏公司陷“比特币暴跌泥潭”！博雅巨亏近10亿，Gumi亏5亿哭着回来做游戏",
+    "url": "http://www.gamelook.com.cn/2026/12/608849/",
+    "source": "GameLook",
+    "time": "12-17 09:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(14)",
+   "HackerNews(5)",
+   "Bing新闻(11)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
