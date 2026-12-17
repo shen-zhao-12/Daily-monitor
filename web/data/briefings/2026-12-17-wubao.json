@@ -2,10 +2,21 @@
  "id": "2026-12-17-wubao",
  "title": "线口监测午报 · 2026年12月17日(周四)",
  "shift": "午报",
- "date": "2026-12-17 22:12",
+ "date": "2026-12-17 23:00",
  "docx": "../briefings/线口监测午报-2026-12-17.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息",
+    "url": "https://www.ithome.com/1/043/767.htm",
+    "source": "IT之家",
+    "time": "12-17 22:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "研华发布国产化工业 ITX 主板 AIMB-H21，搭载海光 C86-4G 3400 系列处理器",
@@ -74,10 +85,21 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "三星 Galaxy S26 系列国行版推送 One UI 9.0 大版本：盖乐世 AI、三星健康、Bixby 等多项功能升级",
-    "url": "https://www.ithome.com/1/043/573.htm",
-    "source": "IT之家",
-    "time": "12-17 17:22",
+    "title": "【涨停直击】AI眼镜概念，多股涨停",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f906697a4b8bb8c55b04f2572f10&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612173957867234.html&c=595011146171239220&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-17 14:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "3万亿参数量 国产大模型Kimi K3.2两个月就升级：超越Opus就差一把火",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f9057d99419c9357e9a60eb176e3&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f3%25E4%25B8%2587%25E4%25BA%25BF%25E5%258F%2582%25E6%2595%25B0%25E9%2587%258F-%25E5%259B%25BD%25E4%25BA%25A7%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bkimi-k3-2%25E4%25B8%25A4%25E4%25B8%25AA%25E6%259C%2588%25E5%25B0%25B1%25E5%258D%2587%25E7%25BA%25A7-%25E8%25B6%2585%25E8%25B6%258Aopus%25E5%25B0%25B1%25E5%25B7%25AE%25E4%25B8%2580%25E6%258A%258A%25E7%2581%25AB%2far-AA2jMHtM&c=2935654989850184095&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-17 12:45",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -86,7 +108,7 @@
    {
     "beat": "AI/大模型",
     "title": "智能眼镜AI分析视频引隐私担忧，部分用户仍愿分享数据换便利",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede92c2b48eca621d2c3fdb2c687&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261217A07YGC00&c=4892544212434718134&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f906697a4b8bb8c55b04f2572f10&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261217A07YGC00&c=4892544212434718134&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-17 11:18",
     "summary": "",
@@ -119,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "谷歌发布网络安全大模型 两天发现逾百个零日漏洞",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede8799742c185a7e49fc4b25171&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E8%25BD%25AF%25E4%25BB%25B6%2f%25E8%25B0%25B7%25E6%25AD%258C%25E5%258F%2591%25E5%25B8%2583%25E7%25BD%2591%25E7%25BB%259C%25E5%25AE%2589%25E5%2585%25A8%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-%25E4%25B8%25A4%25E5%25A4%25A9%25E5%258F%2591%25E7%258E%25B0%25E9%2580%25BE%25E7%2599%25BE%25E4%25B8%25AA%25E9%259B%25B6%25E6%2597%25A5%25E6%25BC%258F%25E6%25B4%259E%2far-AA2jLhWE&c=1709691819271826385&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f9057d99419c9357e9a60eb176e3&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E8%25BD%25AF%25E4%25BB%25B6%2f%25E8%25B0%25B7%25E6%25AD%258C%25E5%258F%2591%25E5%25B8%2583%25E7%25BD%2591%25E7%25BB%259C%25E5%25AE%2589%25E5%2585%25A8%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-%25E4%25B8%25A4%25E5%25A4%25A9%25E5%258F%2591%25E7%258E%25B0%25E9%2580%25BE%25E7%2599%25BE%25E4%25B8%25AA%25E9%259B%25B6%25E6%2597%25A5%25E6%25BC%258F%25E6%25B4%259E%2far-AA2jLhWE&c=1709691819271826385&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-17 09:25",
     "summary": "",
@@ -130,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "Meta在美国上线智能眼镜AI代理Muse测试版，需与Meta AI二选一",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede92c2b48eca621d2c3fdb2c687&url=https%3a%2f%2fwww.digitaltoday.co.kr%2fcn%2fview%2f140480%2fmeta-rolls-out-muse-ai-agent-for-us-smartglasses-cannot-use-alongside-existing-ai&c=4071182576374736443&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f906697a4b8bb8c55b04f2572f10&url=https%3a%2f%2fwww.digitaltoday.co.kr%2fcn%2fview%2f140480%2fmeta-rolls-out-muse-ai-agent-for-us-smartglasses-cannot-use-alongside-existing-ai&c=4071182576374736443&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-17 09:21",
     "summary": "",
@@ -141,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "“百镜大战”之中：谁在抢AI眼镜的入场券?",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede92c2b48eca621d2c3fdb2c687&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E7%2599%25BE%25E9%2595%259C%25E5%25A4%25A7%25E6%2588%2598-%25E4%25B9%258B%25E4%25B8%25AD-%25E8%25B0%2581%25E5%259C%25A8%25E6%258A%25A2ai%25E7%259C%25BC%25E9%2595%259C%25E7%259A%2584%25E5%2585%25A5%25E5%259C%25BA%25E5%2588%25B8%2far-AA2jL4jG&c=13502367842747151765&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f906697a4b8bb8c55b04f2572f10&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E7%2599%25BE%25E9%2595%259C%25E5%25A4%25A7%25E6%2588%2598-%25E4%25B9%258B%25E4%25B8%25AD-%25E8%25B0%2581%25E5%259C%25A8%25E6%258A%25A2ai%25E7%259C%25BC%25E9%2595%259C%25E7%259A%2584%25E5%2585%25A5%25E5%259C%25BA%25E5%2588%25B8%2far-AA2jL4jG&c=13502367842747151765&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-17 09:07",
     "summary": "",
@@ -151,19 +173,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "799家机构调研澜起科技！“百镜大战”之中：谁在抢AI眼镜的入场券？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede92c2b48eca621d2c3fdb2c687&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f799%25E5%25AE%25B6%25E6%259C%25BA%25E6%259E%2584%25E8%25B0%2583%25E7%25A0%2594%25E6%25BE%259C%25E8%25B5%25B7%25E7%25A7%2591%25E6%258A%2580-%25E7%2599%25BE%25E9%2595%259C%25E5%25A4%25A7%25E6%2588%2598-%25E4%25B9%258B%25E4%25B8%25AD-%25E8%25B0%2581%25E5%259C%25A8%25E6%258A%25A2ai%25E7%259C%25BC%25E9%2595%259C%25E7%259A%2584%25E5%2585%25A5%25E5%259C%25BA%25E5%2588%25B8%2far-AA2jLM0u&c=9849370932784647529&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-17 08:44",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "安凯微：一芯贯通视觉全链路，规模量产验证AI眼镜方案",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede92c2b48eca621d2c3fdb2c687&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116282133_166680&c=16381612816850279819&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f906697a4b8bb8c55b04f2572f10&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116282133_166680&c=16381612816850279819&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-17 07:45",
     "summary": "",
@@ -185,31 +196,9 @@
    {
     "beat": "AI/大模型",
     "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede92c2b48eca621d2c3fdb2c687&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2fmuse-ai-%25E6%2599%25BA%25E8%2583%25BD%25E4%25BD%2593%25E7%2599%25BB%25E9%2599%2586-meta-%25E6%2599%25BA%25E8%2583%25BD%25E7%259C%25BC%25E9%2595%259C-%25E6%2594%25AF%25E6%258C%2581%25E8%25AF%25AD%25E9%259F%25B3%25E5%2594%25A4%25E9%2586%2592-%25E8%25BF%259E%25E6%258E%25A5%25E7%25AC%25AC%25E4%25B8%2589%25E6%2596%25B9%25E6%259C%258D%25E5%258A%25A1%2far-AA2jJ422&c=13634387971344688738&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23f906697a4b8bb8c55b04f2572f10&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2fmuse-ai-%25E6%2599%25BA%25E8%2583%25BD%25E4%25BD%2593%25E7%2599%25BB%25E9%2599%2586-meta-%25E6%2599%25BA%25E8%2583%25BD%25E7%259C%25BC%25E9%2595%259C-%25E6%2594%25AF%25E6%258C%2581%25E8%25AF%25AD%25E9%259F%25B3%25E5%2594%25A4%25E9%2586%2592-%25E8%25BF%259E%25E6%258E%25A5%25E7%25AC%25AC%25E4%25B8%2589%25E6%2596%25B9%25E6%259C%258D%25E5%258A%25A1%2far-AA2jJ422&c=13634387971344688738&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-17 03:20",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "谷歌发布专用安全大模型Gemini Titanium，AI安全赛道迎来“防御即服务”新范式",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ede8799742c185a7e49fc4b25171&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%25B0%25B7%25E6%25AD%258C%25E5%258F%2591%25E5%25B8%2583%25E4%25B8%2593%25E7%2594%25A8%25E5%25AE%2589%25E5%2585%25A8%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bgemini-titanium-ai%25E5%25AE%2589%25E5%2585%25A8%25E8%25B5%259B%25E9%2581%2593%25E8%25BF%258E%25E6%259D%25A5-%25E9%2598%25B2%25E5%25BE%25A1%25E5%258D%25B3%25E6%259C%258D%25E5%258A%25A1-%25E6%2596%25B0%25E8%258C%2583%25E5%25BC%258F%2far-AA2jJnET&c=390931315726694090&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-17 01:36",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI undermines decades of research on effective problem solving",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "source": "Hacker News",
-    "time": "12-17 00:23",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -278,6 +267,17 @@
    }
   ],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 喜加一：心理恐怖游戏《亡灵信使》免费领取",
+    "url": "https://www.ithome.com/1/043/750.htm",
+    "source": "IT之家",
+    "time": "12-17 22:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
