@@ -2,10 +2,32 @@
  "id": "2026-12-17-wubao",
  "title": "线口监测午报 · 2026年12月17日(周四)",
  "shift": "午报",
- "date": "2026-12-17 13:58",
+ "date": "2026-12-17 15:20",
  "docx": "../briefings/线口监测午报-2026-12-17.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "韩国初创公司 Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
+    "url": "https://www.ithome.com/1/043/447.htm",
+    "source": "IT之家",
+    "time": "12-17 14:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "英国科研团队研发“智能袜”：用 AI 帮助重度智力障碍人士传递疼痛或情绪",
+    "url": "https://www.ithome.com/1/043/412.htm",
+    "source": "IT之家",
+    "time": "12-17 14:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
@@ -151,72 +173,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
-    "url": "https://www.ithome.com/1/043/225.htm",
-    "source": "IT之家",
-    "time": "12-17 09:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
-    "url": "https://www.ithome.com/1/043/221.htm",
-    "source": "IT之家",
-    "time": "12-17 09:17",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
-    "url": "https://www.ithome.com/1/043/217.htm",
-    "source": "IT之家",
-    "time": "12-17 09:04",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》游戏",
-    "url": "https://www.ithome.com/1/043/215.htm",
-    "source": "IT之家",
-    "time": "12-17 08:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
-    "url": "https://www.ithome.com/1/043/212.htm",
-    "source": "IT之家",
-    "time": "12-17 08:38",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等",
-    "url": "https://www.ithome.com/1/043/208.htm",
-    "source": "IT之家",
-    "time": "12-17 08:21",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "url": "https://wisdomtable.ai/",
     "source": "Hacker News",
@@ -228,10 +184,54 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "「影目×豆包工作 AI眼镜」登场！让办公进入“一句话时代”",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b238d2d4d4a47f39b2622aaab193f96&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25BD%25B1%25E7%259B%25AE-%25E8%25B1%2586%25E5%258C%2585%25E5%25B7%25A5%25E4%25BD%259C-ai%25E7%259C%25BC%25E9%2595%259C-%25E7%2599%25BB%25E5%259C%25BA-%25E8%25AE%25A9%25E5%258A%259E%25E5%2585%25AC%25E8%25BF%259B%25E5%2585%25A5-%25E4%25B8%2580%25E5%258F%25A5%25E8%25AF%259D%25E6%2597%25B6%25E4%25BB%25A3%2far-AA2jIRFh&c=6377264154748569796&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-17 01:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "谷歌发布专用安全大模型Gemini Titanium，AI安全赛道迎来“防御即服务”新范式",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b237a189446402e8a607e2c1b293e8c&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%25B0%25B7%25E6%25AD%258C%25E5%258F%2591%25E5%25B8%2583%25E4%25B8%2593%25E7%2594%25A8%25E5%25AE%2589%25E5%2585%25A8%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bgemini-titanium-ai%25E5%25AE%2589%25E5%2585%25A8%25E8%25B5%259B%25E9%2581%2593%25E8%25BF%258E%25E6%259D%25A5-%25E9%2598%25B2%25E5%25BE%25A1%25E5%258D%25B3%25E6%259C%258D%25E5%258A%25A1-%25E6%2596%25B0%25E8%258C%2583%25E5%25BC%258F%2far-AA2jJnET&c=390931315726694090&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b238d2c431e434195d087fb9a92cb12&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%25B0%25B7%25E6%25AD%258C%25E5%258F%2591%25E5%25B8%2583%25E4%25B8%2593%25E7%2594%25A8%25E5%25AE%2589%25E5%2585%25A8%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bgemini-titanium-ai%25E5%25AE%2589%25E5%2585%25A8%25E8%25B5%259B%25E9%2581%2593%25E8%25BF%258E%25E6%259D%25A5-%25E9%2598%25B2%25E5%25BE%25A1%25E5%258D%25B3%25E6%259C%258D%25E5%258A%25A1-%25E6%2596%25B0%25E8%258C%2583%25E5%25BC%258F%2far-AA2jJnET&c=390931315726694090&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-17 01:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "source": "Hacker News",
+    "time": "12-17 00:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "source": "Hacker News",
+    "time": "12-17 00:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "【涨停直击】AI眼镜概念，多股涨停",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b238d2d4d4a47f39b2622aaab193f96&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612173957867234.html&c=595011146171239220&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-17 00:20",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -239,6 +239,17 @@
    }
   ],
   "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
+    "url": "https://www.ithome.com/1/043/366.htm",
+    "source": "IT之家",
+    "time": "12-17 14:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "机器人/AI硬件",
     "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
@@ -249,31 +260,21 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
    {
-    "beat": "机器人/AI硬件",
-    "title": "印度公布军用人形机器人",
-    "url": "https://www.ithome.com/1/043/220.htm",
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "谷歌 Waymo 无人驾驶里程达 5.46 亿公里，重伤事故较人类低 95%",
+    "url": "https://www.ithome.com/1/043/448.htm",
     "source": "IT之家",
-    "time": "12-17 09:15",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
-    "url": "https://www.ithome.com/1/043/219.htm",
-    "source": "IT之家",
-    "time": "12-17 09:13",
+    "time": "12-17 14:50",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
    {
@@ -351,7 +352,7 @@
    "IT之家(60)",
    "GameLook(14)",
    "HackerNews(5)",
-   "Bing新闻(11)"
+   "Bing新闻(10)"
   ],
   "fail": [
    "36氪(no entries)"
