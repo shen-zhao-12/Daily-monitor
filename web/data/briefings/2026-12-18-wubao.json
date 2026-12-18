@@ -2,16 +2,27 @@
  "id": "2026-12-18-wubao",
  "title": "线口监测午报 · 2026年12月18日(周五)",
  "shift": "午报",
- "date": "2026-12-18 21:45",
+ "date": "2026-12-18 22:55",
  "docx": "../briefings/线口监测午报-2026-12-18.docx",
  "sections": {
   "AI/大模型": [
    {
     "beat": "AI/大模型",
-    "title": "巨日禄创始人称字节在 AI 剧生态中“既当裁判又当运动员”，火山引擎回应称客户可自由切换模型、坚持开放合作",
-    "url": "https://www.ithome.com/1/044/311.htm",
+    "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
+    "url": "https://www.ithome.com/1/044/332.htm",
     "source": "IT之家",
-    "time": "12-18 20:47",
+    "time": "12-18 22:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+    "url": "https://www.ithome.com/1/044/322.htm",
+    "source": "IT之家",
+    "time": "12-18 21:36",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -85,10 +96,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "隐私红线再受考验：微软拟让 Copilot AI 查看用户上网足迹，默认关闭",
-    "url": "https://www.ithome.com/1/044/157.htm",
-    "source": "IT之家",
-    "time": "12-18 16:27",
+    "title": "影目x豆包工作AI眼镜来了！开会、外勤、见客户，不用碰手机_场景_办公_沟通",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25495c4aa64cd3b427502c8389e89d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116607049_117302&c=6360543242630832668&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 14:45",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -107,19 +118,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "极刻觅镜 | AI眼镜日报｜Meta推送Muse眼镜端Beta，京沪研考禁带智能眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253915413344e1b5352f003e4acff4&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116569230_123023378&c=18205177515883335618&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-18 13:19",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "AI眼镜早期市场的两条路线",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253915413344e1b5352f003e4acff4&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34713998&c=1815567113522486293&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25495c4aa64cd3b427502c8389e89d&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34713998&c=1815567113522486293&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-18 12:54",
     "summary": "",
@@ -133,17 +133,6 @@
     "url": "https://www.gr.inc/releases/relic",
     "source": "Hacker News",
     "time": "12-18 12:32",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help — smaller 95B Nano fits on a single H100 and beats Mistral’s own 1T flagship",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25391a53ba4dcfa8be587cd90e1b34&url=https%3a%2f%2fwww.tomshardware.com%2ftech-industry%2fartificial-intelligence%2fmistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship&c=12719485532823912152&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-18 12:10",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -173,6 +162,28 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "算力服务迈向性能交付 业内首个模型训推行业标准正式落地",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25495a1f6c4743a03abe0b8b76e315&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E7%25AE%2597%25E5%258A%259B%25E6%259C%258D%25E5%258A%25A1%25E8%25BF%2588%25E5%2590%2591%25E6%2580%25A7%25E8%2583%25BD%25E4%25BA%25A4%25E4%25BB%2598-%25E4%25B8%259A%25E5%2586%2585%25E9%25A6%2596%25E4%25B8%25AA%25E6%25A8%25A1%25E5%259E%258B%25E8%25AE%25AD%25E6%258E%25A8%25E8%25A1%258C%25E4%25B8%259A%25E6%25A0%2587%25E5%2587%2586%25E6%25AD%25A3%25E5%25BC%258F%25E8%2590%25BD%25E5%259C%25B0%2far-AA2jR769&c=11939746499318161781&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 09:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "火爆的AI眼镜，巨头们抢占的新入口",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25495c4aa64cd3b427502c8389e89d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116467774_121948416&c=15569626953112887260&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 09:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "Pangram Bounty Claimed",
     "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
     "source": "Hacker News",
@@ -185,7 +196,7 @@
    {
     "beat": "AI/大模型",
     "title": "上海出台AI+消费三年方案，点名消费级机器人、AI眼镜、多模态智能体",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253915413344e1b5352f003e4acff4&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-18%2fdoc-inkeqkak0581562.shtml&c=550208132440650692&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25495c4aa64cd3b427502c8389e89d&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-18%2fdoc-inkeqkak0581562.shtml&c=550208132440650692&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-18 06:01",
     "summary": "",
@@ -194,30 +205,7 @@
     "angle": ""
    }
   ],
-  "机器人/AI硬件": [
-   {
-    "beat": "机器人/AI硬件",
-    "title": "优必选三线并进：电信门店铺货、工业大单落袋、出货量跻身全球前三",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2539142dd843df9b300f1b01e82eeb&url=https%3a%2f%2fwww.newscase.com%2f%25e4%25bc%2598%25e5%25bf%2585%25e9%2580%2589%25e4%25b8%2589%25e7%25ba%25bf%25e5%25b9%25b6%25e8%25bf%259b%25ef%25bc%259a%25e7%2594%25b5%25e4%25bf%25a1%25e9%2597%25a8%25e5%25ba%2597%25e9%2593%25ba%25e8%25b4%25a7%25e3%2580%2581%25e5%25b7%25a5%25e4%25b8%259a%25e5%25a4%25a7%25e5%258d%2595%25e8%2590%25bd%25e8%25a2%258b%25e3%2580%2581%2f&c=11994887371974708329&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-18 10:18",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253915776e414eb72e0a8b46757026&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f18%2ftesla-robotaxi-fleet-passed-1500-cars-how-many-needs-justify-stock-price%2f&c=8175143374246525757&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-18 09:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
+  "机器人/AI硬件": [],
   "无人驾驶/低空/智慧出行": [
    {
     "beat": "无人驾驶/低空/智慧出行",
@@ -244,6 +232,17 @@
   ],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "PEL 回应《和平精英》刺激杯开票异常：系游戏接口繁忙所致，完成游戏账号绑定即可正常购票",
+    "url": "https://www.ithome.com/1/044/320.htm",
+    "source": "IT之家",
+    "time": "12-18 21:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "《2026 年中国游戏产业报告》发布：市场销售收入 3714.19 亿元、用户规模 6.87 亿均创历史新高",
@@ -352,8 +351,8 @@
   "ok": [
    "IT之家(60)",
    "GameLook(17)",
-   "HackerNews(10)",
-   "Bing新闻(18)"
+   "HackerNews(9)",
+   "Bing新闻(17)"
   ],
   "fail": [
    "36氪(no entries)"
