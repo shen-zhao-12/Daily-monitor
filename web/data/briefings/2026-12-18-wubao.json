@@ -2,10 +2,43 @@
  "id": "2026-12-18-wubao",
  "title": "线口监测午报 · 2026年12月18日(周五)",
  "shift": "午报",
- "date": "2026-12-18 13:29",
+ "date": "2026-12-18 14:39",
  "docx": "../briefings/线口监测午报-2026-12-18.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "999 → 789 元：苹果 AirPods 5 降噪耳机京东年末发车",
+    "url": "https://www.ithome.com/1/043/995.htm",
+    "source": "IT之家",
+    "time": "12-18 14:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“软件工程师”要成历史了？微软 Copilot AI 负责人称内部正酝酿新职称",
+    "url": "https://www.ithome.com/1/043/990.htm",
+    "source": "IT之家",
+    "time": "12-18 13:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "告别 Electron：开源 AI 编程工具 OpenCode 桌面版转投 Rust 技术栈，性能最高提升 100 倍",
+    "url": "https://www.ithome.com/1/043/988.htm",
+    "source": "IT之家",
+    "time": "12-18 13:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场",
@@ -236,32 +269,9 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
-    "url": "https://www.ithome.com/1/043/817.htm",
-    "source": "IT之家",
-    "time": "12-18 08:35",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
-  "机器人/AI硬件": [
-   {
-    "beat": "机器人/AI硬件",
-    "title": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
-    "url": "https://www.ithome.com/1/043/827.htm",
-    "source": "IT之家",
-    "time": "12-18 09:19",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
+  "机器人/AI硬件": [],
   "无人驾驶/低空/智慧出行": [
    {
     "beat": "无人驾驶/低空/智慧出行",
@@ -309,17 +319,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "游戏帧率 15 → 200 FPS！开发者重构英伟达 PhysX 底层，支持最高 32 线程火力全开",
-    "url": "https://www.ithome.com/1/043/825.htm",
-    "source": "IT之家",
-    "time": "12-18 09:18",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": [
@@ -353,7 +352,7 @@
    "IT之家(60)",
    "GameLook(16)",
    "HackerNews(4)",
-   "Bing新闻(13)"
+   "Bing新闻(12)"
   ],
   "fail": [
    "36氪(no entries)"
