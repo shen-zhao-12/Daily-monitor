@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-18-wubao",
+ "title": "线口监测午报 · 2026年12月18日(周五)",
+ "shift": "午报",
+ "date": "2026-12-18 13:29",
+ "docx": "../briefings/线口监测午报-2026-12-18.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场",
+    "url": "https://www.ithome.com/1/043/981.htm",
+    "source": "IT之家",
+    "time": "12-18 13:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "ChatGPT 智能体 Dots 登陆苹果 Apple Watch",
+    "url": "https://www.ithome.com/1/043/973.htm",
+    "source": "IT之家",
+    "time": "12-18 12:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "湖北重拳整治涉企网络黑嘴：一批 AI 造假抹黑、恶意拉踩账号依法遭罚",
+    "url": "https://www.ithome.com/1/043/946.htm",
+    "source": "IT之家",
+    "time": "12-18 11:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "好莱坞影星本 · 阿弗莱克认为 AI 并无意识：说到底只是浮点运算、线性代数",
+    "url": "https://www.ithome.com/1/043/940.htm",
+    "source": "IT之家",
+    "time": "12-18 11:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书",
+    "url": "https://www.ithome.com/1/043/939.htm",
+    "source": "IT之家",
+    "time": "12-18 11:52",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+    "url": "https://www.ithome.com/1/043/936.htm",
+    "source": "IT之家",
+    "time": "12-18 11:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "欧洲重回开源前沿竞争：Mistral 预览 DeepSeek V4.1 Flash 1214 同档模型",
+    "url": "https://www.ithome.com/1/043/930.htm",
+    "source": "IT之家",
+    "time": "12-18 11:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭",
+    "url": "https://www.ithome.com/1/043/929.htm",
+    "source": "IT之家",
+    "time": "12-18 11:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "动嘴不动手：iPhone Duo 版 Skydive 上线，让 AI 听话自动加购星巴克",
+    "url": "https://www.ithome.com/1/043/927.htm",
+    "source": "IT之家",
+    "time": "12-18 11:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国内首个物理 AI 原生智能计算架构：地平线推出“BPU 黎曼”，征程 7P 首搭",
+    "url": "https://www.ithome.com/1/043/914.htm",
+    "source": "IT之家",
+    "time": "12-18 10:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "曾因使用 AI 遭差评的游戏开发商 Paradox 在内部强推 AI，“拒绝使用会有后果”",
+    "url": "https://www.ithome.com/1/043/906.htm",
+    "source": "IT之家",
+    "time": "12-18 10:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "地平线余凯：智驾行业过度营销算力现象正在透支用户信任，呼吁算力回归真实",
+    "url": "https://www.ithome.com/1/043/877.htm",
+    "source": "IT之家",
+    "time": "12-18 10:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "调查显示：AI 用得越顺手，打工人越怕被觉得“没本事”",
+    "url": "https://www.ithome.com/1/043/867.htm",
+    "source": "IT之家",
+    "time": "12-18 10:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“星际之门”迎关键进展，甲骨文给 OpenAI 建的千亿美元级数据中心配套天然气管道获批",
+    "url": "https://www.ithome.com/1/043/853.htm",
+    "source": "IT之家",
+    "time": "12-18 10:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "砸 1 亿美元求验证：Anthropic 动用数千个智能体挖出数百条生物学线索，开放目录 Claude Conjectures 让人类跑实验",
+    "url": "https://www.ithome.com/1/043/850.htm",
+    "source": "IT之家",
+    "time": "12-18 10:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "LG 推出内置 AI 的 45 英寸 5K2K 显示器：边打游戏边问攻略，不用切屏",
+    "url": "https://www.ithome.com/1/043/849.htm",
+    "source": "IT之家",
+    "time": "12-18 10:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“每天一个版本狂奔”！Unity顾申华：游戏引擎与AI共同演进，Codely如何成为神器",
+    "url": "http://www.gamelook.com.cn/2026/12/608929/",
+    "source": "GameLook",
+    "time": "12-18 10:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "吴玮杰：智谱AI大模型如何玩转游戏开发，让生产力飞升？",
+    "url": "http://www.gamelook.com.cn/2026/12/608936/",
+    "source": "GameLook",
+    "time": "12-18 10:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "工信部：加强电话卡入网风控和渠道管理，强化终端反诈防护能力，加快推进 AI 赋能反诈治理",
+    "url": "https://www.ithome.com/1/043/837.htm",
+    "source": "IT之家",
+    "time": "12-18 09:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果 iPhone Air 2 机模曝光：机身更厚、后置双摄",
+    "url": "https://www.ithome.com/1/043/836.htm",
+    "source": "IT之家",
+    "time": "12-18 09:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "明天考研首日：教育部呼吁广大考生诚信考试，强调严防利用 AI 大模型实施作弊",
+    "url": "https://www.ithome.com/1/043/835.htm",
+    "source": "IT之家",
+    "time": "12-18 09:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
+    "url": "https://www.ithome.com/1/043/817.htm",
+    "source": "IT之家",
+    "time": "12-18 08:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
+    "url": "https://www.ithome.com/1/043/827.htm",
+    "source": "IT之家",
+    "time": "12-18 09:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
+    "url": "https://www.ithome.com/1/043/934.htm",
+    "source": "IT之家",
+    "time": "12-18 11:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "村民都没见过实物：研究人员在巴布亚新几内亚利用热成像无人机成功抓拍珍稀树袋鼠，10 天内记录 54 只",
+    "url": "https://www.ithome.com/1/043/873.htm",
+    "source": "IT之家",
+    "time": "12-18 10:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯、莉莉丝相继入股前《梦幻西游》主策划戴彦祺创业公司",
+    "url": "http://www.gamelook.com.cn/2026/12/608907/",
+    "source": "GameLook",
+    "time": "12-18 09:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "老游戏也能尝鲜英伟达新特性：支持 DLSS 的 DX12 单机游戏都有机会用上 Reflex 2 Frame Warp 功能",
+    "url": "https://www.ithome.com/1/043/831.htm",
+    "source": "IT之家",
+    "time": "12-18 09:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏帧率 15 → 200 FPS！开发者重构英伟达 PhysX 底层，支持最高 32 线程火力全开",
+    "url": "https://www.ithome.com/1/043/825.htm",
+    "source": "IT之家",
+    "time": "12-18 09:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "把血压计戴在手上：荣耀 HONOR Life Watch H3 开售，国补后 1274.15 元",
+    "url": "https://www.ithome.com/1/043/926.htm",
+    "source": "IT之家",
+    "time": "12-18 11:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "vivo S70 系列手机开售：天玑 8450 满血版 / 第四代骁龙 8s 处理器，国补价 2899 元起",
+    "url": "https://www.ithome.com/1/043/832.htm",
+    "source": "IT之家",
+    "time": "12-18 09:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(16)",
+   "HackerNews(4)",
+   "Bing新闻(13)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
