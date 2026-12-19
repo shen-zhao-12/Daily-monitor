@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-19-wubao",
+ "title": "线口监测午报 · 2026年12月19日(周六)",
+ "shift": "午报",
+ "date": "2026-12-19 13:20",
+ "docx": "../briefings/线口监测午报-2026-12-19.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
+    "url": "https://www.ithome.com/1/044/437.htm",
+    "source": "IT之家",
+    "time": "12-19 12:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
+    "url": "https://www.ithome.com/1/044/423.htm",
+    "source": "IT之家",
+    "time": "12-19 12:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
+    "url": "https://www.ithome.com/1/044/412.htm",
+    "source": "IT之家",
+    "time": "12-19 11:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+    "url": "https://www.ithome.com/1/044/408.htm",
+    "source": "IT之家",
+    "time": "12-19 11:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
+    "url": "https://www.ithome.com/1/044/405.htm",
+    "source": "IT之家",
+    "time": "12-19 11:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+    "url": "https://www.ithome.com/1/044/403.htm",
+    "source": "IT之家",
+    "time": "12-19 10:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”",
+    "url": "https://www.ithome.com/1/044/402.htm",
+    "source": "IT之家",
+    "time": "12-19 10:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+    "url": "https://www.ithome.com/1/044/400.htm",
+    "source": "IT之家",
+    "time": "12-19 10:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览",
+    "url": "https://www.ithome.com/1/044/396.htm",
+    "source": "IT之家",
+    "time": "12-19 10:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
+    "url": "https://www.ithome.com/1/044/395.htm",
+    "source": "IT之家",
+    "time": "12-19 10:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题",
+    "url": "https://www.ithome.com/1/044/394.htm",
+    "source": "IT之家",
+    "time": "12-19 10:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Hacker News",
+    "time": "12-19 09:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+    "url": "https://www.ithome.com/1/044/372.htm",
+    "source": "IT之家",
+    "time": "12-19 08:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+    "url": "https://www.ithome.com/1/044/362.htm",
+    "source": "IT之家",
+    "time": "12-19 07:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "这位00后的AI眼镜，在美国市场卖爆了！丨对话创业投资新势力（09）",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26140fafa542cba81934424142766f&url=https%3a%2f%2fwww.eeo.com.cn%2f2026%2f1219%2f1132224.shtml&c=15120580426572806033&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-19 05:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Meta仍占无屏AI眼镜94%份额：三星、谷歌、苹果、OpenAI加速追赶",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26140fafa542cba81934424142766f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116811938_447547&c=4105520432514624669&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-19 00:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26140e80fa464fa286626aba573e18&url=https%3a%2f%2fwww.cbsnews.com%2fnews%2fstates-sue-ai-companies-high-risk-ai-openai-anthropic-google%2f&c=6462453285814410208&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 20:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic官宣：封锁大模型预训练研究",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26140ec9404fa6ae3c7a0bfaaeb3f3&url=https%3a%2f%2ffinance.ifeng.com%2fc%2f8yyiNGQ61te&c=5679599612115012386&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 20:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "极刻觅镜 | AI眼镜日报｜Meta推送Muse眼镜端Beta，京沪研考禁带智能眼镜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26140fafa542cba81934424142766f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116569230_123023378&c=18205177515883335618&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 13:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜早期市场的两条路线",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26140fafa542cba81934424142766f&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34713998&c=1815567113522486293&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 12:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help — smaller 95B Nano fits on a single H100 and beats Mistral’s own 1T flagship",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26140e80fa464fa286626aba573e18&url=https%3a%2f%2fwww.tomshardware.com%2ftech-industry%2fartificial-intelligence%2fmistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship&c=12719485532823912152&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 12:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
+    "url": "https://www.ithome.com/1/044/407.htm",
+    "source": "IT之家",
+    "time": "12-19 11:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
+    "url": "https://www.ithome.com/1/044/397.htm",
+    "source": "IT之家",
+    "time": "12-19 10:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
+    "url": "https://www.ithome.com/1/044/369.htm",
+    "source": "IT之家",
+    "time": "12-19 08:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》免费领，无需购买游戏本体也能游玩",
+    "url": "https://www.ithome.com/1/044/413.htm",
+    "source": "IT之家",
+    "time": "12-19 11:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 游戏商店突然下架游戏《幻兽帕鲁》，联动《堡垒之夜》活动也被叫停",
+    "url": "https://www.ithome.com/1/044/401.htm",
+    "source": "IT之家",
+    "time": "12-19 10:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计",
+    "url": "https://www.ithome.com/1/044/389.htm",
+    "source": "IT之家",
+    "time": "12-19 09:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "灰尘舱内运行 10 分钟模拟多年积灰：索尼晒 PS5 游戏机极端环境运行测试",
+    "url": "https://www.ithome.com/1/044/377.htm",
+    "source": "IT之家",
+    "time": "12-19 09:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "民间 PC 移植版《GTA 6》游戏 Mod 彻底放飞：买房、全城热舞...",
+    "url": "https://www.ithome.com/1/044/375.htm",
+    "source": "IT之家",
+    "time": "12-19 08:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障",
+    "url": "https://www.ithome.com/1/044/383.htm",
+    "source": "IT之家",
+    "time": "12-19 09:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(10)",
+   "HackerNews(5)",
+   "Bing新闻(12)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
