@@ -2,10 +2,21 @@
  "id": "2026-12-19-wubao",
  "title": "线口监测午报 · 2026年12月19日(周六)",
  "shift": "午报",
- "date": "2026-12-19 21:06",
+ "date": "2026-12-19 22:01",
  "docx": "../briefings/线口监测午报-2026-12-19.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
+    "url": "https://www.ithome.com/1/044/606.htm",
+    "source": "IT之家",
+    "time": "12-19 21:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
@@ -118,6 +129,17 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "AI眼镜角逐下一代入口：向“办公搭子”进阶，配置集体瘦身",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3d617248d195380d96e7079245&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117012921_161795&c=3380010777690859382&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-19 13:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
     "url": "https://www.ithome.com/1/044/467.htm",
     "source": "IT之家",
@@ -130,9 +152,20 @@
    {
     "beat": "AI/大模型",
     "title": "这位00后的AI眼镜，在美国市场卖爆了！丨对话创业投资新势力（09）",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2681614f624f69a0ce475547d90ac0&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612193959727379.html&c=100076105519367677&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3d617248d195380d96e7079245&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612193959727379.html&c=100076105519367677&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-19 12:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic官宣：封锁大模型预训练研究！",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3c868f46e7a2bf1d12c180de6b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A070NI00&c=5801037886426365553&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-19 10:21",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -152,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26815f3d3e45758c290f147e07e0ed&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A092P000&c=14014718228418606261&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3c868f46e7a2bf1d12c180de6b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A092P000&c=14014718228418606261&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-19 04:09",
     "summary": "",
@@ -162,21 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "火爆的AI眼镜，巨头们抢占的新入口",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2681614f624f69a0ce475547d90ac0&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117083944_250147&c=1634177530968600375&mkt=en-us",
+    "title": "Meta仍占无屏AI眼镜94%份额：三星、谷歌、苹果、OpenAI加速追赶",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3d617248d195380d96e7079245&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116811938_447547&c=4105520432514624669&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-19 03:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI眼镜角逐下一代入口：向“办公搭子”进阶，配置集体瘦身",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2681614f624f69a0ce475547d90ac0&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117012921_161795&c=3380010777690859382&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-18 23:53",
+    "time": "12-19 00:35",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -185,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268160555049c9a8dcea114308b51e&url=https%3a%2f%2fwww.cbsnews.com%2fnews%2fstates-sue-ai-companies-high-risk-ai-openai-anthropic-google%2f&c=6462453285814410208&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3c16934c0f9ca1bb3488598e4f&url=https%3a%2f%2fwww.cbsnews.com%2fnews%2fstates-sue-ai-companies-high-risk-ai-openai-anthropic-google%2f&c=6462453285814410208&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-18 20:22",
     "summary": "",
@@ -195,8 +217,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "上海出台AI+消费三年方案，点名消费级机器人、AI眼镜、多模态智能体",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3d617248d195380d96e7079245&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-18%2fdoc-inkeqkak0581562.shtml&c=550208132440650692&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-18 20:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "AI眼镜早期市场的两条路线",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2681614f624f69a0ce475547d90ac0&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34713998&c=1815567113522486293&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268e3d617248d195380d96e7079245&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34713998&c=1815567113522486293&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-18 12:54",
     "summary": "",
@@ -319,7 +352,7 @@
   "ok": [
    "IT之家(60)",
    "HackerNews(4)",
-   "Bing新闻(6)"
+   "Bing新闻(11)"
   ],
   "fail": [
    "36氪(no entries)",
