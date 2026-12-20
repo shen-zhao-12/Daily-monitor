@@ -2,10 +2,21 @@
  "id": "2026-12-20-wubao",
  "title": "线口监测午报 · 2026年12月20日(周日)",
  "shift": "午报",
- "date": "2026-12-20 13:09",
+ "date": "2026-12-20 14:24",
  "docx": "../briefings/线口监测午报-2026-12-20.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+    "url": "https://www.ithome.com/1/044/706.htm",
+    "source": "IT之家",
+    "time": "12-20 13:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
@@ -129,39 +140,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
-    "url": "https://www.ithome.com/1/044/646.htm",
-    "source": "IT之家",
-    "time": "12-20 07:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
-    "url": "https://www.ithome.com/1/044/645.htm",
-    "source": "IT之家",
-    "time": "12-20 07:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
-    "url": "https://www.ithome.com/1/044/643.htm",
-    "source": "IT之家",
-    "time": "12-20 07:24",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
     "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
     "source": "Hacker News",
@@ -174,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "Anthropic官宣封锁大模型预训练研究部分客户不满",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27633e23f443acbe9dce0fa9100b25&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f19%2f1062160.html&c=11559896810168701453&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27749e8be44d319a2bb42282cdb27b&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f19%2f1062160.html&c=11559896810168701453&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-19 22:52",
     "summary": "",
@@ -185,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27633e23f443acbe9dce0fa9100b25&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A092P000&c=14014718228418606261&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27749e8be44d319a2bb42282cdb27b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A092P000&c=14014718228418606261&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-19 18:09",
     "summary": "",
@@ -195,10 +173,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "火爆的AI眼镜，巨头们抢占的新入口",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27633f383c473ba1226e7b3d6541d6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117083944_250147&c=1634177530968600375&mkt=en-us",
+    "title": "Anthropic官宣：封锁大模型预训练研究！",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27749e8be44d319a2bb42282cdb27b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A070NI00&c=5801037886426365553&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-19 17:30",
+    "time": "12-19 10:21",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -206,32 +184,66 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "AI眼镜角逐下一代入口：向“办公搭子”进阶，配置集体瘦身",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27633f383c473ba1226e7b3d6541d6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117012921_161795&c=3380010777690859382&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-19 13:53",
+    "title": "City Wikis could make the internet kinda fun again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "source": "Hacker News",
+    "time": "12-19 02:47",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
-   }
-  ],
-  "机器人/AI硬件": [
+   },
    {
-    "beat": "机器人/AI硬件",
-    "title": "具身智能掀起“生态热” 北京人形未来五年拟投入30亿元",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27633f1c484e38b7b919434d082ae3&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612203959824087.html&c=8880943274159064120&mkt=en-us",
+    "beat": "AI/大模型",
+    "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27749e126a4b049bab529ce485a696&url=https%3a%2f%2fwww.cbsnews.com%2fnews%2fstates-sue-ai-companies-high-risk-ai-openai-anthropic-google%2f&c=6462453285814410208&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-19 22:53",
+    "time": "12-18 20:22",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [],
-  "电商/直播/即时零售": [],
+  "机器人/AI硬件": [],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "华境 S 汽车全系累计交付突破 5 万台，标配华为乾崑智驾 ADS Pro",
+    "url": "https://www.ithome.com/1/044/710.htm",
+    "source": "IT之家",
+    "time": "12-20 14:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "Is Shein legit? Here’s what you need to know before you order",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2774a62c7543e38c7d899339360eaf&url=https%3a%2f%2fwww.nj.com%2fshopping-deals%2f2026%2f12%2fis-shein-legit-heres-what-you-need-to-know-before-you-order.html&c=15885803125579920848&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-19 09:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "国产修仙游戏《黄天逆途》称获得腾讯投资：正着手扩充开发团队、官方建议玩家“按两年时间等待”",
+    "url": "https://www.ithome.com/1/044/708.htm",
+    "source": "IT之家",
+    "time": "12-20 13:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等",
@@ -332,17 +344,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "因地制宜、创新实践 住房“以旧换新”通道日益畅通",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b276343682d413da99127c680fecce0&url=http%3a%2f%2fwww.10yan.com%2fqcw%2f2026%2f12%2f19%2f1005864.shtml&c=9424823241307985729&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-19 15:17",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ]
  },
@@ -352,7 +353,7 @@
    "IT之家(60)",
    "GameLook(0)",
    "HackerNews(5)",
-   "Bing新闻(9)"
+   "Bing新闻(5)"
   ],
   "fail": [
    "36氪(no entries)"
