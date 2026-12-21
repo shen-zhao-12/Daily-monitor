@@ -1,0 +1,361 @@
+{
+ "id": "2026-12-21-wubao",
+ "title": "线口监测午报 · 2026年12月21日(周一)",
+ "shift": "午报",
+ "date": "2026-12-21 13:47",
+ "docx": "../briefings/线口监测午报-2026-12-21.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
+    "url": "https://www.ithome.com/1/044/998.htm",
+    "source": "IT之家",
+    "time": "12-21 13:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+    "url": "https://www.ithome.com/1/044/992.htm",
+    "source": "IT之家",
+    "time": "12-21 13:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
+    "url": "https://www.ithome.com/1/044/985.htm",
+    "source": "IT之家",
+    "time": "12-21 12:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 彻底占领2026游戏产业年会：满场都是“AI战士”，中国游戏行业翻篇！",
+    "url": "http://www.gamelook.com.cn/2026/12/609064/",
+    "source": "GameLook",
+    "time": "12-21 10:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "世纪华通总裁谢斐：AI 把游戏人挤到了什么位置？让我们关心人",
+    "url": "http://www.gamelook.com.cn/2026/12/609090/",
+    "source": "GameLook",
+    "time": "12-21 10:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "莉莉丝创始人带队开发AI原生游戏，员工用AIDemo获立项、一年后游戏上线",
+    "url": "http://www.gamelook.com.cn/2026/12/609070/",
+    "source": "GameLook",
+    "time": "12-21 09:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "source": "Hacker News",
+    "time": "12-21 09:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "source": "Hacker News",
+    "time": "12-21 09:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+    "url": "https://www.ithome.com/1/044/889.htm",
+    "source": "IT之家",
+    "time": "12-21 09:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "source": "Hacker News",
+    "time": "12-21 09:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
+    "url": "https://www.ithome.com/1/044/885.htm",
+    "source": "IT之家",
+    "time": "12-21 09:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
+    "url": "https://www.ithome.com/1/044/883.htm",
+    "source": "IT之家",
+    "time": "12-21 09:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
+    "url": "https://www.ithome.com/1/044/881.htm",
+    "source": "IT之家",
+    "time": "12-21 09:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+    "url": "https://www.ithome.com/1/044/876.htm",
+    "source": "IT之家",
+    "time": "12-21 09:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话",
+    "url": "https://www.ithome.com/1/044/875.htm",
+    "source": "IT之家",
+    "time": "12-21 09:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "米哈游殷春波：AI数智时代的变与不变，技术铸器，文化铸魂",
+    "url": "http://www.gamelook.com.cn/2026/12/609118/",
+    "source": "GameLook",
+    "time": "12-21 09:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等",
+    "url": "https://www.ithome.com/1/044/874.htm",
+    "source": "IT之家",
+    "time": "12-21 09:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "source": "Hacker News",
+    "time": "12-21 08:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "七彩虹 COLORFIRE 灵创 Mini Pro 正式发布，把 3000 亿参数大模型搬上桌面",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bd70aee14f01abf7e6296a4538a9&url=https%3a%2f%2fwww.ithome.com%2f1%2f044%2f922.htm&c=17634362965131314950&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 02:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bd70aee14f01abf7e6296a4538a9&url=https%3a%2f%2fwww.ifanr.com%2f1702764&c=12274467794847011297&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "《主动式AI与全彩化新机遇：2026轻量化AI AR眼镜产业发展报告》发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bd720c9b4b12894e3afb04a21fe3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117465895_122647867&c=5213342473019949205&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-20 23:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "考研考场禁戴智能设备，可二手平台AI眼镜销量起飞",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bd720c9b4b12894e3afb04a21fe3&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261220A0EC1R00&c=14731239543840218548&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-20 21:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "国产GPU开启具身智能训练验证 性能与商业化迎来关键考验",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bd722aa6483bb5c5781fa7d49b1e&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612213959935453.html&c=13129084808891998689&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "光大保德信基金姚石： 机器人产业进入量产验证期 看好上游核心零部件环节",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bd722aa6483bb5c5781fa7d49b1e&url=https%3a%2f%2fwap.stockstar.com%2fdetail%2fIG2026122100001537&c=4849853196638791561&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "上海交通委回应网传“清退几万辆网约车”：每天单量维持在 200 万单以上，运力供应基本充足",
+    "url": "https://www.ithome.com/1/044/924.htm",
+    "source": "IT之家",
+    "time": "12-21 11:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "巡游出租车和网约车首次纳入统一监管，上海明确坚决清退不合规运力、对平台责任要求更严",
+    "url": "https://www.ithome.com/1/044/888.htm",
+    "source": "IT之家",
+    "time": "12-21 09:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+    "url": "https://www.ithome.com/1/044/927.htm",
+    "source": "IT之家",
+    "time": "12-21 11:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "一边要停产 PS5 游戏光盘一边让玩家回忆圣诞拆礼物，索尼 PlayStation 遭批后删帖",
+    "url": "https://www.ithome.com/1/044/892.htm",
+    "source": "IT之家",
+    "time": "12-21 09:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "微星推出核显游戏本 Cyborg 15 C3M，配备 15.6\" FHD 144Hz 高色域屏",
+    "url": "https://www.ithome.com/1/044/869.htm",
+    "source": "IT之家",
+    "time": "12-21 08:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "2026年中国游戏产业报告：国内产值3714亿元，小游戏破720亿、出海高增速",
+    "url": "http://www.gamelook.com.cn/2026/12/609092/",
+    "source": "GameLook",
+    "time": "12-21 08:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(6)",
+   "HackerNews(7)",
+   "Bing新闻(12)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
