@@ -2,7 +2,7 @@
  "id": "2026-12-22-zaobao",
  "title": "线口监测早报 · 2026年12月22日(周二)",
  "shift": "早报",
- "date": "2026-12-22 00:47",
+ "date": "2026-12-22 01:50",
  "docx": "../briefings/线口监测早报-2026-12-22.docx",
  "sections": {
   "AI/大模型": [
@@ -107,7 +107,7 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "OpenAI Voyager announced",
+    "title": "OpenAI Voyager",
     "url": "https://openai.com/index/voyager/",
     "source": "Hacker News",
     "time": "12-21 21:58",
@@ -217,10 +217,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "‘Looksmaxxing’ livestreamer Braden Peters appears in court for arraignment hearing on rape charges",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295842eebc4dfd946d47fd5eb62d4f&url=https%3a%2f%2fapnews.com%2fvideo%2flooksmaxxing-livestreamer-braden-peters-appears-in-court-for-arraignment-hearing-on-rape-charges-b551e7b7a3224ae9b6bc6699a524d280&c=8772653772972897043&mkt=en-us",
+    "title": "对话北京人形熊友军：具身现在不是寒冬，具身该踩的坑大模型也会踩",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2966d881ae4b2881990abb4b799f3d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117824767_115565&c=11156642922139061803&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-21 16:15",
+    "time": "12-21 17:40",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -228,10 +228,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资中性",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295838b3594d41b1bd5d41e4f3fdc1&url=https%3a%2f%2fstock.10jqka.com.cn%2f20261221%2fc683087365.shtml&c=9275348019679340040&mkt=en-us",
+    "title": "当AI大模型被重新定价：云知声发布U2，迎来「DeepSeek时刻」",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2966d881ae4b2881990abb4b799f3d&url=https%3a%2f%2fwww.36kr.com%2fp%2f3844393508047108&c=1734249635156306291&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-21 12:50",
+    "time": "12-21 15:01",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -240,7 +240,7 @@
    {
     "beat": "AI/大模型",
     "title": "又一大模型发布，号称比肩Fable 5和Mythos",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295838b3594d41b1bd5d41e4f3fdc1&url=https%3a%2f%2fwww.36kr.com%2fp%2f3864299699000581&c=16294814618380031434&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2966d881ae4b2881990abb4b799f3d&url=https%3a%2f%2fwww.36kr.com%2fp%2f3864299699000581&c=16294814618380031434&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-21 11:26",
     "summary": "",
@@ -251,7 +251,7 @@
    {
     "beat": "AI/大模型",
     "title": "DeepSeek包揽全球AI大模型周调用榜前三，新版本上线首周狂揽110万亿Token，吞下全球超三分之一调用量！Kimi K3.1 Pro环比近乎“腰斩”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295838b3594d41b1bd5d41e4f3fdc1&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117647563_115362&c=3598161112913930622&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2966d881ae4b2881990abb4b799f3d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117647563_115362&c=3598161112913930622&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-21 10:45",
     "summary": "",
@@ -349,8 +349,8 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "HackerNews(7)",
-   "Bing新闻(13)"
+   "HackerNews(8)",
+   "Bing新闻(8)"
   ],
   "fail": [
    "36氪(no entries)",
