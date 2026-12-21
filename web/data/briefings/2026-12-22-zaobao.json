@@ -1,0 +1,360 @@
+{
+ "id": "2026-12-22-zaobao",
+ "title": "线口监测早报 · 2026年12月22日(周二)",
+ "shift": "早报",
+ "date": "2026-12-22 00:47",
+ "docx": "../briefings/线口监测早报-2026-12-22.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+    "url": "https://www.ithome.com/1/045/412.htm",
+    "source": "IT之家",
+    "time": "12-21 23:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
+    "url": "https://www.ithome.com/1/045/410.htm",
+    "source": "IT之家",
+    "time": "12-21 23:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
+    "url": "https://www.ithome.com/1/045/400.htm",
+    "source": "IT之家",
+    "time": "12-21 22:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
+    "url": "https://www.ithome.com/1/045/399.htm",
+    "source": "IT之家",
+    "time": "12-21 22:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息",
+    "url": "https://www.ithome.com/1/045/397.htm",
+    "source": "IT之家",
+    "time": "12-21 22:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果请求驳回 OpenAI 反诉，称其观点站不住脚、只是在转移法院的注意力",
+    "url": "https://www.ithome.com/1/045/394.htm",
+    "source": "IT之家",
+    "time": "12-21 22:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+    "url": "https://www.ithome.com/1/045/392.htm",
+    "source": "IT之家",
+    "time": "12-21 22:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
+    "url": "https://www.ithome.com/1/045/391.htm",
+    "source": "IT之家",
+    "time": "12-21 22:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "广汽埃安 AION i60 登陆香港，意向价 25.99 万港元",
+    "url": "https://www.ithome.com/1/045/390.htm",
+    "source": "IT之家",
+    "time": "12-21 21:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI Voyager announced",
+    "url": "https://openai.com/index/voyager/",
+    "source": "Hacker News",
+    "time": "12-21 21:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "赛豆科技 AIVA 总裁李博回应与火山引擎合作：深度共创，不涉相关股权",
+    "url": "https://www.ithome.com/1/045/388.htm",
+    "source": "IT之家",
+    "time": "12-21 21:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "同德时隔 17 年再度推出 AMD 平台产品，搭载锐龙 AI Max+ 395 的迷你主机亮相",
+    "url": "https://www.ithome.com/1/045/387.htm",
+    "source": "IT之家",
+    "time": "12-21 21:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "source": "Hacker News",
+    "time": "12-21 20:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "I am not afraid for the future of mathematics",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "source": "Hacker News",
+    "time": "12-21 20:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+    "url": "https://www.ithome.com/1/045/360.htm",
+    "source": "IT之家",
+    "time": "12-21 20:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌确认：AI 编程平台 Antigravity 将推出手机版",
+    "url": "https://www.ithome.com/1/045/302.htm",
+    "source": "IT之家",
+    "time": "12-21 19:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通",
+    "url": "https://www.ithome.com/1/045/299.htm",
+    "source": "IT之家",
+    "time": "12-21 19:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份",
+    "url": "https://www.ithome.com/1/045/288.htm",
+    "source": "IT之家",
+    "time": "12-21 18:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Z990 高阶 ATX 主板：微星、华擎分别预热 MEG ACE、Taichi Creator",
+    "url": "https://www.ithome.com/1/045/230.htm",
+    "source": "IT之家",
+    "time": "12-21 17:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "‘Looksmaxxing’ livestreamer Braden Peters appears in court for arraignment hearing on rape charges",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295842eebc4dfd946d47fd5eb62d4f&url=https%3a%2f%2fapnews.com%2fvideo%2flooksmaxxing-livestreamer-braden-peters-appears-in-court-for-arraignment-hearing-on-rape-charges-b551e7b7a3224ae9b6bc6699a524d280&c=8772653772972897043&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 16:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资中性",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295838b3594d41b1bd5d41e4f3fdc1&url=https%3a%2f%2fstock.10jqka.com.cn%2f20261221%2fc683087365.shtml&c=9275348019679340040&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 12:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "又一大模型发布，号称比肩Fable 5和Mythos",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295838b3594d41b1bd5d41e4f3fdc1&url=https%3a%2f%2fwww.36kr.com%2fp%2f3864299699000581&c=16294814618380031434&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 11:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "DeepSeek包揽全球AI大模型周调用榜前三，新版本上线首周狂揽110万亿Token，吞下全球超三分之一调用量！Kimi K3.1 Pro环比近乎“腰斩”",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b295838b3594d41b1bd5d41e4f3fdc1&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117647563_115362&c=3598161112913930622&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 10:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 喜加一：《我地麻》游戏免费领取",
+    "url": "https://www.ithome.com/1/045/416.htm",
+    "source": "IT之家",
+    "time": "12-22 00:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "惠普 14 英寸 HyperX 游戏本曝光，单一主要热源设计",
+    "url": "https://www.ithome.com/1/045/403.htm",
+    "source": "IT之家",
+    "time": "12-21 22:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "华硕 ROG 预热新款幻 (Zephyrus) 游戏本，CES 2027 发布",
+    "url": "https://www.ithome.com/1/045/395.htm",
+    "source": "IT之家",
+    "time": "12-21 22:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "AX 电竞叛客公布 GeForce RTX 5070 雪舞限定 12GB 显卡，标配双款磁吸背板",
+    "url": "https://www.ithome.com/1/045/305.htm",
+    "source": "IT之家",
+    "time": "12-21 19:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "网易 PvE 射击手游《命运：群星》宣布停运，仅公测一年多",
+    "url": "https://www.ithome.com/1/045/235.htm",
+    "source": "IT之家",
+    "time": "12-21 18:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4",
+    "url": "https://www.ithome.com/1/045/233.htm",
+    "source": "IT之家",
+    "time": "12-21 17:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "宝马回应 5 系起售价不足 23 万：官方建议零售价没有调整，以经销商实际说明为准",
+    "url": "https://www.ithome.com/1/045/333.htm",
+    "source": "IT之家",
+    "time": "12-21 19:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "HackerNews(7)",
+   "Bing新闻(13)"
+  ],
+  "fail": [
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
+  ]
+ }
+}
