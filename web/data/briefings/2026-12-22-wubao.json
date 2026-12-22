@@ -2,10 +2,76 @@
  "id": "2026-12-22-wubao",
  "title": "线口监测午报 · 2026年12月22日(周二)",
  "shift": "午报",
- "date": "2026-12-22 14:47",
+ "date": "2026-12-22 15:35",
  "docx": "../briefings/线口监测午报-2026-12-22.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "传音推出 Infinix Inbook Air i3 笔记本：13 代酷睿处理器、8GB 内存",
+    "url": "https://www.ithome.com/1/045/691.htm",
+    "source": "IT之家",
+    "time": "12-22 15:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "韩国大幅上调 2027 年经济增长预期至 3.9%，AI 芯片出口成重要驱动力",
+    "url": "https://www.ithome.com/1/045/688.htm",
+    "source": "IT之家",
+    "time": "12-22 15:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "曝台积电探索“存储代工”新模式，把内存直接叠在 AI 芯片上",
+    "url": "https://www.ithome.com/1/045/681.htm",
+    "source": "IT之家",
+    "time": "12-22 15:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "欧洲央行：AI 让网络攻击翻倍，建议民众在家备好应急现金",
+    "url": "https://www.ithome.com/1/045/679.htm",
+    "source": "IT之家",
+    "time": "12-22 14:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 不得杀人！Anthropic 为 Claude 立下七条铁律",
+    "url": "https://www.ithome.com/1/045/665.htm",
+    "source": "IT之家",
+    "time": "12-22 14:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic 最新预测：AI 最早有望明年夏天实现“自我改进”",
+    "url": "https://www.ithome.com/1/045/619.htm",
+    "source": "IT之家",
+    "time": "12-22 14:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
@@ -41,7 +107,7 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员",
+    "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员",
     "url": "https://www.ithome.com/1/045/545.htm",
     "source": "IT之家",
     "time": "12-22 11:53",
@@ -85,76 +151,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
-    "url": "https://www.ithome.com/1/045/486.htm",
-    "source": "IT之家",
-    "time": "12-22 10:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "爆卖近50万套，字节《不问凡尘》制作人昕玠：AI游戏，玩家为什么买单？",
     "url": "http://www.gamelook.com.cn/2026/12/609181/",
     "source": "GameLook",
     "time": "12-22 10:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头",
-    "url": "https://www.ithome.com/1/045/483.htm",
-    "source": "IT之家",
-    "time": "12-22 10:22",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Jolla 公布 smartPad 平板电脑：运行 Sailfish OS，可选电子墨水背屏",
-    "url": "https://www.ithome.com/1/045/479.htm",
-    "source": "IT之家",
-    "time": "12-22 10:04",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "苹果首款“长眼睛”的 AirPods Pro 耳机渲染图曝光，将能“看见”世界",
-    "url": "https://www.ithome.com/1/045/478.htm",
-    "source": "IT之家",
-    "time": "12-22 10:03",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
-    "url": "https://www.ithome.com/1/045/470.htm",
-    "source": "IT之家",
-    "time": "12-22 09:39",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电",
-    "url": "https://www.ithome.com/1/045/458.htm",
-    "source": "IT之家",
-    "time": "12-22 09:24",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -184,19 +184,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "月之暗面新模型发布，国内大模型供给持续扩容",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1d021d6a419f8a5e2f47ff0b479f&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%259C%2588%25E4%25B9%258B%25E6%259A%2597%25E9%259D%25A2%25E6%2596%25B0%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2591%25E5%25B8%2583-%25E5%259B%25BD%25E5%2586%2585%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E4%25BE%259B%25E7%25BB%2599%25E6%258C%2581%25E7%25BB%25AD%25E6%2589%25A9%25E5%25AE%25B9%2far-AA2k5vNg&c=5390140058522551873&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-22 06:36",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "大模型操控机器人能力显著提升，有望推动机器人产业进入快车道，机器人ETF易方达（159530）半日获超1亿份净申购",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1d021d6a419f8a5e2f47ff0b479f&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%2593%258D%25E6%258E%25A7%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E8%2583%25BD%25E5%258A%259B%25E6%2598%25BE%25E8%2591%2597%25E6%258F%2590%25E5%258D%2587-%25E6%259C%2589%25E6%259C%259B%25E6%258E%25A8%25E5%258A%25A8%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E4%25BA%25A7%25E4%25B8%259A%25E8%25BF%259B%25E5%2585%25A5%25E5%25BF%25AB%25E8%25BD%25A6%25E9%2581%2593-%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BAetf%25E6%2598%2593%25E6%2596%25B9%25E8%25BE%25BE-159530-%25E5%258D%258A%25E6%2597%25A5%25E8%258E%25B7%25E8%25B6%25851%25E4%25BA%25BF%25E4%25BB%25BD%25E5%2587%2580%25E7%2594%25B3%25E8%25B4%25AD%2far-AA2k5QPS&c=13401412495862912105&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2838dd65494cad8f07dc4e0dcab6&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%2593%258D%25E6%258E%25A7%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E8%2583%25BD%25E5%258A%259B%25E6%2598%25BE%25E8%2591%2597%25E6%258F%2590%25E5%258D%2587-%25E6%259C%2589%25E6%259C%259B%25E6%258E%25A8%25E5%258A%25A8%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E4%25BA%25A7%25E4%25B8%259A%25E8%25BF%259B%25E5%2585%25A5%25E5%25BF%25AB%25E8%25BD%25A6%25E9%2581%2593-%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BAetf%25E6%2598%2593%25E6%2596%25B9%25E8%25BE%25BE-159530-%25E5%258D%258A%25E6%2597%25A5%25E8%258E%25B7%25E8%25B6%25851%25E4%25BA%25BF%25E4%25BB%25BD%25E5%2587%2580%25E7%2594%25B3%25E8%25B4%25AD%2far-AA2k5QPS&c=994346007143530049&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-22 04:54",
     "summary": "",
@@ -207,7 +196,7 @@
    {
     "beat": "AI/大模型",
     "title": "OpenAI 刚发布的最强模型，可能是明年最弱的 AI",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1d021d6a419f8a5e2f47ff0b479f&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fopenai-%25E5%2588%259A%25E5%258F%2591%25E5%25B8%2583%25E7%259A%2584%25E6%259C%2580%25E5%25BC%25BA%25E6%25A8%25A1%25E5%259E%258B-%25E5%258F%25AF%25E8%2583%25BD%25E6%2598%25AF%25E6%2598%258E%25E5%25B9%25B4%25E6%259C%2580%25E5%25BC%25B1%25E7%259A%2584-ai%2far-AA2k5D3r&c=6338653850674825620&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2838dd65494cad8f07dc4e0dcab6&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fopenai-%25E5%2588%259A%25E5%258F%2591%25E5%25B8%2583%25E7%259A%2584%25E6%259C%2580%25E5%25BC%25BA%25E6%25A8%25A1%25E5%259E%258B-%25E5%258F%25AF%25E8%2583%25BD%25E6%2598%25AF%25E6%2598%258E%25E5%25B9%25B4%25E6%259C%2580%25E5%25BC%25B1%25E7%259A%2584-ai%2far-AA2k5D3r&c=6338653850674825620&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-22 02:58",
     "summary": "",
@@ -217,41 +206,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1d021d6a419f8a5e2f47ff0b479f&url=https%3a%2f%2fwww.ifanr.com%2f1703327&c=13019397227971954213&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-22 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI年货出海背后：深圳智能终端与3D打印为何跑出全球竞争力",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1d03104a4985b16e8805c65a3ed0&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A09B2B00&c=1592879407259780828&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-21 23:08",
-    "summary": "",
-    "grade": "C",
-    "local": true,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI Voyager",
-    "url": "https://openai.com/index/voyager/",
-    "source": "Hacker News",
-    "time": "12-21 21:58",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "创维投资年内第二次投资 AI 眼镜，数千万元入局莫界科技 B 轮",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1d03104a4985b16e8805c65a3ed0&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-22%2fdoc-inkeypka1918415.shtml&c=1681603124251249535&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a283919514772ad136845b27a4f5b&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-22%2fdoc-inkeypka1918415.shtml&c=1681603124251249535&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-21 21:32",
     "summary": "",
@@ -262,9 +218,42 @@
    {
     "beat": "AI/大模型",
     "title": "（经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1d03104a4985b16e8805c65a3ed0&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117907984_123753&c=2489476877306351289&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a283919514772ad136845b27a4f5b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117907984_123753&c=2489476877306351289&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-21 20:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜\"期末考试\"产业峰会暨AI好眼镜年度颁奖典礼举行",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a283919514772ad136845b27a4f5b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117869364_121200023&c=16446864598730191143&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 19:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "物理AI｜Physical Intelligence发布π1，具身模型原生多模态预训练趋势强化",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2838dd65494cad8f07dc4e0dcab6&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-22%2fdoc-inkeyhzv7236480.shtml&c=8810710489759157098&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 18:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "又一大模型发布，号称比肩Fable 5和Mythos",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2838dd65494cad8f07dc4e0dcab6&url=https%3a%2f%2fwww.36kr.com%2fp%2f3864299699000581&c=16294814618380031434&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 11:26",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -272,21 +261,20 @@
    }
   ],
   "机器人/AI硬件": [],
-  "无人驾驶/低空/智慧出行": [
-   {
-    "beat": "无人驾驶/低空/智慧出行",
-    "title": "小鹏 L4 级无人驾驶出租车面向公众开放，将在广州天河、黄埔部分区域开门迎客",
-    "url": "https://www.ithome.com/1/045/474.htm",
-    "source": "IT之家",
-    "time": "12-22 09:48",
-    "summary": "",
-    "grade": "C",
-    "local": true,
-    "angle": ""
-   }
-  ],
+  "无人驾驶/低空/智慧出行": [],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "清华大学：2026 届毕业生出国（境）深造比例 6%，华为、字节、腾讯、阿里等成国内热门签约单位",
+    "url": "https://www.ithome.com/1/045/635.htm",
+    "source": "IT之家",
+    "time": "12-22 14:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "1800nits（并列）最亮 OLED 电竞显示器：华硕 ROG 预热 PG32UCDN",
@@ -343,15 +331,27 @@
     "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": []
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "小米 REDMI 5 Pro 投影仪广色域版发售：首搭 2LCD 显示技术，2651 元（国补后低至 2242 元）",
+    "url": "https://www.ithome.com/1/045/689.htm",
+    "source": "IT之家",
+    "time": "12-22 15:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
  },
  "flash": [],
  "stats": {
   "ok": [
    "IT之家(60)",
    "GameLook(13)",
-   "HackerNews(7)",
-   "Bing新闻(16)"
+   "HackerNews(5)",
+   "Bing新闻(10)"
   ],
   "fail": [
    "36氪(no entries)"
