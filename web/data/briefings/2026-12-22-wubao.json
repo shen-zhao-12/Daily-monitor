@@ -2,10 +2,32 @@
  "id": "2026-12-22-wubao",
  "title": "线口监测午报 · 2026年12月22日(周二)",
  "shift": "午报",
- "date": "2026-12-22 22:55",
+ "date": "2026-12-22 23:47",
  "docx": "../briefings/线口监测午报-2026-12-22.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元",
+    "url": "https://www.ithome.com/1/045/990.htm",
+    "source": "IT之家",
+    "time": "12-22 23:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 将在加拿大多伦多开设办公室，大幅扩充当地团队",
+    "url": "https://www.ithome.com/1/045/961.htm",
+    "source": "IT之家",
+    "time": "12-22 22:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶",
@@ -52,17 +74,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
-    "url": "https://www.ithome.com/1/045/889.htm",
-    "source": "IT之家",
-    "time": "12-22 18:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
     "url": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
@@ -74,19 +85,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "华为、字节、Meta同台竞技，AI眼镜势必记住2026这一年",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a8f5b787b49d2b9dde9a130cffd69&url=https%3a%2f%2fwww.36kr.com%2fp%2f3699921632112512&c=5752439879459456686&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-22 13:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "牧原发布养猪大模型1.0，AI已落地超千个养殖场",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a8f5ade284c1e832ac8bf5e5b711e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118207337_122927004&c=6644461819288152536&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8cc7da4d46b2be6c57f372cbb9&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118207337_122927004&c=6644461819288152536&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-22 13:17",
     "summary": "",
@@ -97,7 +97,7 @@
    {
     "beat": "AI/大模型",
     "title": "创维投资年内第二次投资 AI 眼镜，数千万元入局莫界科技 B 轮",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a8f5b787b49d2b9dde9a130cffd69&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-22%2fdoc-inkeypka1918415.shtml&c=1681603124251249535&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8d70d34c7ba714fb74b73abfd5&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-22%2fdoc-inkeypka1918415.shtml&c=1681603124251249535&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-22 11:32",
     "summary": "",
@@ -107,19 +107,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "爆卖近50万套，字节《不问凡尘》制作人昕玠：AI游戏，玩家为什么买单？",
-    "url": "http://www.gamelook.com.cn/2026/12/609181/",
-    "source": "GameLook",
-    "time": "12-22 10:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "OpenAI发布GPT-Ada，具身模型集体“睡大觉”？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a8f5ade284c1e832ac8bf5e5b711e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A06SJY00&c=10111194508561231014&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8cc7da4d46b2be6c57f372cbb9&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A06SJY00&c=10111194508561231014&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-22 10:08",
     "summary": "",
@@ -130,7 +119,7 @@
    {
     "beat": "AI/大模型",
     "title": "OpenAI 刚发布的最强模型，可能是明年最弱的 AI",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a8f5ade284c1e832ac8bf5e5b711e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fopenai-%25E5%2588%259A%25E5%258F%2591%25E5%25B8%2583%25E7%259A%2584%25E6%259C%2580%25E5%25BC%25BA%25E6%25A8%25A1%25E5%259E%258B-%25E5%258F%25AF%25E8%2583%25BD%25E6%2598%25AF%25E6%2598%258E%25E5%25B9%25B4%25E6%259C%2580%25E5%25BC%25B1%25E7%259A%2584-ai%2far-AA2k5D3r&c=6338653850674825620&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8cc7da4d46b2be6c57f372cbb9&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fopenai-%25E5%2588%259A%25E5%258F%2591%25E5%25B8%2583%25E7%259A%2584%25E6%259C%2580%25E5%25BC%25BA%25E6%25A8%25A1%25E5%259E%258B-%25E5%258F%25AF%25E8%2583%25BD%25E6%2598%25AF%25E6%2598%258E%25E5%25B9%25B4%25E6%259C%2580%25E5%25BC%25B1%25E7%259A%2584-ai%2far-AA2k5D3r&c=6338653850674825620&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-22 09:59",
     "summary": "",
@@ -140,10 +129,54 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "小米 AI 眼镜全汇总：年轻人的第一副智能眼镜，终于要上头了",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a8f5b787b49d2b9dde9a130cffd69&url=https%3a%2f%2fwww.36kr.com%2fp%2f3353337745191811&c=5097446284001709310&mkt=en-us",
+    "title": "物理AI｜Physical Intelligence发布π1，具身模型原生多模态预训练趋势强化",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8cc7da4d46b2be6c57f372cbb9&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-22%2fdoc-inkeyhzv7236480.shtml&c=8810710489759157098&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-22 09:37",
+    "time": "12-22 08:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "6.8万元起投！《重生之我在华强北卖AI眼镜》",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8d70d34c7ba714fb74b73abfd5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118327107_122647867&c=7441054908178667972&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-22 04:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国证券报走访华强北：AI眼镜销售升温，有商户前11个月售出约2万副",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8d70d34c7ba714fb74b73abfd5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118342669_549351&c=15188223574178888162&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-22 04:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "福建师范大学发布大千新文科大模型",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8cc7da4d46b2be6c57f372cbb9&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E7%25A6%258F%25E5%25BB%25BA%25E5%25B8%2588%25E8%258C%2583%25E5%25A4%25A7%25E5%25AD%25A6%25E5%258F%2591%25E5%25B8%2583%25E5%25A4%25A7%25E5%258D%2583%25E6%2596%25B0%25E6%2596%2587%25E7%25A7%2591%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%2far-AA2k1p6s&c=14583358577204177966&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 06:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "眼动追踪技术跨学科大模型发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9b8cc7da4d46b2be6c57f372cbb9&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E7%259C%25BC%25E5%258A%25A8%25E8%25BF%25BD%25E8%25B8%25AA%25E6%258A%2580%25E6%259C%25AF%25E8%25B7%25A8%25E5%25AD%25A6%25E7%25A7%2591%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2591%25E5%25B8%2583%2far-AA2k1q56&c=2995491425405533158&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-21 03:10",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -151,19 +184,7 @@
    }
   ],
   "机器人/AI硬件": [],
-  "无人驾驶/低空/智慧出行": [
-   {
-    "beat": "无人驾驶/低空/智慧出行",
-    "title": "峰飞航空 eVTOL 智造基地动工，建成后将具备年产 2000 架航空器的能力",
-    "url": "https://www.ithome.com/1/045/876.htm",
-    "source": "IT之家",
-    "time": "12-22 18:02",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
+  "无人驾驶/低空/智慧出行": [],
   "电商/直播/即时零售": [
    {
     "beat": "电商/直播/即时零售",
@@ -243,50 +264,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "腾讯首个金融 Personal Agent 将于 12 月底推出，名为 Rena 览财、面向个人投资者",
-    "url": "https://www.ithome.com/1/045/884.htm",
-    "source": "IT之家",
-    "time": "12-22 18:11",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "育碧上海总经理杨志宏：《刺客信条》20年，从游戏品牌到全球流行文化符号",
-    "url": "http://www.gamelook.com.cn/2026/12/609210/",
-    "source": "GameLook",
-    "time": "12-22 10:25",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "腾讯投资3D修仙独游《黄天逆途》，玩家许愿成真！曾穷到窝居城乡结合部",
-    "url": "http://www.gamelook.com.cn/2026/12/609144/",
-    "source": "GameLook",
-    "time": "12-22 10:24",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "游戏大厂招聘数据：新人岗减20%，程序员仅增4%，美术策划减2%，HR岗减29%",
-    "url": "http://www.gamelook.com.cn/2026/12/609132/",
-    "source": "GameLook",
-    "time": "12-22 09:24",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": [
@@ -351,12 +328,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(13)",
-   "HackerNews(4)",
-   "Bing新闻(12)"
+   "HackerNews(3)",
+   "Bing新闻(9)"
   ],
   "fail": [
-   "36氪(no entries)"
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
   ]
  }
 }
