@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-22-wubao",
+  "title": "线口监测午报 · 2026年12月22日(周二)",
+  "date": "2026-12-22 14:47",
+  "dataPath": "data/briefings/2026-12-22-wubao.json",
+  "docxPath": "briefings/线口监测午报-2026-12-22.docx",
+  "top": []
+ },
+ {
   "id": "2026-12-22-zaobao",
   "title": "线口监测早报 · 2026年12月22日(周二)",
   "date": "2026-12-22 01:50",
@@ -469,14 +477,6 @@
   "date": "2026-11-20 16:35",
   "dataPath": "data/briefings/2026-11-20-wubao.json",
   "docxPath": "briefings/线口监测午报-2026-11-20.docx",
-  "top": []
- },
- {
-  "id": "2026-11-20-zaobao",
-  "title": "线口监测早报 · 2026年11月20日(周五)",
-  "date": "2026-11-20 01:17",
-  "dataPath": "data/briefings/2026-11-20-zaobao.json",
-  "docxPath": "briefings/线口监测早报-2026-11-20.docx",
   "top": []
  }
 ]
