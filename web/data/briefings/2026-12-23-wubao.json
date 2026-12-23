@@ -2,10 +2,32 @@
  "id": "2026-12-23-wubao",
  "title": "线口监测午报 · 2026年12月23日(周三)",
  "shift": "午报",
- "date": "2026-12-23 22:48",
+ "date": "2026-12-23 23:42",
  "docx": "../briefings/线口监测午报-2026-12-23.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
+    "url": "https://www.ithome.com/1/046/596.htm",
+    "source": "IT之家",
+    "time": "12-23 23:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
+    "url": "https://www.ithome.com/1/046/592.htm",
+    "source": "IT之家",
+    "time": "12-23 22:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
@@ -74,17 +96,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
-    "url": "https://www.ithome.com/1/046/442.htm",
-    "source": "IT之家",
-    "time": "12-23 17:43",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
     "url": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
@@ -97,7 +108,7 @@
    {
     "beat": "AI/大模型",
     "title": "下一代AI眼镜，“科技大厂”和“创业公司”各有打法",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf2a0b8b404a99ee6cf929e604f6&url=https%3a%2f%2foptics.ofweek.com%2f2026-12%2fART-250003-8420-30718087.html&c=1907282032681738340&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bebdc4303447c9f8a46fb8a8df082&url=https%3a%2f%2foptics.ofweek.com%2f2026-12%2fART-250003-8420-30718087.html&c=1907282032681738340&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-23 14:13",
     "summary": "",
@@ -107,8 +118,30 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "腾讯光子：LAP拉普，AI×3D 场景全链路资产生成实践",
+    "url": "http://www.gamelook.com.cn/2026/12/609361/",
+    "source": "GameLook",
+    "time": "12-23 12:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "游戏开发终结者？OpenAI发布GPT-Ada，Demo效果极其惊人",
+    "url": "http://www.gamelook.com.cn/2026/12/609347/",
+    "source": "GameLook",
+    "time": "12-23 12:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "一副49克眼镜的“安卓时刻”：这家民营科技企业不做模型、不做芯片，而是瞄准了AI时代的新入口丨民企破浪记",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf2a0b8b404a99ee6cf929e604f6&url=https%3a%2f%2fwww.chinanews.com%2fgsztc%2f2026%2f12-23%2f10753383.shtml&c=2108916601947089356&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bebdc4303447c9f8a46fb8a8df082&url=https%3a%2f%2fwww.chinanews.com.cn%2fgsztc%2f2026%2f12-23%2f10753383.shtml&c=5074892127176184866&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-23 11:13",
     "summary": "",
@@ -119,9 +152,31 @@
    {
     "beat": "AI/大模型",
     "title": "大模型奔向10万亿参数，“极度紧张”的国产算力顶得住吗？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf29a9044ffa99595c17ae8f62cf&url=https%3a%2f%2fwww.guancha.cn%2fCaiJing%2f2026_12_23_913052.shtml&c=7037038625659239333&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bebdb22ff47d2bdc95e7130e187b7&url=https%3a%2f%2fwww.guancha.cn%2fCaiJing%2f2026_12_23_913052.shtml&c=7037038625659239333&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-23 10:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "《太吾绘卷》制作人茄子：如何用制作人思维与AI协作",
+    "url": "http://www.gamelook.com.cn/2026/12/609269/",
+    "source": "GameLook",
+    "time": "12-23 09:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "黄一孟官宣海外AI游戏平台TapTap Play，心动单日股价暴涨近10%",
+    "url": "http://www.gamelook.com.cn/2026/12/609239/",
+    "source": "GameLook",
+    "time": "12-23 09:48",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -140,65 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "化工垂域大模型济南发布 华为云提供算力底座",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf29a9044ffa99595c17ae8f62cf&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E5%258C%2596%25E5%25B7%25A5%25E5%259E%2582%25E5%259F%259F%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%25B5%258E%25E5%258D%2597%25E5%258F%2591%25E5%25B8%2583-%25E5%258D%258E%25E4%25B8%25BA%25E4%25BA%2591%25E6%258F%2590%25E4%25BE%259B%25E7%25AE%2597%25E5%258A%259B%25E5%25BA%2595%25E5%25BA%25A7%2far-AA2kb2SA&c=5570154207409318834&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-23 06:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化｜我和我的AI搭子",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf29a9044ffa99595c17ae8f62cf&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f%25E5%25B8%25A6%25E7%259D%2580%25E4%25B8%2589%25E4%25B8%25AAai-%25E6%2590%25AD%25E5%25AD%2590-%25E4%25BB%2596%25E5%259C%25A8%25E4%25B8%2580%25E5%259D%2597gpu%25E4%25B8%258A%25E8%25AE%25A9%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%25AD%25A6%25E4%25BC%259A%25E8%2587%25AA%25E6%2588%2591%25E8%25BF%259B%25E5%258C%2596-%25E6%2588%2591%25E5%2592%258C%25E6%2588%2591%25E7%259A%2584ai%25E6%2590%25AD%25E5%25AD%2590%2far-AA2kadXk&c=3310647826613077270&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-23 04:22",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "卖三副退一副，退掉的AI眼镜流向了哪里？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf2a0b8b404a99ee6cf929e604f6&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261223A0ETVO00&c=1214496783072267110&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-23 03:34",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "出货走高的AI眼镜，正在给创作者带来新变量",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf2a0b8b404a99ee6cf929e604f6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118443177_447547&c=7645073546946926492&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-23 00:25",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "中国证券报走访华强北：AI眼镜销售升温，部分商户月均销量近2000副",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf2a0b8b404a99ee6cf929e604f6&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E4%25B8%25AD%25E5%259B%25BD%25E8%25AF%2581%25E5%2588%25B8%25E6%258A%25A5%25E8%25B5%25B0%25E8%25AE%25BF%25E5%258D%258E%25E5%25BC%25BA%25E5%258C%2597-ai%25E7%259C%25BC%25E9%2595%259C%25E9%2594%2580%25E5%2594%25AE%25E5%258D%2587%25E6%25B8%25A9-%25E9%2583%25A8%25E5%2588%2586%25E5%2595%2586%25E6%2588%25B7%25E6%259C%2588%25E5%259D%2587%25E9%2594%2580%25E9%2587%258F%25E8%25BF%25912000%25E5%2589%25AF%2far-AA2k0ZiO&c=533528666220588085&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-22 18:09",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "牧原发布养猪大模型1.0，AI已落地超千个养殖场",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bdf29a9044ffa99595c17ae8f62cf&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118207337_122927004&c=6644461819288152536&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-22 13:17",
+    "title": "道心破碎！耗时5年做的游戏被嘲“AI 20分钟搞定”，开发者退出游戏圈",
+    "url": "http://www.gamelook.com.cn/2026/12/609288/",
+    "source": "GameLook",
+    "time": "12-23 08:05",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -264,20 +264,20 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
+   }
+  ],
+  "游戏/电竞/平台公司": [
    {
-    "beat": "电商/直播/即时零售",
-    "title": "深港和粤澳跨境数据验证平台正式接通，办信用卡、申请贷款等首批跨平台应用场景将上线",
-    "url": "https://www.ithome.com/1/046/428.htm",
+    "beat": "游戏/电竞/平台公司",
+    "title": "技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
+    "url": "https://www.ithome.com/1/046/591.htm",
     "source": "IT之家",
-    "time": "12-23 17:37",
+    "time": "12-23 22:48",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
-   }
-  ],
-  "游戏/电竞/平台公司": [
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "网易《逆水寒》手游 × 洛天依，海量联动外观、玩法公布",
@@ -352,12 +352,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "HackerNews(5)",
+   "GameLook(14)",
+   "HackerNews(6)",
    "Bing新闻(11)"
   ],
   "fail": [
-   "36氪(no entries)",
-   "GameLook(HTTP 502)"
+   "36氪(no entries)"
   ]
  }
 }
