@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-23-wubao",
+ "title": "线口监测午报 · 2026年12月23日(周三)",
+ "shift": "午报",
+ "date": "2026-12-23 14:07",
+ "docx": "../briefings/线口监测午报-2026-12-23.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
+    "url": "https://www.ithome.com/1/046/186.htm",
+    "source": "IT之家",
+    "time": "12-23 13:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
+    "url": "https://www.ithome.com/1/046/185.htm",
+    "source": "IT之家",
+    "time": "12-23 13:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
+    "url": "https://www.ithome.com/1/046/182.htm",
+    "source": "IT之家",
+    "time": "12-23 13:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+    "url": "https://www.ithome.com/1/046/177.htm",
+    "source": "IT之家",
+    "time": "12-23 12:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+    "url": "https://www.ithome.com/1/046/176.htm",
+    "source": "IT之家",
+    "time": "12-23 12:08",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+    "url": "https://www.ithome.com/1/046/146.htm",
+    "source": "IT之家",
+    "time": "12-23 11:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模",
+    "url": "https://www.ithome.com/1/046/141.htm",
+    "source": "IT之家",
+    "time": "12-23 11:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
+    "url": "https://www.ithome.com/1/046/097.htm",
+    "source": "IT之家",
+    "time": "12-23 11:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱",
+    "url": "https://www.ithome.com/1/046/092.htm",
+    "source": "IT之家",
+    "time": "12-23 11:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "谷歌 DeepMind 推出内置安全监督智能体，可减少三分之二提示词注入攻击",
+    "url": "https://www.ithome.com/1/046/091.htm",
+    "source": "IT之家",
+    "time": "12-23 10:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊",
+    "url": "https://www.ithome.com/1/046/089.htm",
+    "source": "IT之家",
+    "time": "12-23 10:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+    "url": "https://www.ithome.com/1/046/088.htm",
+    "source": "IT之家",
+    "time": "12-23 10:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
+    "url": "https://www.ithome.com/1/046/083.htm",
+    "source": "IT之家",
+    "time": "12-23 10:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "涉嫌存在 AI 作弊，美国一数学竞赛宣布重赛",
+    "url": "https://www.ithome.com/1/046/082.htm",
+    "source": "IT之家",
+    "time": "12-23 10:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "智库警告：若企业用 AI 替代员工，英国未来十年每年或损失 1100 亿英镑税收收入",
+    "url": "https://www.ithome.com/1/046/073.htm",
+    "source": "IT之家",
+    "time": "12-23 10:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "亿咖通宣布 Flyme Auto 3.0 计划 2027 年推出，以智能体架构为核心",
+    "url": "https://www.ithome.com/1/046/071.htm",
+    "source": "IT之家",
+    "time": "12-23 09:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "逆矩阵发布用 AI 设计芯片的框架 PhysisSilicon：号称 20 小时自主迭代对标行业 20 年间性能进展，获蚂蚁集团投资",
+    "url": "https://www.ithome.com/1/046/051.htm",
+    "source": "IT之家",
+    "time": "12-23 09:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕",
+    "url": "https://www.ithome.com/1/046/003.htm",
+    "source": "IT之家",
+    "time": "12-23 09:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果提醒：HomePod 开启 Siri AI 后，部分第三方智能家居配件可能无法使用 Siri",
+    "url": "https://www.ithome.com/1/046/042.htm",
+    "source": "IT之家",
+    "time": "12-23 09:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "source": "Hacker News",
+    "time": "12-23 08:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "视频模型密集发布 “AI+”新场景蓄势待发",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b652fe5794425947ce0f21ef92521&url=http%3a%2f%2fjjckb.xinhuanet.com%2f20261223%2ffab3559620db42e484ec1203636d25ad%2fc.html&c=12199061022939115094&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-23 00:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "Hacker News",
+    "time": "12-22 23:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大模型，天天都有“新王登基”",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b652fe5794425947ce0f21ef92521&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34762346&c=1101111878695224202&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-22 23:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果2027年新品大爆发! 至少18款：iPhone 20 Pro、第二代折叠屏、AI眼镜都要来",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6530b4f94131bfd35d29648ec103&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f%25E8%258B%25B9%25E6%259E%259C2027%25E5%25B9%25B4%25E6%2596%25B0%25E5%2593%2581%25E5%25A4%25A7%25E7%2588%2586%25E5%258F%2591-%25E8%2587%25B3%25E5%25B0%259118%25E6%25AC%25BE-iphone-20-pro-%25E7%25AC%25AC%25E4%25BA%258C%25E4%25BB%25A3%25E6%258A%2598%25E5%258F%25A0%25E5%25B1%258F-ai%25E7%259C%25BC%25E9%2595%259C%25E9%2583%25BD%25E8%25A6%2581%25E6%259D%25A5%2far-AA2k9fYx&c=14658533246586568684&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-22 22:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度",
+    "url": "https://www.ithome.com/1/046/094.htm",
+    "source": "IT之家",
+    "time": "12-23 11:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+    "url": "https://www.ithome.com/1/046/038.htm",
+    "source": "IT之家",
+    "time": "12-23 08:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "白事主家花 1.6 万请 4 架无人机抬棺上山，飞手称已提前报备",
+    "url": "https://www.ithome.com/1/046/187.htm",
+    "source": "IT之家",
+    "time": "12-23 13:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "微软 XBOX 大规模宕机超 6 小时，玩家吐槽连《GTA 6》单人游戏都玩不了",
+    "url": "https://www.ithome.com/1/046/084.htm",
+    "source": "IT之家",
+    "time": "12-23 10:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "铭凡预告原子侠 G1 Pro-392 游戏迷你主机，基于 \"Strix Halo\" 平台",
+    "url": "https://www.ithome.com/1/046/048.htm",
+    "source": "IT之家",
+    "time": "12-23 09:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 万亿元，惠及超 2.8 亿人次",
+    "url": "https://www.ithome.com/1/046/050.htm",
+    "source": "IT之家",
+    "time": "12-23 09:30",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "HackerNews(2)",
+   "Bing新闻(14)"
+  ],
+  "fail": [
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
+  ]
+ }
+}
