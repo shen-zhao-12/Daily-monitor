@@ -2,10 +2,43 @@
  "id": "2026-12-24-wubao",
  "title": "线口监测午报 · 2026年12月24日(周四)",
  "shift": "午报",
- "date": "2026-12-24 22:47",
+ "date": "2026-12-24 23:37",
  "docx": "../briefings/线口监测午报-2026-12-24.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
+    "url": "https://www.ithome.com/1/047/232.htm",
+    "source": "IT之家",
+    "time": "12-24 23:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
+    "url": "https://www.ithome.com/1/047/226.htm",
+    "source": "IT之家",
+    "time": "12-24 22:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款",
+    "url": "https://www.ithome.com/1/047/223.htm",
+    "source": "IT之家",
+    "time": "12-24 22:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
@@ -85,10 +118,32 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
-    "url": "https://www.ithome.com/1/047/071.htm",
-    "source": "IT之家",
-    "time": "12-24 18:09",
+    "title": "当AI大模型被重新定价：云知声发布U2，迎来「DeepSeek时刻」",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3c52ef4d45c796753771f63fb2f1&url=https%3a%2f%2fwww.36kr.com%2fp%2f3844393508047108&c=1734249635156306291&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-24 15:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "10 AI Trends That Defined 2026 And Reshaped The Tech Industry",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3c58df1e4ba197f94973b0ccbac2&url=https%3a%2f%2fwww.forbes.com%2fsites%2fjanakirammsv%2f2026%2f12%2f24%2f10-ai-trends-that-defined-2026-and-reshaped-the-tech-industry%2f&c=6517796262454215337&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-24 14:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "又一大模型发布，号称比肩Fable 5和Mythos",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3c52ef4d45c796753771f63fb2f1&url=https%3a%2f%2fwww.36kr.com%2fp%2f3864299699000581&c=16294814618380031434&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-24 11:22",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -119,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "OpenAI推Voyager计划，开放未发布大模型GPT-Ada",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d306c08614efc91d61ecb0bcadccd&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fopenai%25E6%258E%25A8voyager%25E8%25AE%25A1%25E5%2588%2592-%25E5%25BC%2580%25E6%2594%25BE%25E6%259C%25AA%25E5%258F%2591%25E5%25B8%2583%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bgpt-ada%2far-AA2kfrS1&c=3501978059255525921&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3c52ef4d45c796753771f63fb2f1&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fopenai%25E6%258E%25A8voyager%25E8%25AE%25A1%25E5%2588%2592-%25E5%25BC%2580%25E6%2594%25BE%25E6%259C%25AA%25E5%258F%2591%25E5%25B8%2583%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258Bgpt-ada%2far-AA2kfrS1&c=3501978059255525921&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-24 06:57",
     "summary": "",
@@ -130,20 +185,9 @@
    {
     "beat": "AI/大模型",
     "title": "三项人工智能大模型国家标准发布 华为云参与多行业研制",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d306c08614efc91d61ecb0bcadccd&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E4%25B8%2589%25E9%25A1%25B9%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%259B%25BD%25E5%25AE%25B6%25E6%25A0%2587%25E5%2587%2586%25E5%258F%2591%25E5%25B8%2583-%25E5%258D%258E%25E4%25B8%25BA%25E4%25BA%2591%25E5%258F%2582%25E4%25B8%258E%25E5%25A4%259A%25E8%25A1%258C%25E4%25B8%259A%25E7%25A0%2594%25E5%2588%25B6%2far-AA2kfmKo&c=3876120939880796418&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3c52ef4d45c796753771f63fb2f1&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E4%25B8%2589%25E9%25A1%25B9%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%259B%25BD%25E5%25AE%25B6%25E6%25A0%2587%25E5%2587%2586%25E5%258F%2591%25E5%25B8%2583-%25E5%258D%258E%25E4%25B8%25BA%25E4%25BA%2591%25E5%258F%2582%25E4%25B8%258E%25E5%25A4%259A%25E8%25A1%258C%25E4%25B8%259A%25E7%25A0%2594%25E5%2588%25B6%2far-AA2kfmKo&c=3876120939880796418&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-24 06:33",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "谷歌、三星AI眼镜上市不足两周迎来第二次固件更新",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d306d1f7140b48c5751691dafda38&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119355414_549351&c=15953606086003735485&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 04:12",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -172,61 +216,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "35亿理财风波发酵之际，宇树科技正忙着拓展地方“朋友圈”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d30720d884b1b8b8ad7e35b617823&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f5952915705%2f162d248f906703vcxn&c=6534795855623751632&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 14:22",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "12月24日机器人概念股大面积涨停，主力净流入超65亿元",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d30720d884b1b8b8ad7e35b617823&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f1750070171%2f684ff39b04001jhde&c=5717803402205421418&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 14:12",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "宇树进汽配产线 华新精科机器人收入不足0.6%",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d30720d884b1b8b8ad7e35b617823&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261224%2fc683224854.shtml&c=17848811754885688408&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 11:38",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "宇树科技涨幅扩大至11% 市值重上3000亿",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d30720d884b1b8b8ad7e35b617823&url=https%3a%2f%2f3g.china.com%2fact%2fnews%2f10000169%2f20261224%2f50080677.html&c=4985643785767231453&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 11:05",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "A股异动丨人形机器人概念股集体上涨，绿的谐波涨超7%，宇树科技涨超3%",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d30720d884b1b8b8ad7e35b617823&url=https%3a%2f%2fwww.gelonghui.com%2fnews%2f5384387&c=8451850177097309051&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 01:48",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "无人驾驶/低空/智慧出行": [
@@ -244,6 +233,28 @@
   ],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "动视：《现代战争 4》为《使命召唤》系列游戏带来显著增长",
+    "url": "https://www.ithome.com/1/047/228.htm",
+    "source": "IT之家",
+    "time": "12-24 23:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Saber Interactive：《星球大战：旧共和国武士 重制版》游戏首发不会加入 XGP",
+    "url": "https://www.ithome.com/1/047/222.htm",
+    "source": "IT之家",
+    "time": "12-24 22:43",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "荣耀 WIN H7 游戏本 2026 新增酷睿 Ultra 7 251HX + RTX 5060 焕新版，11099 元",
@@ -280,7 +291,7 @@
    {
     "beat": "游戏/电竞/平台公司",
     "title": "腾讯混元再传裁员风波，模型算法、Agent等岗位仍在持续招聘",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d306c08614efc91d61ecb0bcadccd&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612243963254425.html&c=11860927402844322925&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3c52ef4d45c796753771f63fb2f1&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612243963254425.html&c=11860927402844322925&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-24 13:42",
     "summary": "",
@@ -320,17 +331,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "腾讯混元Hy4.1 flash模型正式发布：提速25% 更快更强不涨价",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d306c08614efc91d61ecb0bcadccd&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2f%25E8%2585%25BE%25E8%25AE%25AF%25E6%25B7%25B7%25E5%2585%2583hy41-flash%25E6%25A8%25A1%25E5%259E%258B%25E6%25AD%25A3%25E5%25BC%258F%25E5%258F%2591%25E5%25B8%2583-%25E6%258F%2590%25E9%2580%259F25-%25E6%259B%25B4%25E5%25BF%25AB%25E6%259B%25B4%25E5%25BC%25BA%25E4%25B8%258D%25E6%25B6%25A8%25E4%25BB%25B7%2far-AA2kfhFV&c=8994403246667727808&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 05:58",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": [
@@ -353,7 +353,7 @@
    "IT之家(60)",
    "GameLook(14)",
    "HackerNews(6)",
-   "Bing新闻(16)"
+   "Bing新闻(14)"
   ],
   "fail": [
    "36氪(no entries)"
