@@ -2,10 +2,54 @@
  "id": "2026-12-24-wubao",
  "title": "线口监测午报 · 2026年12月24日(周四)",
  "shift": "午报",
- "date": "2026-12-24 14:14",
+ "date": "2026-12-24 15:27",
  "docx": "../briefings/线口监测午报-2026-12-24.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+    "url": "https://www.ithome.com/1/046/864.htm",
+    "source": "IT之家",
+    "time": "12-24 14:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%",
+    "url": "https://www.ithome.com/1/046/859.htm",
+    "source": "IT之家",
+    "time": "12-24 14:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 欲让 ChatGPT Dot 成为安卓手机默认助手，长按电源键即可唤醒",
+    "url": "https://www.ithome.com/1/046/822.htm",
+    "source": "IT之家",
+    "time": "12-24 14:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
+    "url": "https://www.ithome.com/1/046/812.htm",
+    "source": "IT之家",
+    "time": "12-24 13:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395",
@@ -115,130 +159,20 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Epic CEO 斯威尼自曝趁圣诞假期研究“氛围数学”，尝试用 AI 攻克难题",
-    "url": "https://www.ithome.com/1/046/672.htm",
-    "source": "IT之家",
-    "time": "12-24 10:34",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
-    "url": "https://www.ithome.com/1/046/671.htm",
-    "source": "IT之家",
-    "time": "12-24 10:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "剧情丑化奥尔特曼，亚马逊放弃发行 OpenAI 题材电影《Artificial》内幕曝光",
-    "url": "https://www.ithome.com/1/046/670.htm",
-    "source": "IT之家",
-    "time": "12-24 10:25",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "案例太真！巨人CDO朱永明：AI数字员工涌入公司，如何熬过混乱构建新秩序？",
-    "url": "http://www.gamelook.com.cn/2026/12/609417/",
-    "source": "GameLook",
-    "time": "12-24 10:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么",
-    "url": "https://www.ithome.com/1/046/663.htm",
-    "source": "IT之家",
-    "time": "12-24 09:59",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "鹰角开拓芯投资总监：每年看上千项目，AI时代“厉害的人会更厉害”！",
-    "url": "http://www.gamelook.com.cn/2026/12/609412/",
-    "source": "GameLook",
-    "time": "12-24 09:52",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI 掀起华尔街“冰火两重天”：顶尖交易员狂涨薪，初级分析师饭碗难保",
-    "url": "https://www.ithome.com/1/046/660.htm",
-    "source": "IT之家",
-    "time": "12-24 09:42",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了",
-    "url": "https://www.ithome.com/1/046/656.htm",
-    "source": "IT之家",
-    "time": "12-24 09:31",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "曝 OPPO 阔折叠新机“云雀”已试产：北斗卫星通信加持，还有“AI 新玩法”",
-    "url": "https://www.ithome.com/1/046/653.htm",
-    "source": "IT之家",
-    "time": "12-24 09:24",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放",
-    "url": "https://www.ithome.com/1/046/651.htm",
-    "source": "IT之家",
-    "time": "12-24 09:15",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "日本 AI 翻译公司 MetaReal 发布最严“工作禁令”：员工只能干三件事，其余所有工作都让 AI 来做",
-    "url": "https://www.ithome.com/1/046/647.htm",
-    "source": "IT之家",
-    "time": "12-24 09:10",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物",
+    "url": "https://www.ithome.com/1/046/913.htm",
+    "source": "IT之家",
+    "time": "12-24 15:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "机器人/AI硬件",
     "title": "“追觅系”机器人公司魔法原子否认“被变卖”传闻：相关报道信息不实，按既定规划推进融资工作",
@@ -276,6 +210,17 @@
   "无人驾驶/低空/智慧出行": [
    {
     "beat": "无人驾驶/低空/智慧出行",
+    "title": "NASA MoonFall 月球无人机进展：2028 年底前赴月球南极侦察，将飞越宇航员与巡视器无法抵达地形",
+    "url": "https://www.ithome.com/1/046/918.htm",
+    "source": "IT之家",
+    "time": "12-24 15:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
     "title": "奥迪与 CARIAD 获德国 L4 级高速自动驾驶测试许可：最高时速 130 公里、接管时间最长 120 秒",
     "url": "https://www.ithome.com/1/046/677.htm",
     "source": "IT之家",
@@ -286,8 +231,42 @@
     "angle": ""
    }
   ],
-  "电商/直播/即时零售": [],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器",
+    "url": "https://www.ithome.com/1/046/899.htm",
+    "source": "IT之家",
+    "time": "12-24 15:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Dark Project 公布 Eteron 游戏头戴无线耳机：30mm + 50mm 双单元",
+    "url": "https://www.ithome.com/1/046/826.htm",
+    "source": "IT之家",
+    "time": "12-24 14:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
+    "url": "https://www.ithome.com/1/046/823.htm",
+    "source": "IT之家",
+    "time": "12-24 14:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "2441 个仓库被下架：Take-Two 打压民间《GTA6》游戏 PC 移植，开发者火速转移阵地继续更新",
@@ -331,20 +310,43 @@
     "grade": "C",
     "local": false,
     "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "商务部：今年以旧换新带动相关商品销售超 2.4 万亿元，明年将优化消费品以旧换新实施机制",
+    "url": "https://www.ithome.com/1/046/916.htm",
+    "source": "IT之家",
+    "time": "12-24 15:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
    },
    {
-    "beat": "游戏/电竞/平台公司",
-    "title": "米哈游UE5旗舰定名《雨之城》，都市开放世界“压轴之作”挑战有多大？",
-    "url": "http://www.gamelook.com.cn/2026/12/609400/",
-    "source": "GameLook",
-    "time": "12-24 09:48",
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，国补价 4799 元起",
+    "url": "https://www.ithome.com/1/046/914.htm",
+    "source": "IT之家",
+    "time": "12-24 15:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 发布：12000mAh 大电池，万米高空摔不坏，首销国补价 2379.15 元起",
+    "url": "https://www.ithome.com/1/046/870.htm",
+    "source": "IT之家",
+    "time": "12-24 14:59",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
-  ],
-  "消费/以旧换新/新餐饮": []
+  ]
  },
  "flash": [],
  "stats": {
@@ -352,7 +354,7 @@
    "IT之家(60)",
    "GameLook(14)",
    "HackerNews(4)",
-   "Bing新闻(10)"
+   "Bing新闻(20)"
   ],
   "fail": [
    "36氪(no entries)"
