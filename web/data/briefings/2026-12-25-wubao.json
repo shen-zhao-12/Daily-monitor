@@ -2,10 +2,21 @@
  "id": "2026-12-25-wubao",
  "title": "线口监测午报 · 2026年12月25日(周五)",
  "shift": "午报",
- "date": "2026-12-25 22:40",
+ "date": "2026-12-25 23:38",
  "docx": "../briefings/线口监测午报-2026-12-25.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+    "url": "https://www.ithome.com/1/047/753.htm",
+    "source": "IT之家",
+    "time": "12-25 22:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "The Grug Brained Developer",
@@ -140,10 +151,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "怕掉队的传统眼镜们，集体上桌AI眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8076b31c45d69e8002c04cded672&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119572226_122647867&c=16505221714730729698&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-25 10:43",
+    "title": "字节下场 AI 3D模型生成！朱诗敏：Seed3D 3.0如何搞定3D美术资产生成？",
+    "url": "http://www.gamelook.com.cn/2026/12/609516/",
+    "source": "GameLook",
+    "time": "12-25 09:55",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -151,10 +162,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "字节下场 AI 3D模型生成！朱诗敏：Seed3D 3.0如何搞定3D美术资产生成？",
-    "url": "http://www.gamelook.com.cn/2026/12/609516/",
-    "source": "GameLook",
-    "time": "12-25 09:55",
+    "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8dea37d74e1285cee7f0832965a6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119927115_120500769&c=7303043877614177739&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-25 09:09",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -174,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜转向银发群体：从极客玩具到适老刚需",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8076b31c45d69e8002c04cded672&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119541352_335141&c=12244113998191525470&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8dea37d74e1285cee7f0832965a6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119541352_335141&c=12244113998191525470&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-25 08:29",
     "summary": "",
@@ -195,8 +206,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "面向科研，生物信息学大模型发布",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8de93c8a4d8a9394a4c6d6c42c22&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%2594%259F%25E7%2589%25A9%25E6%258A%2580%25E6%259C%25AF%2f%25E9%259D%25A2%25E5%2590%2591%25E7%25A7%2591%25E7%25A0%2594-%25E7%2594%259F%25E7%2589%25A9%25E4%25BF%25A1%25E6%2581%25AF%25E5%25AD%25A6%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2591%25E5%25B8%2583%2far-AA2ki5AX&c=16666405113965741355&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-24 22:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "阿姆斯特丹地方法院下令立即停止销售 Meta AI 眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8076b31c45d69e8002c04cded672&url=https%3a%2f%2fwww.unite.ai%2fzh-cn%2famsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales%2f&c=14479259603520050353&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8dea37d74e1285cee7f0832965a6&url=https%3a%2f%2fwww.unite.ai%2fzh-cn%2famsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales%2f&c=14479259603520050353&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-24 21:32",
     "summary": "",
@@ -206,30 +228,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "面板收入暴涨150%，被苹果抛弃的Micro LED，终于被「AI眼镜」救活了",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8076b31c45d69e8002c04cded672&url=https%3a%2f%2fwww.36kr.com%2fp%2f3679698434732809&c=7640452696620899177&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 15:04",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "当AI大模型被重新定价：云知声发布U2，迎来「DeepSeek时刻」",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8074179c4efebb90f5369131c798&url=https%3a%2f%2fwww.36kr.com%2fp%2f3844393508047108&c=1734249635156306291&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 15:03",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "在大模型训练主战场看见北京硬核力量",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8074179c4efebb90f5369131c798&url=https%3a%2f%2fnews.sina.com.cn%2fzx%2fgj%2f2026-12-24%2fdoc-inkfffwp7629388.shtml&c=15295481167611379309&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8de93c8a4d8a9394a4c6d6c42c22&url=https%3a%2f%2fnews.sina.com.cn%2fzx%2fgj%2f2026-12-24%2fdoc-inkfffwp7629388.shtml&c=15295481167611379309&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-24 13:53",
     "summary": "",
@@ -239,10 +239,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "The IBM mainframe: How it runs and why it survives (2023)",
-    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-    "source": "Hacker News",
-    "time": "12-24 11:58",
+    "title": "案例太真！巨人CDO朱永明：AI数字员工涌入公司，如何熬过混乱构建新秩序？",
+    "url": "http://www.gamelook.com.cn/2026/12/609417/",
+    "source": "GameLook",
+    "time": "12-24 10:00",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -250,29 +250,28 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "又一大模型发布，号称比肩Fable 5和Mythos",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8074179c4efebb90f5369131c798&url=https%3a%2f%2fwww.36kr.com%2fp%2f3864299699000581&c=16294814618380031434&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 11:22",
+    "title": "鹰角开拓芯投资总监：每年看上千项目，AI时代“厉害的人会更厉害”！",
+    "url": "http://www.gamelook.com.cn/2026/12/609412/",
+    "source": "GameLook",
+    "time": "12-24 09:52",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
-   }
-  ],
-  "机器人/AI硬件": [
+   },
    {
-    "beat": "机器人/AI硬件",
-    "title": "首开股份 宇树科技股权叙事 地产回款与净资产端验证",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e807b381745b8af28b37a5cbbbda9&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261225%2fc683292394.shtml&c=9423436118959937378&mkt=en-us",
+    "beat": "AI/大模型",
+    "title": "三项人工智能大模型国家标准发布 华为云参与多行业研制",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8de93c8a4d8a9394a4c6d6c42c22&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E4%25B8%2589%25E9%25A1%25B9%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%259B%25BD%25E5%25AE%25B6%25E6%25A0%2587%25E5%2587%2586%25E5%258F%2591%25E5%25B8%2583-%25E5%258D%258E%25E4%25B8%25BA%25E4%25BA%2591%25E5%258F%2582%25E4%25B8%258E%25E5%25A4%259A%25E8%25A1%258C%25E4%25B8%259A%25E7%25A0%2594%25E5%2588%25B6%2far-AA2kfmKo&c=3876120939880796418&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-25 02:43",
+    "time": "12-24 06:33",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
+  "机器人/AI硬件": [],
   "无人驾驶/低空/智慧出行": [],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
@@ -311,17 +310,6 @@
    },
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5",
-    "url": "https://www.ithome.com/1/047/572.htm",
-    "source": "IT之家",
-    "time": "12-25 16:42",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
     "title": "Steam 2026官方报告：玩家仅10%时间玩新游戏，两年下降33%；老游戏上升24%",
     "url": "http://www.gamelook.com.cn/2026/12/609494/",
     "source": "GameLook",
@@ -341,6 +329,17 @@
     "grade": "C",
     "local": false,
     "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "米哈游UE5旗舰定名《雨之城》，都市开放世界“压轴之作”挑战有多大？",
+    "url": "http://www.gamelook.com.cn/2026/12/609400/",
+    "source": "GameLook",
+    "time": "12-24 09:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": []
@@ -350,8 +349,8 @@
   "ok": [
    "IT之家(60)",
    "GameLook(14)",
-   "HackerNews(5)",
-   "Bing新闻(10)"
+   "HackerNews(4)",
+   "Bing新闻(8)"
   ],
   "fail": [
    "36氪(no entries)"
