@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-26-wubao",
+ "title": "线口监测午报 · 2026年12月26日(周六)",
+ "shift": "午报",
+ "date": "2026-12-26 14:00",
+ "docx": "../briefings/线口监测午报-2026-12-26.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+    "url": "https://www.ithome.com/1/047/824.htm",
+    "source": "IT之家",
+    "time": "12-26 12:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+    "url": "https://www.ithome.com/1/047/811.htm",
+    "source": "IT之家",
+    "time": "12-26 10:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
+    "url": "https://www.ithome.com/1/047/808.htm",
+    "source": "IT之家",
+    "time": "12-26 10:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+    "url": "https://www.ithome.com/1/047/806.htm",
+    "source": "IT之家",
+    "time": "12-26 10:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+    "url": "https://www.ithome.com/1/047/805.htm",
+    "source": "IT之家",
+    "time": "12-26 10:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+    "url": "https://www.ithome.com/1/047/801.htm",
+    "source": "IT之家",
+    "time": "12-26 09:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+    "url": "https://www.ithome.com/1/047/798.htm",
+    "source": "IT之家",
+    "time": "12-26 09:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+    "url": "https://www.ithome.com/1/047/796.htm",
+    "source": "IT之家",
+    "time": "12-26 09:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+    "url": "https://www.ithome.com/1/047/794.htm",
+    "source": "IT之家",
+    "time": "12-26 09:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+    "url": "https://www.ithome.com/1/047/791.htm",
+    "source": "IT之家",
+    "time": "12-26 09:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
+    "url": "https://www.ithome.com/1/047/780.htm",
+    "source": "IT之家",
+    "time": "12-26 08:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
+    "url": "https://www.ithome.com/1/047/776.htm",
+    "source": "IT之家",
+    "time": "12-26 07:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+    "url": "https://www.ithome.com/1/047/775.htm",
+    "source": "IT之家",
+    "time": "12-26 07:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+    "url": "https://www.ithome.com/1/047/774.htm",
+    "source": "IT之家",
+    "time": "12-26 07:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+    "url": "https://www.ithome.com/1/047/773.htm",
+    "source": "IT之家",
+    "time": "12-26 07:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+    "url": "https://www.ithome.com/1/047/771.htm",
+    "source": "IT之家",
+    "time": "12-26 07:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+    "url": "https://www.ithome.com/1/047/767.htm",
+    "source": "IT之家",
+    "time": "12-26 06:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox",
+    "source": "Hacker News",
+    "time": "12-26 04:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "source": "Hacker News",
+    "time": "12-26 03:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f57fafb02488cb915cc7fb9469e97&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-26%2fdoc-inkfksqh0726768.shtml&c=3331991778255621795&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 02:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+    "url": "https://www.ithome.com/1/047/790.htm",
+    "source": "IT之家",
+    "time": "12-26 09:14",
+    "summary": "",
+    "grade": "C",
+    "local": true,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+    "url": "https://www.ithome.com/1/047/770.htm",
+    "source": "IT之家",
+    "time": "12-26 07:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "导热硅脂厂商跨界造反无人机装置：射程 500 米、成本约 270 美元",
+    "url": "https://www.ithome.com/1/047/814.htm",
+    "source": "IT之家",
+    "time": "12-26 11:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 喜加一：第一人称心理恐怖游戏《The Seven Enchantments》免费领",
+    "url": "https://www.ithome.com/1/047/822.htm",
+    "source": "IT之家",
+    "time": "12-26 11:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Steam 喜加一：2D 像素风心理恐怖游戏《deep rabbit hole》下架前免费领",
+    "url": "https://www.ithome.com/1/047/793.htm",
+    "source": "IT之家",
+    "time": "12-26 09:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
+    "url": "https://www.ithome.com/1/047/781.htm",
+    "source": "IT之家",
+    "time": "12-26 08:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "GOG 喜加一：奇幻风格点击冒险游戏《Memoria》免费领",
+    "url": "https://www.ithome.com/1/047/779.htm",
+    "source": "IT之家",
+    "time": "12-26 08:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "开发者为《GTA 6》非官方 PC 项目推出 Faster Startup 模组，可将游戏启动时间缩短约 68%",
+    "url": "https://www.ithome.com/1/047/777.htm",
+    "source": "IT之家",
+    "time": "12-26 07:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
+    "url": "https://www.ithome.com/1/047/768.htm",
+    "source": "IT之家",
+    "time": "12-26 07:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起",
+    "url": "https://www.ithome.com/1/047/807.htm",
+    "source": "IT之家",
+    "time": "12-26 10:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(7)",
+   "HackerNews(6)",
+   "Bing新闻(6)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
