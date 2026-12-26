@@ -2,10 +2,32 @@
  "id": "2026-12-26-wubao",
  "title": "线口监测午报 · 2026年12月26日(周六)",
  "shift": "午报",
- "date": "2026-12-26 14:00",
+ "date": "2026-12-26 15:18",
  "docx": "../briefings/线口监测午报-2026-12-26.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+    "url": "https://www.ithome.com/1/047/888.htm",
+    "source": "IT之家",
+    "time": "12-26 15:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传",
+    "url": "https://www.ithome.com/1/047/886.htm",
+    "source": "IT之家",
+    "time": "12-26 14:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
@@ -129,72 +151,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-    "url": "https://www.ithome.com/1/047/776.htm",
-    "source": "IT之家",
-    "time": "12-26 07:54",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-    "url": "https://www.ithome.com/1/047/775.htm",
-    "source": "IT之家",
-    "time": "12-26 07:45",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
-    "url": "https://www.ithome.com/1/047/774.htm",
-    "source": "IT之家",
-    "time": "12-26 07:40",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-    "url": "https://www.ithome.com/1/047/773.htm",
-    "source": "IT之家",
-    "time": "12-26 07:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-    "url": "https://www.ithome.com/1/047/771.htm",
-    "source": "IT之家",
-    "time": "12-26 07:24",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
-    "url": "https://www.ithome.com/1/047/767.htm",
-    "source": "IT之家",
-    "time": "12-26 06:59",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
     "url": "https://github.com/daedlock/hyperbox",
     "source": "Hacker News",
@@ -218,9 +174,75 @@
    {
     "beat": "AI/大模型",
     "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f57fafb02488cb915cc7fb9469e97&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-26%2fdoc-inkfksqh0726768.shtml&c=3331991778255621795&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6a3e42c448c8ab264f388b800f10&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-26%2fdoc-inkfksqh0726768.shtml&c=3331991778255621795&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 02:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "source": "Hacker News",
+    "time": "12-26 02:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6a3f55eb4471a4df32bae230b40b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119927115_120500769&c=7303043877614177739&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-25 23:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "The Grug Brained Developer (2022)",
+    "url": "https://grugbrain.dev/",
+    "source": "Hacker News",
+    "time": "12-25 21:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "硬科技早报｜长鑫首次5亿回购；三星量产2nm手机芯片；一半AI眼镜产自东莞",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6a3f55eb4471a4df32bae230b40b&url=https%3a%2f%2fwww.guancha.cn%2fCaiJing%2f2026_12_26_914046.shtml&c=11598166206081840086&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-25 21:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI加速落地眼镜产业链，AI眼镜年底密集上新",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6a3f55eb4471a4df32bae230b40b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120091545_121720973&c=17268007620058151626&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-25 20:55",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜年底密集上新 价格打下来了 海外客人扎堆体验",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6a3f55eb4471a4df32bae230b40b&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261226%2f50088454.html&c=16600695649312857249&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-25 19:41",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -230,6 +252,17 @@
   "机器人/AI硬件": [
    {
     "beat": "机器人/AI硬件",
+    "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+    "url": "https://www.ithome.com/1/047/869.htm",
+    "source": "IT之家",
+    "time": "12-26 14:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
     "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
     "url": "https://www.ithome.com/1/047/790.htm",
     "source": "IT之家",
@@ -237,17 +270,6 @@
     "summary": "",
     "grade": "C",
     "local": true,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-    "url": "https://www.ithome.com/1/047/770.htm",
-    "source": "IT之家",
-    "time": "12-26 07:20",
-    "summary": "",
-    "grade": "C",
-    "local": false,
     "angle": ""
    }
   ],
@@ -279,6 +301,17 @@
    },
    {
     "beat": "游戏/电竞/平台公司",
+    "title": "腾讯 Hy3D+ Astra 6.3，我找到了性价比最高的 3D 游戏开发组合【附3个玩法】",
+    "url": "http://www.gamelook.com.cn/2026/12/609563/",
+    "source": "GameLook",
+    "time": "12-26 09:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
     "title": "Steam 喜加一：2D 像素风心理恐怖游戏《deep rabbit hole》下架前免费领",
     "url": "https://www.ithome.com/1/047/793.htm",
     "source": "IT之家",
@@ -294,39 +327,6 @@
     "url": "https://www.ithome.com/1/047/781.htm",
     "source": "IT之家",
     "time": "12-26 08:17",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "GOG 喜加一：奇幻风格点击冒险游戏《Memoria》免费领",
-    "url": "https://www.ithome.com/1/047/779.htm",
-    "source": "IT之家",
-    "time": "12-26 08:11",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "开发者为《GTA 6》非官方 PC 项目推出 Faster Startup 模组，可将游戏启动时间缩短约 68%",
-    "url": "https://www.ithome.com/1/047/777.htm",
-    "source": "IT之家",
-    "time": "12-26 07:59",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
-    "url": "https://www.ithome.com/1/047/768.htm",
-    "source": "IT之家",
-    "time": "12-26 07:07",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -351,7 +351,7 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(7)",
+   "GameLook(8)",
    "HackerNews(6)",
    "Bing新闻(6)"
   ],
