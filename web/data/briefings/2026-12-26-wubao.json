@@ -2,16 +2,38 @@
  "id": "2026-12-26-wubao",
  "title": "线口监测午报 · 2026年12月26日(周六)",
  "shift": "午报",
- "date": "2026-12-26 22:05",
+ "date": "2026-12-26 22:50",
  "docx": "../briefings/线口监测午报-2026-12-26.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+    "url": "https://www.ithome.com/1/047/982.htm",
+    "source": "IT之家",
+    "time": "12-26 22:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
     "url": "https://www.ithome.com/1/047/978.htm",
     "source": "IT之家",
     "time": "12-26 21:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Lost our home in Georgia to eminent domain for a data center",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "source": "Hacker News",
+    "time": "12-26 21:05",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -140,19 +162,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Meta智能眼镜在荷兰被禁 法院裁定涉及隐私与AI训练",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9ab6bba40a79dd7bac425d060c5&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2fmeta%25E6%2599%25BA%25E8%2583%25BD%25E7%259C%25BC%25E9%2595%259C%25E5%259C%25A8%25E8%258D%25B7%25E5%2585%25B0%25E8%25A2%25AB%25E7%25A6%2581-%25E6%25B3%2595%25E9%2599%25A2%25E8%25A3%2581%25E5%25AE%259A%25E6%25B6%2589%25E5%258F%258A%25E9%259A%2590%25E7%25A7%2581%25E4%25B8%258Eai%25E8%25AE%25AD%25E7%25BB%2583%2far-AA2kn5CS&c=1565510612202245947&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-26 11:45",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "AI加速落地眼镜产业链，AI眼镜年底密集上新",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9ab6bba40a79dd7bac425d060c5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120091545_121720973&c=17268007620058151626&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45d55c441fbba7441458dac1aa2&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120091545_121720973&c=17268007620058151626&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 10:55",
     "summary": "",
@@ -163,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜年底密集上新 价格打下来了 海外客人扎堆体验",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9ab6bba40a79dd7bac425d060c5&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261226%2f50088454.html&c=16600695649312857249&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45d55c441fbba7441458dac1aa2&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261226%2f50088454.html&c=16600695649312857249&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 09:40",
     "summary": "",
@@ -173,8 +184,30 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45d55c441fbba7441458dac1aa2&url=https%3a%2f%2fwww.chinanews.com%2fcj%2f2026%2f12-26%2f10755416.shtml&c=4866471905622983830&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 08:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "一天罚10万欧元：Meta智能眼镜在荷兰被禁售，路人录像也不能拿去训AI",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45d55c441fbba7441458dac1aa2&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120263742_123078645&c=18248919718497760042&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 07:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9a9d30f4a02ba32f9cf2c28e45c&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-26%2fdoc-inkfksqh0726768.shtml&c=3331991778255621795&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45bf5e64846b632ce95de2fca84&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-26%2fdoc-inkfksqh0726768.shtml&c=3331991778255621795&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 02:48",
     "summary": "",
@@ -196,7 +229,7 @@
    {
     "beat": "AI/大模型",
     "title": "数百名女性遭偷拍，荷兰对美国AI眼镜下禁令",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9ab6bba40a79dd7bac425d060c5&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261226A0CMNJ00&c=11466863159010827210&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45d55c441fbba7441458dac1aa2&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261226A0CMNJ00&c=11466863159010827210&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 02:08",
     "summary": "",
@@ -207,9 +240,9 @@
    {
     "beat": "AI/大模型",
     "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9ab6bba40a79dd7bac425d060c5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119927115_120500769&c=7303043877614177739&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45d55c441fbba7441458dac1aa2&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34788974&c=8821638185194518055&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-25 23:09",
+    "time": "12-26 01:46",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -229,7 +262,7 @@
    {
     "beat": "AI/大模型",
     "title": "全球每两副AI眼镜有一副产自东莞AI眼镜便宜了",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9ab6bba40a79dd7bac425d060c5&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fwbstock%2f2026-12-25%2fdoc-inkfknhx6353294.shtml&c=15991280622482159342&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd45d55c441fbba7441458dac1aa2&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fwbstock%2f2026-12-25%2fdoc-inkfknhx6353294.shtml&c=15991280622482159342&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-25 15:46",
     "summary": "",
@@ -265,17 +298,6 @@
     "url": "http://www.gamelook.com.cn/2026/12/609617/",
     "source": "GameLook",
     "time": "12-25 09:02",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "面向科研，生物信息学大模型发布",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fc9a9d30f4a02ba32f9cf2c28e45c&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E7%25A7%2591%25E5%25AD%25A6%2f%25E7%2594%259F%25E7%2589%25A9%25E5%25AD%25A6%2f%25E9%259D%25A2%25E5%2590%2591%25E7%25A7%2591%25E7%25A0%2594-%25E7%2594%259F%25E7%2589%25A9%25E4%25BF%25A1%25E6%2581%25AF%25E5%25AD%25A6%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%258F%2591%25E5%25B8%2583%2far-AA2ki5AX&c=12797177040822010586&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-24 22:21",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -328,7 +350,7 @@
   "ok": [
    "IT之家(60)",
    "GameLook(8)",
-   "HackerNews(5)",
+   "HackerNews(6)",
    "Bing新闻(8)"
   ],
   "fail": [
