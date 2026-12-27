@@ -2,10 +2,21 @@
  "id": "2026-12-27-wubao",
  "title": "线口监测午报 · 2026年12月27日(周日)",
  "shift": "午报",
- "date": "2026-12-27 13:52",
+ "date": "2026-12-27 15:17",
  "docx": "../briefings/线口监测午报-2026-12-27.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
+    "url": "https://www.ithome.com/1/048/119.htm",
+    "source": "IT之家",
+    "time": "12-27 14:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应",
@@ -96,30 +107,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-    "url": "https://www.ithome.com/1/047/995.htm",
-    "source": "IT之家",
-    "time": "12-27 07:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
-    "url": "https://www.ithome.com/1/047/993.htm",
-    "source": "IT之家",
-    "time": "12-27 06:44",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "美国AI大模型拿走全球93%收入 中国大模型仅5%",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a79f88d74438be6b4d4a4702d67f&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063326.html&c=9729580952548032800&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bbafa3a647d2a567ccdd699b44d2&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063326.html&c=9729580952548032800&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 01:37",
     "summary": "",
@@ -152,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜年底密集上新：显示类价格下探至2000元以内",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a1b2004fa58a740f242f01f61d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120284278_447547&c=17013098802974030634&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bbb0c70a4fed80429d196be3540b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120284278_447547&c=17013098802974030634&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 00:14",
     "summary": "",
@@ -162,21 +151,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
-    "url": "https://www.ithome.com/1/047/989.htm",
-    "source": "IT之家",
-    "time": "12-26 23:04",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-    "url": "https://www.ithome.com/1/047/988.htm",
-    "source": "IT之家",
-    "time": "12-26 23:03",
+    "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bbb0c70a4fed80429d196be3540b&url=https%3a%2f%2fnews.sina.cn%2fminsheng%2f2026-12-27%2fdetail-inkfpstm5347003.d.html%3fvt%3d4&c=4827326346063572479&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 19:12",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -185,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜公司破产，估值4.5亿，连5万元服务器费都交不起",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a1b2004fa58a740f242f01f61d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120362005_122407853&c=1528906842386055643&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bbb0c70a4fed80429d196be3540b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120362005_122407853&c=1528906842386055643&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 18:06",
     "summary": "",
@@ -196,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a1b2004fa58a740f242f01f61d&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34788974&c=8821638185194518055&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bbb0c70a4fed80429d196be3540b&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34788974&c=8821638185194518055&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 15:45",
     "summary": "",
@@ -210,6 +188,17 @@
     "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
     "source": "Hacker News",
     "time": "12-26 14:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜年底密集上新 价格打下来了 海外客人扎堆体验",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bbb0c70a4fed80429d196be3540b&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261226%2f50088454.html&c=16600695649312857249&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 09:40",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -230,32 +219,10 @@
    },
    {
     "beat": "机器人/AI硬件",
-    "title": "一周大涨近40% 人形机器人“卖铲子”概念火了",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a0bdd8451da4ec32348a71e08f&url=https%3a%2f%2fwap.stockstar.com%2fdetail%2fIG2026122700001039&c=5704492516395128519&mkt=en-us",
+    "title": "宇树 G1-D 双臂人形机器人落地汽配工厂！具身智能打通多品种上下料柔性难题",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bbb5d6cd41d1b3c7bcbb9f5becc5&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f5952915705%2f162d248f906703vfuf&c=8095404353883449369&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-27 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "多只机器人概念股近期获得较多机构调研",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a0bdd8451da4ec32348a71e08f&url=https%3a%2f%2fwap.stockstar.com%2fdetail%2fIG2026122700001090&c=5861089433452734929&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a0bdd8451da4ec32348a71e08f&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612263965100563.html&c=11832732120386744309&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-26 14:36",
+    "time": "12-26 16:09",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -297,8 +264,31 @@
     "angle": ""
    }
   ],
-  "电商/直播/即时零售": [],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "挑战深圳–南宁全程 0 补能：鸿蒙智行享界 V8 纯电续航首测直播定档 12 月 28 日",
+    "url": "https://www.ithome.com/1/048/132.htm",
+    "source": "IT之家",
+    "time": "12-27 14:43",
+    "summary": "",
+    "grade": "C",
+    "local": true,
+    "angle": ""
+   }
+  ],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "华为鸿蒙 PC 开放侧载，《光环：战役进化》《魔兽争霸 3》等经典游戏上线开源软件网站",
+    "url": "https://www.ithome.com/1/048/110.htm",
+    "source": "IT之家",
+    "time": "12-27 14:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "开发者成功为破解版任天堂 Switch 2 带来 Steam 客户端，可通过 Wine 运行 Windows 版游戏",
@@ -323,10 +313,10 @@
    },
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
-    "url": "https://www.ithome.com/1/047/992.htm",
-    "source": "IT之家",
-    "time": "12-27 00:05",
+    "title": "腾讯 Hy3D+ Astra 6.3，我找到了性价比最高的 3D 游戏开发组合【附3个玩法】",
+    "url": "http://www.gamelook.com.cn/2026/12/609563/",
+    "source": "GameLook",
+    "time": "12-26 09:47",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -334,6 +324,17 @@
    }
   ],
   "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "AOC 推出“Q27G41HE”27 英寸显示器：2K 210Hz 超频，841 元（国补后 799 元）",
+    "url": "https://www.ithome.com/1/048/106.htm",
+    "source": "IT之家",
+    "time": "12-27 13:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "消费/以旧换新/新餐饮",
     "title": "盛色推出“S63Q”23.8 英寸显示器：2K 260Hz 超频 + 圆偏光技术，1101 元（国补后 919 元）",
@@ -351,12 +352,12 @@
  "stats": {
   "ok": [
    "IT之家(60)",
+   "GameLook(1)",
    "HackerNews(4)",
-   "Bing新闻(11)"
+   "Bing新闻(9)"
   ],
   "fail": [
-   "36氪(no entries)",
-   "GameLook(HTTP 502)"
+   "36氪(no entries)"
   ]
  }
 }
