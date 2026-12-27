@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-27-wubao",
+ "title": "线口监测午报 · 2026年12月27日(周日)",
+ "shift": "午报",
+ "date": "2026-12-27 13:52",
+ "docx": "../briefings/线口监测午报-2026-12-27.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应",
+    "url": "https://www.ithome.com/1/048/100.htm",
+    "source": "IT之家",
+    "time": "12-27 12:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
+    "url": "https://www.ithome.com/1/048/036.htm",
+    "source": "IT之家",
+    "time": "12-27 10:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+    "url": "https://www.ithome.com/1/048/031.htm",
+    "source": "IT之家",
+    "time": "12-27 10:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
+    "url": "https://www.ithome.com/1/048/027.htm",
+    "source": "IT之家",
+    "time": "12-27 10:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+    "url": "https://www.ithome.com/1/048/023.htm",
+    "source": "IT之家",
+    "time": "12-27 09:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项",
+    "url": "https://www.ithome.com/1/048/017.htm",
+    "source": "IT之家",
+    "time": "12-27 09:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造",
+    "url": "https://www.ithome.com/1/048/015.htm",
+    "source": "IT之家",
+    "time": "12-27 09:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+    "url": "https://www.ithome.com/1/048/014.htm",
+    "source": "IT之家",
+    "time": "12-27 08:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+    "url": "https://www.ithome.com/1/047/995.htm",
+    "source": "IT之家",
+    "time": "12-27 07:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+    "url": "https://www.ithome.com/1/047/993.htm",
+    "source": "IT之家",
+    "time": "12-27 06:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国AI大模型拿走全球93%收入 中国大模型仅5%",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a79f88d74438be6b4d4a4702d67f&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063326.html&c=9729580952548032800&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-27 01:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "source": "Hacker News",
+    "time": "12-27 01:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "Hacker News",
+    "time": "12-27 00:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜年底密集上新：显示类价格下探至2000元以内",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a1b2004fa58a740f242f01f61d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120284278_447547&c=17013098802974030634&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-27 00:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+    "url": "https://www.ithome.com/1/047/989.htm",
+    "source": "IT之家",
+    "time": "12-26 23:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+    "url": "https://www.ithome.com/1/047/988.htm",
+    "source": "IT之家",
+    "time": "12-26 23:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜公司破产，估值4.5亿，连5万元服务器费都交不起",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a1b2004fa58a740f242f01f61d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120362005_122407853&c=1528906842386055643&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 18:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a1b2004fa58a740f242f01f61d&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34788974&c=8821638185194518055&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 15:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "source": "Hacker News",
+    "time": "12-26 14:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+    "url": "https://www.ithome.com/1/048/097.htm",
+    "source": "IT之家",
+    "time": "12-27 12:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "一周大涨近40% 人形机器人“卖铲子”概念火了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a0bdd8451da4ec32348a71e08f&url=https%3a%2f%2fwap.stockstar.com%2fdetail%2fIG2026122700001039&c=5704492516395128519&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-27 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "多只机器人概念股近期获得较多机构调研",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a0bdd8451da4ec32348a71e08f&url=https%3a%2f%2fwap.stockstar.com%2fdetail%2fIG2026122700001090&c=5861089433452734929&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-27 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a7a0bdd8451da4ec32348a71e08f&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612263965100563.html&c=11832732120386744309&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 14:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "比亚迪天神之眼 C 搭载车辆超 300 万辆，消息称该系统将迎智驾体验 OTA 大升级",
+    "url": "https://www.ithome.com/1/048/078.htm",
+    "source": "IT之家",
+    "time": "12-27 11:53",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "奕境 X9 首批纯电版试驾车官宣到店：覆盖全国 55 城，标配华为乾崑智驾 ADS 5",
+    "url": "https://www.ithome.com/1/048/044.htm",
+    "source": "IT之家",
+    "time": "12-27 11:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "Waymo 无人驾驶出租车再成窃贼“跑路专车”，美国旧金山今年已发生至少两起",
+    "url": "https://www.ithome.com/1/048/011.htm",
+    "source": "IT之家",
+    "time": "12-27 08:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "开发者成功为破解版任天堂 Switch 2 带来 Steam 客户端，可通过 Wine 运行 Windows 版游戏",
+    "url": "https://www.ithome.com/1/048/028.htm",
+    "source": "IT之家",
+    "time": "12-27 10:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "索尼实体游戏营销翻车后，任天堂晒出相隔 28 年的两份《塞尔达传说》圣诞礼物",
+    "url": "https://www.ithome.com/1/048/002.htm",
+    "source": "IT之家",
+    "time": "12-27 07:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+    "url": "https://www.ithome.com/1/047/992.htm",
+    "source": "IT之家",
+    "time": "12-27 00:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "盛色推出“S63Q”23.8 英寸显示器：2K 260Hz 超频 + 圆偏光技术，1101 元（国补后 919 元）",
+    "url": "https://www.ithome.com/1/048/033.htm",
+    "source": "IT之家",
+    "time": "12-27 10:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "HackerNews(4)",
+   "Bing新闻(11)"
+  ],
+  "fail": [
+   "36氪(no entries)",
+   "GameLook(HTTP 502)"
+  ]
+ }
+}
