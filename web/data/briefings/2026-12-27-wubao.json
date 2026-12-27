@@ -2,10 +2,21 @@
  "id": "2026-12-27-wubao",
  "title": "线口监测午报 · 2026年12月27日(周日)",
  "shift": "午报",
- "date": "2026-12-27 22:26",
+ "date": "2026-12-27 23:15",
  "docx": "../briefings/线口监测午报-2026-12-27.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+    "url": "https://www.ithome.com/1/048/260.htm",
+    "source": "IT之家",
+    "time": "12-27 22:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
@@ -141,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "2027年，AI眼镜的牌桌上还能剩下几家？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31202dbe6b46b2a01a9e4a6c32491a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120566565_100141055&c=3867235831369230815&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312b9dd61448fdaaefac4cb7162585&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120566565_100141055&c=3867235831369230815&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 07:07",
     "summary": "",
@@ -151,19 +162,8 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31202dbe6b46b2a01a9e4a6c32491a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120531916_250147&c=2750403637902434831&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 03:31",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "美国AI大模型拿走全球93%收入 中国大模型仅5%",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31202bb17c45a5a801c3ec3909fe09&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063326.html&c=9729580952548032800&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312b9c91674a4f88ed6f7d4234d5fa&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063326.html&c=9729580952548032800&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 01:37",
     "summary": "",
@@ -184,6 +184,17 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "AI眼镜年底密集上新：显示类价格下探至2000元以内",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312b9dd61448fdaaefac4cb7162585&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120284278_447547&c=17013098802974030634&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-27 00:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
     "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
     "source": "Hacker News",
@@ -196,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜年底密集上新 价格打下来了 海外客人扎堆体验",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31202dbe6b46b2a01a9e4a6c32491a&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261226%2f50088454.html&c=16600695649312857249&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312b9dd61448fdaaefac4cb7162585&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261226%2f50088454.html&c=16600695649312857249&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 09:40",
     "summary": "",
@@ -206,8 +217,19 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "AI眼镜年底密集上新 价格打下来了",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312b9dd61448fdaaefac4cb7162585&url=http%3a%2f%2fwww.ce.cn%2fxwzx%2fgnsz%2fgdxw%2f202612%2ft20261226_3342991.shtml&c=2604179800458826626&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-26 07:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31202bb17c45a5a801c3ec3909fe09&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-26%2fdoc-inkfksqh0726768.shtml&c=3331991778255621795&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312b9c91674a4f88ed6f7d4234d5fa&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-26%2fdoc-inkfksqh0726768.shtml&c=3331991778255621795&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-26 02:48",
     "summary": "",
@@ -234,17 +256,6 @@
     "url": "https://www.ithome.com/1/048/206.htm",
     "source": "IT之家",
     "time": "12-27 17:23",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "宇树 G1-D 双臂人形机器人落地汽配工厂！具身智能打通多品种上下料柔性难题",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31203266d34261a907d272bf7f83f2&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f5952915705%2f162d248f906703vfuf&c=8095404353883449369&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-26 16:09",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -310,17 +321,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "消费/以旧换新/新餐饮",
-    "title": "中国财政部2027年扩大支出 能否带动经济和消费？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312030324a4b08863d649f67142019&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063336.html&c=6933433578282657905&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 03:14",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ]
  },
@@ -330,7 +330,7 @@
    "IT之家(60)",
    "GameLook(1)",
    "HackerNews(5)",
-   "Bing新闻(8)"
+   "Bing新闻(6)"
   ],
   "fail": [
    "36氪(no entries)"
