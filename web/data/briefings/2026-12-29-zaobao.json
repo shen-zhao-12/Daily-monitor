@@ -2,7 +2,7 @@
  "id": "2026-12-29-zaobao",
  "title": "线口监测早报 · 2026年12月29日(周二)",
  "shift": "早报",
- "date": "2026-12-29 01:39",
+ "date": "2026-12-29 02:54",
  "docx": "../briefings/线口监测早报-2026-12-29.docx",
  "sections": {
   "AI/大模型": [
@@ -118,6 +118,17 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "明年的牌桌上的AI眼镜，还能坐下几家？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b063584d4cbebbdd123dfa695783&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120988088_120231872&c=2415303979973288148&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-28 18:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "国办印发科学素质实施方案：2030 年公民具备科学素质比例达 22%，加强中小学 AI 教育",
     "url": "https://www.ithome.com/1/048/615.htm",
     "source": "IT之家",
@@ -129,10 +140,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Archer Aviation Main Value Is Insitu, eVTOL Is Far Behind",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee938c2491aa2dc1ac9502558b5&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980632-archer-aviation-main-value-is-insitu-evtol-is-far-behind&c=6899559345444509112&mkt=en-us",
+    "title": "半两财经丨AI运动眼镜“能拍会剪”？1月8日来北青新年市集体验",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b063584d4cbebbdd123dfa695783&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261228A0DX9100&c=16183874232989067940&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-28 17:28",
+    "time": "12-28 17:08",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -140,10 +151,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "雷鸟CEO李宏伟怒怼同行背后，资本究竟该如何给AI眼镜定价？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee817c14c589f19f79c252b936b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261228A0DWCW00&c=15660176371402127490&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-28 17:07",
+    "title": "US launches airstrikes on Cuba",
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "source": "Hacker News",
+    "time": "12-28 15:39",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -152,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee723674c96b74be7dbb04e913a&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8zDpzarhum5&c=15860825950937332851&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b061b11e4d27b2310ce0e9658dea&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8zDpzarhum5&c=15860825950937332851&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-28 13:15",
     "summary": "",
@@ -163,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "山东垂域大模型发展观察",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee723674c96b74be7dbb04e913a&url=https%3a%2f%2fwww.news.cn%2fpolitics%2f20261228%2f60fa16b4d43546b893f475025611f102%2fc.html&c=7456780716716386857&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b061b11e4d27b2310ce0e9658dea&url=https%3a%2f%2fwww.news.cn%2fpolitics%2f20261228%2f60fa16b4d43546b893f475025611f102%2fc.html&c=7456780716716386857&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-28 09:49",
     "summary": "",
@@ -174,7 +185,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜店开进南京重奢商场，背后是95后“创二代”牵线；无锡常州苏州镇江等押注智能硬件赛道",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee817c14c589f19f79c252b936b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121022621_121443483&c=4571057851367311195&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b063584d4cbebbdd123dfa695783&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121022621_121443483&c=4571057851367311195&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-28 06:04",
     "summary": "",
@@ -184,43 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "全球AI大模型周调用量榜单出炉：TOP 5中国占四席! DeepSeek占调用量半壁江山，腾讯Hy4.1 Flash冲进前三",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee723674c96b74be7dbb04e913a&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E5%2585%25A8%25E7%2590%2583ai%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%2591%25A8%25E8%25B0%2583%25E7%2594%25A8%25E9%2587%258F%25E6%25A6%259C%25E5%258D%2595%25E5%2587%25BA%25E7%2582%2589-top-5%25E4%25B8%25AD%25E5%259B%25BD%25E5%258D%25A0%25E5%259B%259B%25E5%25B8%25AD-deepseek%25E5%258D%25A0%25E8%25B0%2583%25E7%2594%25A8%25E9%2587%258F%25E5%258D%258A%25E5%25A3%2581%25E6%25B1%259F%25E5%25B1%25B1-%25E8%2585%25BE%25E8%25AE%25AFhy4-1-flash%25E5%2586%25B2%25E8%25BF%259B%25E5%2589%258D%25E4%25B8%2589%2far-AA2krq90&c=18116039284491146580&mkt=en-us",
+    "title": "机器人量产、智能体爆发、算力扩容……AI正全方位重塑你我生活",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b068acc1474d83136efcbdd6dfb4&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f1958132051%2f74b6b95300102c2de&c=10081750135867920762&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-28 02:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI LEGISLATION: China Submits Draft Artificial Intelligence Law For First Review",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee768ea4446b7a82deab0a31600&url=https%3a%2f%2fwww.theyeshivaworld.com%2fnews%2fgeneral%2f2642331%2fai-legislation-china-submits-draft-artificial-intelligence-law-for-first-review.html&c=16201374758762947055&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-28 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee817c14c589f19f79c252b936b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120531916_250147&c=2750403637902434831&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 17:31",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "2027年，AI眼镜的牌桌上还能剩下几家?",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329ee817c14c589f19f79c252b936b&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f2027%25E5%25B9%25B4-ai%25E7%259C%25BC%25E9%2595%259C%25E7%259A%2584%25E7%2589%258C%25E6%25A1%258C%25E4%25B8%258A%25E8%25BF%2598%25E8%2583%25BD%25E5%2589%25A9%25E4%25B8%258B%25E5%2587%25A0%25E5%25AE%25B6%2far-AA2kpkif&c=453138139771339465&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 12:00",
+    "time": "12-27 16:22",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -299,15 +277,49 @@
     "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": []
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "2027年“国补”政策如何优化？专家建议支持范围应有进有退",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b066c55742f3a3a5fb00d1844787&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612283965512697.html&c=17475979737036922826&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-28 11:42",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "明年“国补”政策将如何优化、让资金花得更有效？专家热议",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b066c55742f3a3a5fb00d1844787&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612283965916848.html&c=12869752644763139099&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-28 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "中国财政部2027年扩大支出 能否带动经济和消费？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32b066c55742f3a3a5fb00d1844787&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063336.html&c=6933433578282657905&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-27 03:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
  },
  "flash": [],
  "stats": {
   "ok": [
    "IT之家(60)",
    "GameLook(7)",
-   "HackerNews(1)",
-   "Bing新闻(12)"
+   "HackerNews(2)",
+   "Bing新闻(10)"
   ],
   "fail": [
    "36氪(no entries)"
