@@ -2,10 +2,87 @@
  "id": "2026-12-28-wubao",
  "title": "线口监测午报 · 2026年12月28日(周一)",
  "shift": "午报",
- "date": "2026-12-28 14:46",
+ "date": "2026-12-28 16:12",
  "docx": "../briefings/线口监测午报-2026-12-28.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 总裁布罗克曼：使用 Skydive 就是活在未来",
+    "url": "https://www.ithome.com/1/048/496.htm",
+    "source": "IT之家",
+    "time": "12-28 15:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "三星 Galaxy S23 Ultra 国行版推送 One UI 9.0 版本：盖乐世 AI 升级，三星健康焕新",
+    "url": "https://www.ithome.com/1/048/466.htm",
+    "source": "IT之家",
+    "time": "12-28 15:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "魅族 AI 小方块定位“手机之外的第二随身设备”：4 英寸四边等宽小方屏，背面 Unibody 一体式设计",
+    "url": "https://www.ithome.com/1/048/462.htm",
+    "source": "IT之家",
+    "time": "12-28 15:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 芯片涨价催生“内鬼”盗窃潮，SK 海力士合作商员工偷走 1.7 亿韩元存储卡获刑后已上诉",
+    "url": "https://www.ithome.com/1/048/457.htm",
+    "source": "IT之家",
+    "time": "12-28 15:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收",
+    "url": "https://www.ithome.com/1/048/454.htm",
+    "source": "IT之家",
+    "time": "12-28 14:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "魅族 AI 小方块开启预约，1 月 6 日发布",
+    "url": "https://www.ithome.com/1/048/428.htm",
+    "source": "IT之家",
+    "time": "12-28 14:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统",
+    "url": "https://www.ithome.com/1/048/427.htm",
+    "source": "IT之家",
+    "time": "12-28 14:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
@@ -30,61 +107,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元",
-    "url": "https://www.ithome.com/1/048/344.htm",
-    "source": "IT之家",
-    "time": "12-28 11:09",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "网友让 AI 解决马桶水溅屁股难题，图纸坐标已开源",
-    "url": "https://www.ithome.com/1/048/338.htm",
-    "source": "IT之家",
-    "time": "12-28 11:04",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
-    "url": "https://www.ithome.com/1/048/330.htm",
-    "source": "IT之家",
-    "time": "12-28 10:38",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故",
-    "url": "https://www.ithome.com/1/048/321.htm",
-    "source": "IT之家",
-    "time": "12-28 10:16",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
-    "url": "https://www.ithome.com/1/048/318.htm",
-    "source": "IT之家",
-    "time": "12-28 10:08",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "AI in 2050: Three obsessions and a utopia",
     "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
     "source": "Hacker News",
@@ -96,8 +118,41 @@
    },
    {
     "beat": "AI/大模型",
+    "title": "大模型进入执行阶段：企业真正缺的不是更多智能体",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219f87c9d49799ca86df77caa5422&url=https%3a%2f%2fwww.huxiu.com%2farticle%2f4917610.html&c=9703174288870799439&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-28 08:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "千问AI硬件新品将亮相CES 2027",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219f9f9fc43868c155306ac444206&url=https%3a%2f%2fwww.36kr.com%2fnewsflashes%2f4131386444162568&c=12973921964897392998&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-28 08:12",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Hyundai Motor Robotics, Autonomous Driving Hopes Stir ETFs; Weekly Returns Up 15%",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219facb184105822a12d141e16d52&url=https%3a%2f%2fwww.news1.kr%2fen%2feconomy%2f1000024223&c=16151899030878821608&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-28 07:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
     "title": "全球AI大模型周调用量榜单出炉：TOP 5中国占四席! DeepSeek占调用量半壁江山，腾讯Hy4.1 Flash冲进前三",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205d9df94409cba47a927d91603e0&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E5%2585%25A8%25E7%2590%2583ai%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%2591%25A8%25E8%25B0%2583%25E7%2594%25A8%25E9%2587%258F%25E6%25A6%259C%25E5%258D%2595%25E5%2587%25BA%25E7%2582%2589-top-5%25E4%25B8%25AD%25E5%259B%25BD%25E5%258D%25A0%25E5%259B%259B%25E5%25B8%25AD-deepseek%25E5%258D%25A0%25E8%25B0%2583%25E7%2594%25A8%25E9%2587%258F%25E5%258D%258A%25E5%25A3%2581%25E6%25B1%259F%25E5%25B1%25B1-%25E8%2585%25BE%25E8%25AE%25AFhy4-1-flash%25E5%2586%25B2%25E8%25BF%259B%25E5%2589%258D%25E4%25B8%2589%2far-AA2krq90&c=18116039284491146580&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219f87c9d49799ca86df77caa5422&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E5%2585%25A8%25E7%2590%2583ai%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%2591%25A8%25E8%25B0%2583%25E7%2594%25A8%25E9%2587%258F%25E6%25A6%259C%25E5%258D%2595%25E5%2587%25BA%25E7%2582%2589-top-5%25E4%25B8%25AD%25E5%259B%25BD%25E5%258D%25A0%25E5%259B%259B%25E5%25B8%25AD-deepseek%25E5%258D%25A0%25E8%25B0%2583%25E7%2594%25A8%25E9%2587%258F%25E5%258D%258A%25E5%25A3%2581%25E6%25B1%259F%25E5%25B1%25B1-%25E8%2585%25BE%25E8%25AE%25AFhy4-1-flash%25E5%2586%25B2%25E8%25BF%259B%25E5%2589%258D%25E4%25B8%2589%2far-AA2krq90&c=18116039284491146580&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-28 02:28",
     "summary": "",
@@ -108,9 +163,20 @@
    {
     "beat": "AI/大模型",
     "title": "Meta AI 眼镜荷兰禁售，智能穿戴隐私设计走到台前",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205da6884407cb507c3e7a0949e46&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120845769_255990&c=6303430326059365311&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219f9f9fc43868c155306ac444206&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120845769_255990&c=6303430326059365311&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 23:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商”",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219f87c9d49799ca86df77caa5422&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8zDpzarhum5&c=15860825950937332851&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-27 23:15",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -129,10 +195,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "2027年，AI眼镜的牌桌上还能剩下几家？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205da6884407cb507c3e7a0949e46&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120566565_100141055&c=3867235831369230815&mkt=en-us",
+    "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219f9f9fc43868c155306ac444206&url=https%3a%2f%2fwww.sohu.com%2fa%2f1120531916_250147&c=2750403637902434831&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-27 21:07",
+    "time": "12-27 17:31",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -141,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "德清，又拿下一个AI眼镜项目！",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205da6884407cb507c3e7a0949e46&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-27%2fdoc-inkfqpxf0647857.shtml&c=11813472787137612944&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219f9f9fc43868c155306ac444206&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-27%2fdoc-inkfqpxf0647857.shtml&c=11813472787137612944&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 16:00",
     "summary": "",
@@ -152,42 +218,9 @@
    {
     "beat": "AI/大模型",
     "title": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why.",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205db41c14f488b419050579d7295&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f27%2fbillionaire-bill-ackman-s-largest-outside-holding-is-uber-stock-here-s-why%2f&c=4991258270362071966&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219facb184105822a12d141e16d52&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f27%2fbillionaire-bill-ackman-s-largest-outside-holding-is-uber-stock-here-s-why%2f&c=4991258270362071966&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 13:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "又一大模型发布，号称比肩Fable 5和Mythos",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205d9df94409cba47a927d91603e0&url=https%3a%2f%2fwww.36kr.com%2fp%2f3864299699000581&c=16294814618380031434&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 11:22",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "美国AI大模型拿走全球93%收入 中国大模型仅5%",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205d9df94409cba47a927d91603e0&url=https%3a%2f%2fwww.backchina.com%2fnews%2f2026%2f12%2f27%2f1063326.html&c=9729580952548032800&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 01:37",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "当AI大模型被重新定价：云知声发布U2，迎来「DeepSeek时刻」",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205d9df94409cba47a927d91603e0&url=https%3a%2f%2fwww.36kr.com%2fp%2f3844393508047108&c=1734249635156306291&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-26 15:01",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -197,21 +230,10 @@
   "机器人/AI硬件": [
    {
     "beat": "机器人/AI硬件",
-    "title": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
-    "url": "https://www.ithome.com/1/048/335.htm",
-    "source": "IT之家",
-    "time": "12-28 11:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "新版家用清洁机器人性能测试国家标准发布：不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”",
-    "url": "https://www.ithome.com/1/048/332.htm",
-    "source": "IT之家",
-    "time": "12-28 10:43",
+    "title": "XPeng: YOYO Robotaxi Public Service Launch Is A Key 2027 Catalyst",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219facb184105822a12d141e16d52&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980495-xpeng-yoyo-robotaxi-public-service-launch-is-a-key-2027-catalyst&c=2594657377660398209&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-28 03:11",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -220,7 +242,7 @@
    {
     "beat": "机器人/AI硬件",
     "title": "Uber: How It Can Still Win In A Robotaxis World (Rating Upgrade)",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205db41c14f488b419050579d7295&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980459-uber-how-it-can-still-win-in-a-robotaxis-world&c=11377303285130250558&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3219facb184105822a12d141e16d52&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980459-uber-how-it-can-still-win-in-a-robotaxis-world&c=11377303285130250558&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-27 12:23",
     "summary": "",
@@ -230,6 +252,17 @@
    }
   ],
   "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "朱江明：2027 年一定是零跑的智驾元年，争取全年实现 140 万辆销量目标",
+    "url": "https://www.ithome.com/1/048/458.htm",
+    "source": "IT之家",
+    "time": "12-28 15:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "无人驾驶/低空/智慧出行",
     "title": "理想智驾“掌舵人”郎咸朋加盟新石器，出任技术合伙人",
@@ -242,20 +275,41 @@
     "angle": ""
    }
   ],
-  "电商/直播/即时零售": [
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
    {
-    "beat": "电商/直播/即时零售",
-    "title": "‘Temu Range Rover’ and BYD put Western automakers on defense",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3205e0c12d47b4acab83011cf0f06d&url=https%3a%2f%2fwww.thestreet.com%2fautomotive%2fbyd-temu-range-rover-western-automakers-on-defense&c=10412827565579434959&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-27 19:33",
+    "beat": "游戏/电竞/平台公司",
+    "title": "华硕 ROG 降临 TWS II OLED 游戏耳机曝光，充电盒集成屏幕",
+    "url": "https://www.ithome.com/1/048/489.htm",
+    "source": "IT之家",
+    "time": "12-28 15:39",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
-   }
-  ],
-  "游戏/电竞/平台公司": [
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "打开微信就能连上自己电脑，腾讯 WorkBuddy Code 小程序上线",
+    "url": "https://www.ithome.com/1/048/475.htm",
+    "source": "IT之家",
+    "time": "12-28 15:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "微信小游戏《跳一跳》上线 9 周年，每天依然有超 150 万玩家",
+    "url": "https://www.ithome.com/1/048/446.htm",
+    "source": "IT之家",
+    "time": "12-28 14:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "AYANEO Pocket PLAY 游戏手机即将众筹，处理器从天玑 9300 调整为 MT8893",
@@ -273,28 +327,6 @@
     "url": "https://www.ithome.com/1/048/358.htm",
     "source": "IT之家",
     "time": "12-28 11:30",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "消息称雷神规划三款 24.5\" FHD QD-OLED 网吧电竞显示器，至高 750Hz",
-    "url": "https://www.ithome.com/1/048/352.htm",
-    "source": "IT之家",
-    "time": "12-28 11:18",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "22 年经典电视频道“游戏风云”官宣下线",
-    "url": "https://www.ithome.com/1/048/313.htm",
-    "source": "IT之家",
-    "time": "12-28 09:56",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -320,7 +352,7 @@
   "ok": [
    "IT之家(60)",
    "HackerNews(3)",
-   "Bing新闻(10)"
+   "Bing新闻(15)"
   ],
   "fail": [
    "36氪(no entries)",
