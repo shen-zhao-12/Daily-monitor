@@ -2,16 +2,16 @@
  "id": "2026-12-29-wubao",
  "title": "线口监测午报 · 2026年12月29日(周二)",
  "shift": "午报",
- "date": "2026-12-29 16:21",
+ "date": "2026-12-29 23:43",
  "docx": "../briefings/线口监测午报-2026-12-29.docx",
  "sections": {
   "AI/大模型": [
    {
     "beat": "AI/大模型",
-    "title": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险",
-    "url": "https://www.ithome.com/1/049/169.htm",
+    "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
+    "url": "https://www.ithome.com/1/049/427.htm",
     "source": "IT之家",
-    "time": "12-29 15:57",
+    "time": "12-29 22:43",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -19,10 +19,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "韩国国家情报院预计 2027 年自主黑客 AI 将扩散，家用电器都会成为目标",
-    "url": "https://www.ithome.com/1/049/156.htm",
+    "title": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线",
+    "url": "https://www.ithome.com/1/049/417.htm",
     "source": "IT之家",
-    "time": "12-29 15:37",
+    "time": "12-29 22:06",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -30,10 +30,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
-    "url": "https://www.ithome.com/1/049/134.htm",
+    "title": "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线",
+    "url": "https://www.ithome.com/1/049/416.htm",
     "source": "IT之家",
-    "time": "12-29 15:30",
+    "time": "12-29 22:00",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -41,131 +41,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手",
-    "url": "https://www.ithome.com/1/049/111.htm",
-    "source": "IT之家",
-    "time": "12-29 15:17",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
-    "url": "https://www.ithome.com/1/049/101.htm",
-    "source": "IT之家",
-    "time": "12-29 14:59",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "三星电子设备体验部门引入办公 AI 智能体“角宿一”，旨在提高生产力",
-    "url": "https://www.ithome.com/1/049/099.htm",
-    "source": "IT之家",
-    "time": "12-29 14:55",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI 讲段子拼不过人类：盲测 141 幅漫画配文，74% 回合惨败",
-    "url": "https://www.ithome.com/1/049/087.htm",
-    "source": "IT之家",
-    "time": "12-29 14:40",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI 时代越努力越吃亏？360 周鸿祎谈“大睡理论”",
-    "url": "https://www.ithome.com/1/049/071.htm",
-    "source": "IT之家",
-    "time": "12-29 14:29",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "高盛：预计明年 AI 投资支出将达 1.4 万亿美元",
-    "url": "https://www.ithome.com/1/049/060.htm",
-    "source": "IT之家",
-    "time": "12-29 14:21",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
-    "url": "https://www.ithome.com/1/049/045.htm",
-    "source": "IT之家",
-    "time": "12-29 14:14",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "普及率超全球水平两倍，今年 Q3 韩国每卖出 10 部智能机就有 9 部支持生成式 AI",
-    "url": "https://www.ithome.com/1/049/042.htm",
-    "source": "IT之家",
-    "time": "12-29 14:11",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "3000 万定制 4 英寸柔性 AMOLED 小方屏，魅族 AI 小方块官宣支持原生 10bit 色深、120Hz 多档高刷",
-    "url": "https://www.ithome.com/1/049/025.htm",
-    "source": "IT之家",
-    "time": "12-29 13:59",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场",
-    "url": "https://www.ithome.com/1/049/009.htm",
-    "source": "IT之家",
-    "time": "12-29 12:32",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "英国前内阁大臣用 AI 开发“末日应用”，指导民众应对突发事件如何做好准备",
-    "url": "https://www.ithome.com/1/049/006.htm",
-    "source": "IT之家",
-    "time": "12-29 12:25",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Every \"rogue AI\" incident was prompted to go rogue",
-    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "url": "https://github.com/constantterm/gln/tree/main",
     "source": "Hacker News",
-    "time": "12-29 12:13",
+    "time": "12-29 21:22",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -173,10 +52,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "2026年度智能穿戴：雷鸟 iO 眼镜，智能AI眼镜未来形态",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da2c92f4ed8a7730236858962c6&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f2026%25E5%25B9%25B4%25E5%25BA%25A6%25E6%2599%25BA%25E8%2583%25BD%25E7%25A9%25BF%25E6%2588%25B4-%25E9%259B%25B7%25E9%25B8%259F-io-%25E7%259C%25BC%25E9%2595%259C-%25E6%2599%25BA%25E8%2583%25BDai%25E7%259C%25BC%25E9%2595%259C%25E6%259C%25AA%25E6%259D%25A5%25E5%25BD%25A2%25E6%2580%2581%2far-AA2kwLCU&c=1394316991795720957&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-29 07:58",
+    "title": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个",
+    "url": "https://www.ithome.com/1/049/406.htm",
+    "source": "IT之家",
+    "time": "12-29 21:15",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -184,10 +63,65 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "title": "第三方安卓启动器 Lawnchair 16 Beta 1 发布：引入谷歌 Material 3 Expressive 设计语言、为折叠屏 / 大屏平板改善界面适配",
+    "url": "https://www.ithome.com/1/049/392.htm",
+    "source": "IT之家",
+    "time": "12-29 20:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+    "url": "https://www.ithome.com/1/049/389.htm",
+    "source": "IT之家",
+    "time": "12-29 20:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三",
+    "url": "https://www.ithome.com/1/049/386.htm",
+    "source": "IT之家",
+    "time": "12-29 20:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起",
+    "url": "https://www.ithome.com/1/049/372.htm",
+    "source": "IT之家",
+    "time": "12-29 19:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+    "url": "https://www.ithome.com/1/049/362.htm",
+    "source": "IT之家",
+    "time": "12-29 19:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "source": "Hacker News",
-    "time": "12-29 04:16",
+    "time": "12-29 19:37",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -195,10 +129,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "What will enter the public domain in 2027?",
-    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-    "source": "Hacker News",
-    "time": "12-29 03:39",
+    "title": "英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成",
+    "url": "https://www.ithome.com/1/049/359.htm",
+    "source": "IT之家",
+    "time": "12-29 19:29",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -206,21 +140,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "摩尔线程MTT S6000芯片发布：AI算力能力大提3倍 能效比提升至1.5倍",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da1290d499db9b861fd4b66f97c&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f%25E6%2591%25A9%25E5%25B0%2594%25E7%25BA%25BF%25E7%25A8%258Bmtt-s6000%25E8%258A%25AF%25E7%2589%2587%25E5%258F%2591%25E5%25B8%2583-ai%25E7%25AE%2597%25E5%258A%259B%25E8%2583%25BD%25E5%258A%259B%25E5%25A4%25A7%25E6%258F%25903%25E5%2580%258D-%25E8%2583%25BD%25E6%2595%2588%25E6%25AF%2594%25E6%258F%2590%25E5%258D%2587%25E8%2587%25B31-5%25E5%2580%258D%2far-AA2kvf9Y&c=1935968836229053144&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-29 02:32",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "GPT-6.3 Astra发布，大朋AI太阳镜有了新看点",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da1290d499db9b861fd4b66f97c&url=https%3a%2f%2fwww.ithome.com%2f1%2f049%2f059.htm&c=17315957807070472670&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-29 00:20",
+    "title": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
+    "url": "https://www.ithome.com/1/049/356.htm",
+    "source": "IT之家",
+    "time": "12-29 19:19",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -229,9 +152,9 @@
    {
     "beat": "AI/大模型",
     "title": "传SpaceXSI将于周二发布Grok 4.8，采用循环架构提升推理能力 ｜#AI资讯# #Grok4.8# #大模型架构#",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da1290d499db9b861fd4b66f97c&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121320502_122396381&c=2828049185067911788&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33d52ea9da425ea60355d463bf4dc4&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121320502_122396381&c=2828049185067911788&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-28 22:13",
+    "time": "12-29 12:13",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -239,54 +162,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "AI眼镜店开进南京重奢商场，背后是95后“创二代”牵线；无锡常州苏州镇江等押注智能硬件赛道",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da2c92f4ed8a7730236858962c6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121022621_121443483&c=4571057851367311195&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-28 20:04",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "雷鸟CEO李宏伟怒怼同行背后，资本究竟该如何给AI眼镜定价？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da2c92f4ed8a7730236858962c6&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261228A0DWCW00&c=15660176371402127490&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-28 17:07",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "US launches airstrikes on Cuba",
-    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-    "source": "Hacker News",
-    "time": "12-28 15:39",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商”",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da1290d499db9b861fd4b66f97c&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8zDpzarhum5&c=15860825950937332851&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-28 13:15",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "MiniMax新一代AI大模型在路上：算力够用到8万亿大模型，但不会急推",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da1290d499db9b861fd4b66f97c&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E9%2580%259A%25E7%2594%25A8%2fminimax%25E6%2596%25B0%25E4%25B8%2580%25E4%25BB%25A3ai%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E5%259C%25A8%25E8%25B7%25AF%25E4%25B8%258A-%25E7%25AE%2597%25E5%258A%259B%25E5%25A4%259F%25E7%2594%25A8%25E5%2588%25B08%25E4%25B8%2587%25E4%25BA%25BF%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B-%25E4%25BD%2586%25E4%25B8%258D%25E4%25BC%259A%25E6%2580%25A5%25E6%258E%25A8%2far-AA2ksYuJ&c=15551198203585125016&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-28 11:43",
+    "title": "毕业生连出独游爆款！中国传媒大学张兆弓：00后不愿当牛马，AI冲击游戏教育",
+    "url": "http://www.gamelook.com.cn/2026/12/609772/",
+    "source": "GameLook",
+    "time": "12-29 11:00",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -296,10 +175,10 @@
   "机器人/AI硬件": [
    {
     "beat": "机器人/AI硬件",
-    "title": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
-    "url": "https://www.ithome.com/1/049/105.htm",
+    "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
+    "url": "https://www.ithome.com/1/049/430.htm",
     "source": "IT之家",
-    "time": "12-29 15:07",
+    "time": "12-29 22:56",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -307,54 +186,178 @@
    },
    {
     "beat": "机器人/AI硬件",
-    "title": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
-    "url": "https://www.ithome.com/1/049/102.htm",
+    "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+    "url": "https://www.ithome.com/1/049/419.htm",
     "source": "IT之家",
-    "time": "12-29 15:01",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "机器人/AI硬件",
-    "title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336da1290d499db9b861fd4b66f97c&url=https%3a%2f%2fwww.36kr.com%2fp%2f4132814368237321&c=1012081578524755397&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-29 08:21",
+    "time": "12-29 22:12",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [],
-  "电商/直播/即时零售": [],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里",
+    "url": "https://www.ithome.com/1/049/423.htm",
+    "source": "IT之家",
+    "time": "12-29 22:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》",
+    "url": "https://www.ithome.com/1/049/432.htm",
+    "source": "IT之家",
+    "time": "12-29 23:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "游戏/电竞/平台公司": [
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "网易《射雕》版号继承者《千里之路》开启首测招募：1 月 7 日开测，仅支持安卓",
-    "url": "https://www.ithome.com/1/049/162.htm",
+    "title": "Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区",
+    "url": "https://www.ithome.com/1/049/425.htm",
     "source": "IT之家",
-    "time": "12-29 15:44",
+    "time": "12-29 22:31",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领",
+    "url": "https://www.ithome.com/1/049/422.htm",
+    "source": "IT之家",
+    "time": "12-29 22:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Steam 喜加一：多人派对游戏《果冻碰碰乐》下架前免费领",
+    "url": "https://www.ithome.com/1/049/420.htm",
+    "source": "IT之家",
+    "time": "12-29 22:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领",
+    "url": "https://www.ithome.com/1/049/418.htm",
+    "source": "IT之家",
+    "time": "12-29 22:06",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "开发者宣称已自行完成《GTA6》代码 C 语言重编译，将尝试打造原生 PC 移植版游戏",
+    "url": "https://www.ithome.com/1/049/405.htm",
+    "source": "IT之家",
+    "time": "12-29 21:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏《愤怒的小鸟：经典归来》确认将登陆华为鸿蒙端，12 月 30 日开服",
+    "url": "https://www.ithome.com/1/049/354.htm",
+    "source": "IT之家",
+    "time": "12-29 19:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "“照片级超写实FPS”杀进全球TOP10!《Body Cam》3个月爆赚4亿，腾讯已押注",
+    "url": "http://www.gamelook.com.cn/2026/12/609786/",
+    "source": "GameLook",
+    "time": "12-29 11:01",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "2026新手游TOP15收入榜：9款来自中国，三七心动鹰角腾讯莉莉丝完美在列！",
+    "url": "http://www.gamelook.com.cn/2026/12/609798/",
+    "source": "GameLook",
+    "time": "12-29 10:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "玩懂摄影、拍好美女！“超模摄影模拟器” 来了，这游戏目测要火？",
+    "url": "http://www.gamelook.com.cn/2026/12/609830/",
+    "source": "GameLook",
+    "time": "12-29 10:11",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": []
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "2027 年手机国补虽停但地方继续：深圳明年 1 月 1 日起 6000 元以上电子产品购新定额补贴 500 元",
+    "url": "https://www.ithome.com/1/049/426.htm",
+    "source": "IT之家",
+    "time": "12-29 22:41",
+    "summary": "",
+    "grade": "C",
+    "local": true,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入国补范围",
+    "url": "https://www.ithome.com/1/049/394.htm",
+    "source": "IT之家",
+    "time": "12-29 20:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
  },
  "flash": [],
  "stats": {
   "ok": [
    "IT之家(60)",
+   "GameLook(13)",
    "HackerNews(8)",
-   "Bing新闻(11)"
+   "Bing新闻(7)"
   ],
   "fail": [
-   "36氪(no entries)",
-   "GameLook(HTTP 502)"
+   "36氪(no entries)"
   ]
  }
 }
