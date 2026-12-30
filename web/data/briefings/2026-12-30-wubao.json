@@ -2,10 +2,32 @@
  "id": "2026-12-30-wubao",
  "title": "线口监测午报 · 2026年12月30日(周三)",
  "shift": "午报",
- "date": "2026-12-30 22:59",
+ "date": "2026-12-30 23:58",
  "docx": "../briefings/线口监测午报-2026-12-30.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+    "url": "https://www.ithome.com/1/050/058.htm",
+    "source": "IT之家",
+    "time": "12-30 23:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布",
+    "url": "https://www.ithome.com/1/050/053.htm",
+    "source": "IT之家",
+    "time": "12-30 23:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "从内容到AI，游戏行业的下一个增长锚点在哪？2026OEGC巨量引擎游戏大会给出新解法",
@@ -129,43 +151,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "韩国启动前沿 AI 开发计划，将投入逾 9 万亿韩元挑战 10 万亿参数模型",
-    "url": "https://www.ithome.com/1/049/956.htm",
-    "source": "IT之家",
-    "time": "12-30 17:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "3万亿参数 国产大模型新旗舰GLM-5.5性能大幅领先：甩开国内第二名",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351c67f1e3427db02610b08a571cb2&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2f3%25E4%25B8%2587%25E4%25BA%25BF%25E5%258F%2582%25E6%2595%25B0-%25E5%259B%25BD%25E4%25BA%25A7%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%2596%25B0%25E6%2597%2597%25E8%2588%25B0glm-5-5%25E6%2580%25A7%25E8%2583%25BD%25E5%25A4%25A7%25E5%25B9%2585%25E9%25A2%2586%25E5%2585%2588-%25E7%2594%25A9%25E5%25BC%2580%25E5%259B%25BD%25E5%2586%2585%25E7%25AC%25AC%25E4%25BA%258C%25E5%2590%258D%2far-AA2kBN7r&c=10067007986217675188&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b352a3b03474309b9ff71cf04ff4a03&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f3%25E4%25B8%2587%25E4%25BA%25BF%25E5%258F%2582%25E6%2595%25B0-%25E5%259B%25BD%25E4%25BA%25A7%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E6%2596%25B0%25E6%2597%2597%25E8%2588%25B0glm-5-5%25E6%2580%25A7%25E8%2583%25BD%25E5%25A4%25A7%25E5%25B9%2585%25E9%25A2%2586%25E5%2585%2588-%25E7%2594%25A9%25E5%25BC%2580%25E5%259B%25BD%25E5%2586%2585%25E7%25AC%25AC%25E4%25BA%258C%25E5%2590%258D%2far-AA2kBN7r&c=10162966972258287879&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-30 13:33",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "极刻觅镜 | AI眼镜日报｜三星显示与Everysight合作开发AR显示方案，VITURE Luma Cyber Ultra定于2027年1月8日国内发售",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351c6914374beba46a100335fda597&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121817548_123023378&c=2269591527533005518&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-30 13:08",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "国产GPU训练万亿大模型！摩尔线程联手京东直奔十万卡，张建中举起全国产晶圆",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351c67f1e3427db02610b08a571cb2&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f7310786248%2f1b3c1bec802001yito&c=15082627402472689436&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-30 12:59",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -280,6 +269,28 @@
   "游戏/电竞/平台公司": [
    {
     "beat": "游戏/电竞/平台公司",
+    "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运",
+    "url": "https://www.ithome.com/1/050/056.htm",
+    "source": "IT之家",
+    "time": "12-30 23:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Steam 公布 2026 年度最佳游戏榜单：仅一款今年新作跻身玩家人数前 12 名",
+    "url": "https://www.ithome.com/1/050/055.htm",
+    "source": "IT之家",
+    "time": "12-30 23:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
     "title": "中国互联网金融协会通报 11 款应用违反订单和收银页面管理相关规定，网易严选、转转、荣耀商城等在列",
     "url": "https://www.ithome.com/1/050/051.htm",
     "source": "IT之家",
@@ -306,17 +317,6 @@
     "url": "https://www.ithome.com/1/049/980.htm",
     "source": "IT之家",
     "time": "12-30 18:15",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "华法琳主题红-黑-白配色：迪锐克斯公布《明日方舟：终末地》联名电竞椅",
-    "url": "https://www.ithome.com/1/049/955.htm",
-    "source": "IT之家",
-    "time": "12-30 17:55",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -354,7 +354,7 @@
    "IT之家(60)",
    "GameLook(15)",
    "HackerNews(2)",
-   "Bing新闻(11)"
+   "Bing新闻(10)"
   ],
   "fail": [
    "36氪(no entries)"
