@@ -1,0 +1,361 @@
+{
+ "id": "2026-12-31-wubao",
+ "title": "线口监测午报 · 2026年12月31日(周四)",
+ "shift": "午报",
+ "date": "2026-12-31 14:33",
+ "docx": "../briefings/线口监测午报-2026-12-31.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发",
+    "url": "https://www.ithome.com/1/050/241.htm",
+    "source": "IT之家",
+    "time": "12-31 14:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+    "url": "https://www.hallattorneys.com/dockets/anthropic",
+    "source": "Hacker News",
+    "time": "12-31 13:56",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业",
+    "url": "https://www.ithome.com/1/050/232.htm",
+    "source": "IT之家",
+    "time": "12-31 13:29",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+    "url": "https://www.ithome.com/1/050/221.htm",
+    "source": "IT之家",
+    "time": "12-31 12:25",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
+    "url": "https://www.ithome.com/1/050/217.htm",
+    "source": "IT之家",
+    "time": "12-31 11:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动",
+    "url": "https://www.ithome.com/1/050/193.htm",
+    "source": "IT之家",
+    "time": "12-31 11:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备",
+    "url": "https://www.ithome.com/1/050/154.htm",
+    "source": "IT之家",
+    "time": "12-31 10:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能",
+    "url": "https://www.ithome.com/1/050/101.htm",
+    "source": "IT之家",
+    "time": "12-31 09:40",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软 Office 掌门人放狠话：ChatGPT 和 Claude 做的 AI 办公软件只是“玩具”",
+    "url": "https://www.ithome.com/1/050/099.htm",
+    "source": "IT之家",
+    "time": "12-31 09:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "EPIC中国李洁谈 UE 5.9 ：AI选择权交给开发者，UE页游已实现！",
+    "url": "http://www.gamelook.com.cn/2026/12/610069/",
+    "source": "GameLook",
+    "time": "12-31 09:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "一芯一策针对散热：Frore 为博通 3000W AI XPU 开发定制 3D 冷板",
+    "url": "https://www.ithome.com/1/050/094.htm",
+    "source": "IT之家",
+    "time": "12-31 09:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "source": "Hacker News",
+    "time": "12-31 00:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "元旦假期Vlog神器! 小米AI眼镜Pro体验，第一视角创作新选择",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f75afa234e71b0f68fdcb208661a&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%25B6%2588%25E8%25B4%25B9%25E7%2594%25B5%25E5%25AD%2590%25E4%25BA%25A7%25E5%2593%2581%2f%25E5%2585%2583%25E6%2597%25A6%25E5%2581%2587%25E6%259C%259Fvlog%25E7%25A5%259E%25E5%2599%25A8-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E4%25BD%2593%25E9%25AA%258C-%25E7%25AC%25AC%25E4%25B8%2580%25E8%25A7%2586%25E8%25A7%2592%25E5%2588%259B%25E4%25BD%259C%25E6%2596%25B0%25E9%2580%2589%25E6%258B%25A9%2far-AA2kE46W&c=276921051672204514&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果火力全开!2027年新品大爆发:20周年iPhone、首款AI眼镜、桌面机器人齐上阵",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f75afa234e71b0f68fdcb208661a&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C%25E7%2581%25AB%25E5%258A%259B%25E5%2585%25A8%25E5%25BC%2580-2027%25E5%25B9%25B4%25E6%2596%25B0%25E5%2593%2581%25E5%25A4%25A7%25E7%2588%2586%25E5%258F%2591-20%25E5%2591%25A8%25E5%25B9%25B4iphone-%25E9%25A6%2596%25E6%25AC%25BEai%25E7%259C%25BC%25E9%2595%259C-%25E6%25A1%258C%25E9%259D%25A2%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E9%25BD%2590%25E4%25B8%258A%25E9%2598%25B5%2far-AA2kD5Ur&c=9731980009360070361&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-30 23:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果2027年产品线前瞻：iPhone 20周年版与AI眼镜领衔，新品密度或创历史之最",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f75afa234e71b0f68fdcb208661a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A07K9100&c=18067684664291961941&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-30 22:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "从内容到AI，游戏行业的下一个增长锚点在哪？2026OEGC巨量引擎游戏大会给出新解法",
+    "url": "http://www.gamelook.com.cn/2026/12/610004/",
+    "source": "GameLook",
+    "time": "12-30 21:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f75afa234e71b0f68fdcb208661a&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-31%2fdoc-inkfyxmh8914634.shtml&c=15466434772676502442&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-30 21:11",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "极刻觅镜 | AI眼镜日报｜Rokid、李未可将亮相CES 2027，智能眼镜退出2027年国补",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f75afa234e71b0f68fdcb208661a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122257754_123023378&c=800648666700895744&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-30 21:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "本地部署AI大模型爆火，但你的硬盘可能撑不过一年",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f7597c37463fab6344845cf3fe21&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%25A1%25AC%25E4%25BB%25B6%25E5%2592%258C%25E8%25AE%25BE%25E5%25A4%2587%2f%25E6%259C%25AC%25E5%259C%25B0%25E9%2583%25A8%25E7%25BD%25B2ai%25E5%25A4%25A7%25E6%25A8%25A1%25E5%259E%258B%25E7%2588%2586%25E7%2581%25AB-%25E4%25BD%2586%25E4%25BD%25A0%25E7%259A%2584%25E7%25A1%25AC%25E7%259B%2598%25E5%258F%25AF%25E8%2583%25BD%25E6%2592%2591%25E4%25B8%258D%25E8%25BF%2587%25E4%25B8%2580%25E5%25B9%25B4%2far-AA2kEBBl&c=968025539650381101&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-30 17:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "国产GPU训练万亿大模型！摩尔线程联手京东直奔十万卡，张建中举起全国产晶圆",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f7597c37463fab6344845cf3fe21&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f7310786248%2f1b3c1bec802001yito&c=15082627402472689436&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-30 12:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业",
+    "url": "https://www.ithome.com/1/050/243.htm",
+    "source": "IT之家",
+    "time": "12-31 14:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
+    "url": "https://www.ithome.com/1/050/112.htm",
+    "source": "IT之家",
+    "time": "12-31 10:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
+    "url": "https://www.ithome.com/1/050/097.htm",
+    "source": "IT之家",
+    "time": "12-31 09:27",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏圈越来越乱！正品独游未发售，截胡的仿品 Steam 32万在线？",
+    "url": "http://www.gamelook.com.cn/2026/12/610154/",
+    "source": "GameLook",
+    "time": "12-31 12:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "腾讯客服：微信暂无聊天记录付费云存储功能，iOS 版正小范围测试同步到本人 iCloud",
+    "url": "https://www.ithome.com/1/050/222.htm",
+    "source": "IT之家",
+    "time": "12-31 12:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "联想拯救者 Y7000X 游戏本《鸣潮》心月狐定制版预售，14799 元",
+    "url": "https://www.ithome.com/1/050/219.htm",
+    "source": "IT之家",
+    "time": "12-31 12:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "独占全国超八成！广东游戏首破3000亿元大关，小游戏,出海双双破500亿！",
+    "url": "http://www.gamelook.com.cn/2026/12/610112/",
+    "source": "GameLook",
+    "time": "12-31 10:50",
+    "summary": "",
+    "grade": "C",
+    "local": true,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "226款国产7款进口游戏获版号：米哈游《雨之城》网易《风华决战》过审！",
+    "url": "http://www.gamelook.com.cn/2026/12/610145/",
+    "source": "GameLook",
+    "time": "12-31 10:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "投票：手机、电脑、多数家电退出 2027 年“国补”，你还考虑换新吗？",
+    "url": "https://www.ithome.com/1/050/230.htm",
+    "source": "IT之家",
+    "time": "12-31 13:14",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "2027 年“国补”一文看懂：手机国家补贴没了但地区有，买电车等等党终于赚到",
+    "url": "https://www.ithome.com/1/050/227.htm",
+    "source": "IT之家",
+    "time": "12-31 13:03",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(16)",
+   "HackerNews(4)",
+   "Bing新闻(11)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
