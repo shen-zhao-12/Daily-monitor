@@ -1,0 +1,363 @@
+{
+ "id": "2027-01-02-zaobao",
+ "title": "线口监测早报 · 2027年01月02日(周六)",
+ "shift": "早报",
+ "date": "2027-01-02 00:34",
+ "docx": "../briefings/线口监测早报-2027-01-02.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+    "url": "https://www.ithome.com/1/050/840.htm",
+    "source": "IT之家",
+    "time": "01-01 23:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "source": "Hacker News",
+    "time": "01-01 23:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
+    "url": "https://www.ithome.com/1/050/831.htm",
+    "source": "IT之家",
+    "time": "01-01 22:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+    "url": "https://www.ithome.com/1/050/822.htm",
+    "source": "IT之家",
+    "time": "01-01 21:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "source": "Hacker News",
+    "time": "01-01 20:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "source": "Hacker News",
+    "time": "01-01 20:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+    "url": "https://www.ithome.com/1/050/796.htm",
+    "source": "IT之家",
+    "time": "01-01 17:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
+    "url": "https://www.ithome.com/1/050/790.htm",
+    "source": "IT之家",
+    "time": "01-01 17:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删",
+    "url": "https://www.ithome.com/1/050/788.htm",
+    "source": "IT之家",
+    "time": "01-01 17:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+    "url": "https://www.ithome.com/1/050/784.htm",
+    "source": "IT之家",
+    "time": "01-01 16:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
+    "url": "https://www.ithome.com/1/050/780.htm",
+    "source": "IT之家",
+    "time": "01-01 16:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+    "url": "https://www.ithome.com/1/050/773.htm",
+    "source": "IT之家",
+    "time": "01-01 15:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "极刻觅镜 | AI眼镜日报｜西班牙警示Meta屈光眼镜过热、荷兰法院禁止Meta在荷销售智能眼镜、工信部要求智能眼镜取得进网许可",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37d5b84fa84b1d90112778b41fe2eb&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "01-01 10:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "荷兰拒绝 AI 眼镜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37d5b84fa84b1d90112778b41fe2eb&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 19:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜，能不能先把颜值搞上去？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37d5b84fa84b1d90112778b41fe2eb&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 19:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37d5b84fa84b1d90112778b41fe2eb&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-31%2fdoc-inkfyxmh8914634.shtml&c=15466434772676502442&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 11:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "极刻觅镜 | AI眼镜日报｜Rokid、李未可将亮相CES 2027，智能眼镜退出2027年国补",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37d5b84fa84b1d90112778b41fe2eb&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122257754_123023378&c=800648666700895744&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 11:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+    "url": "https://www.ithome.com/1/050/817.htm",
+    "source": "IT之家",
+    "time": "01-01 20:48",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
+    "url": "https://www.ithome.com/1/050/811.htm",
+    "source": "IT之家",
+    "time": "01-01 19:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+    "url": "https://www.ithome.com/1/050/843.htm",
+    "source": "IT之家",
+    "time": "01-01 23:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "《跨境赌博防治条例》今日施行：明确境内远程投注涉赌，禁止为相关网站提供域名解析",
+    "url": "https://www.ithome.com/1/050/830.htm",
+    "source": "IT之家",
+    "time": "01-01 22:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "只赚回 0.006% 学费：“月入过万”直播骗局围猎中老年人，连环推销掏空退休金",
+    "url": "https://www.ithome.com/1/050/819.htm",
+    "source": "IT之家",
+    "time": "01-01 20:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "禁止中国相关机动车进入美国市场，中国机电商会坚决反对美《2026 年网联汽车安全法案》签署成法",
+    "url": "https://www.ithome.com/1/050/792.htm",
+    "source": "IT之家",
+    "time": "01-01 17:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "“年入 500 万以内都是穷人”：7 万元“金字塔尖”直播课未达预期，学员跨省讨钱",
+    "url": "https://www.ithome.com/1/050/772.htm",
+    "source": "IT之家",
+    "time": "01-01 15:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps",
+    "url": "https://www.ithome.com/1/050/833.htm",
+    "source": "IT之家",
+    "time": "01-01 22:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "米哈游 UE5 奇幻游戏新作《源初之结》再释实机片段，暗藏《山海经》九尾狐彩蛋",
+    "url": "https://www.ithome.com/1/050/829.htm",
+    "source": "IT之家",
+    "time": "01-01 22:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏圈越来越乱！正品独游未发售，截胡的仿品 Steam 32万在线？",
+    "url": "http://www.gamelook.com.cn/2026/12/610154/",
+    "source": "GameLook",
+    "time": "12-31 12:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "独占全国超八成！广东游戏首破3000亿元大关，小游戏,出海双双破500亿！",
+    "url": "http://www.gamelook.com.cn/2026/12/610112/",
+    "source": "GameLook",
+    "time": "12-31 10:50",
+    "summary": "",
+    "grade": "C",
+    "local": true,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元",
+    "url": "https://www.ithome.com/1/050/779.htm",
+    "source": "IT之家",
+    "time": "01-01 16:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争",
+    "url": "https://www.ithome.com/1/050/777.htm",
+    "source": "IT之家",
+    "time": "01-01 15:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(7)",
+   "HackerNews(5)",
+   "Bing新闻(6)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
