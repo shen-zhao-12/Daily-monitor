@@ -2,10 +2,32 @@
  "id": "2027-01-01-wubao",
  "title": "线口监测午报 · 2027年01月01日(周五)",
  "shift": "午报",
- "date": "2027-01-01 15:02",
+ "date": "2027-01-01 16:25",
  "docx": "../briefings/线口监测午报-2027-01-01.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
+    "url": "https://www.ithome.com/1/050/780.htm",
+    "source": "IT之家",
+    "time": "01-01 16:18",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+    "url": "https://www.ithome.com/1/050/773.htm",
+    "source": "IT之家",
+    "time": "01-01 15:16",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
@@ -86,9 +108,9 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜路线生变：无屏无摄成新风口，2026年‘记忆型眼镜’杀出重围！",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122663047_122066679&c=6747499955592458244&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122663047_122066679&c=6747499955592458244&mkt=en-us",
     "source": "Bing新闻",
-    "time": "01-01 07:02",
+    "time": "01-01 08:25",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -97,9 +119,9 @@
    {
     "beat": "AI/大模型",
     "title": "极刻觅镜 | AI眼镜日报｜西班牙警示Meta屈光眼镜过热、荷兰法院禁止Meta在荷销售智能眼镜、工信部要求智能眼镜取得进网许可",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
     "source": "Bing新闻",
-    "time": "01-01 07:02",
+    "time": "01-01 08:25",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -130,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "荷兰拒绝 AI 眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 19:13",
     "summary": "",
@@ -141,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜，能不能先把颜值搞上去？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 19:09",
     "summary": "",
@@ -152,7 +174,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-31%2fdoc-inkfyxmh8914634.shtml&c=15466434772676502442&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-31%2fdoc-inkfyxmh8914634.shtml&c=15466434772676502442&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 11:10",
     "summary": "",
@@ -174,7 +196,7 @@
    {
     "beat": "AI/大模型",
     "title": "苹果2027年产品线前瞻：iPhone 20周年版与AI眼镜领衔，新品密度或创历史之最",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C2027%25E5%25B9%25B4%25E4%25BA%25A7%25E5%2593%2581%25E7%25BA%25BF%25E5%2589%258D%25E7%259E%25BB-iphone-20%25E5%2591%25A8%25E5%25B9%25B4%25E7%2589%2588%25E4%25B8%258Eai%25E7%259C%25BC%25E9%2595%259C%25E9%25A2%2586%25E8%25A1%2594-%25E6%2596%25B0%25E5%2593%2581%25E5%25AF%2586%25E5%25BA%25A6%25E6%2588%2596%25E5%2588%259B%25E5%258E%2586%25E5%258F%25B2%25E4%25B9%258B%25E6%259C%2580%2far-AA2kEgcI&c=15877048848354609836&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C2027%25E5%25B9%25B4%25E4%25BA%25A7%25E5%2593%2581%25E7%25BA%25BF%25E5%2589%258D%25E7%259E%25BB-iphone-20%25E5%2591%25A8%25E5%25B9%25B4%25E7%2589%2588%25E4%25B8%258Eai%25E7%259C%25BC%25E9%2595%259C%25E9%25A2%2586%25E8%25A1%2594-%25E6%2596%25B0%25E5%2593%2581%25E5%25AF%2586%25E5%25BA%25A6%25E6%2588%2596%25E5%2588%259B%25E5%258E%2586%25E5%258F%25B2%25E4%25B9%258B%25E6%259C%2580%2far-AA2kEgcI&c=15877048848354609836&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 04:20",
     "summary": "",
@@ -185,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "元旦假期Vlog神器! 小米AI眼镜Pro体验，第一视角创作新选择",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%2583%25E6%2597%25A6%25E5%2581%2587%25E6%259C%259Fvlog%25E7%25A5%259E%25E5%2599%25A8-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E4%25BD%2593%25E9%25AA%258C-%25E7%25AC%25AC%25E4%25B8%2580%25E8%25A7%2586%25E8%25A7%2592%25E5%2588%259B%25E4%25BD%259C%25E6%2596%25B0%25E9%2580%2589%25E6%258B%25A9%2far-AA2kE46W&c=10558680488271303749&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%2583%25E6%2597%25A6%25E5%2581%2587%25E6%259C%259Fvlog%25E7%25A5%259E%25E5%2599%25A8-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E4%25BD%2593%25E9%25AA%258C-%25E7%25AC%25AC%25E4%25B8%2580%25E8%25A7%2586%25E8%25A7%2592%25E5%2588%259B%25E4%25BD%259C%25E6%2596%25B0%25E9%2580%2589%25E6%258B%25A9%2far-AA2kE46W&c=10558680488271303749&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 00:00",
     "summary": "",
@@ -196,7 +218,7 @@
    {
     "beat": "AI/大模型",
     "title": "视频大模型密集迭代 能力差距缩小竞争拐点隐现",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f9385c64acbac0085f8ae04687a&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-12-31%2fdoc-inkfyafu4951489.shtml&c=16834875227453511216&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762f9752a497f9bb85b7953c81f47&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-12-31%2fdoc-inkfyafu4951489.shtml&c=16834875227453511216&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 00:00",
     "summary": "",
@@ -207,20 +229,9 @@
    {
     "beat": "AI/大模型",
     "title": "苹果火力全开!2027年新品大爆发:20周年iPhone、首款AI眼镜、桌面机器人齐上阵",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C%25E7%2581%25AB%25E5%258A%259B%25E5%2585%25A8%25E5%25BC%2580-2027%25E5%25B9%25B4%25E6%2596%25B0%25E5%2593%2581%25E5%25A4%25A7%25E7%2588%2586%25E5%258F%2591-20%25E5%2591%25A8%25E5%25B9%25B4iphone-%25E9%25A6%2596%25E6%25AC%25BEai%25E7%259C%25BC%25E9%2595%259C-%25E6%25A1%258C%25E9%259D%25A2%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E9%25BD%2590%25E4%25B8%258A%25E9%2598%25B5%2far-AA2kD5Ur&c=9731980009360070361&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C%25E7%2581%25AB%25E5%258A%259B%25E5%2585%25A8%25E5%25BC%2580-2027%25E5%25B9%25B4%25E6%2596%25B0%25E5%2593%2581%25E5%25A4%25A7%25E7%2588%2586%25E5%258F%2591-20%25E5%2591%25A8%25E5%25B9%25B4iphone-%25E9%25A6%2596%25E6%25AC%25BEai%25E7%259C%25BC%25E9%2595%259C-%25E6%25A1%258C%25E9%259D%25A2%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E9%25BD%2590%25E4%25B8%258A%25E9%2598%25B5%2far-AA2kD5Ur&c=9731980009360070361&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-30 23:47",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "从内容到AI，游戏行业的下一个增长锚点在哪？2026OEGC巨量引擎游戏大会给出新解法",
-    "url": "http://www.gamelook.com.cn/2026/12/610004/",
-    "source": "GameLook",
-    "time": "12-30 21:23",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -252,8 +263,31 @@
    }
   ],
   "无人驾驶/低空/智慧出行": [],
-  "电商/直播/即时零售": [],
+  "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "“年入 500 万以内都是穷人”：7 万元“金字塔尖”直播课未达预期，学员跨省讨钱",
+    "url": "https://www.ithome.com/1/050/772.htm",
+    "source": "IT之家",
+    "time": "01-01 15:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
+    "url": "https://www.ithome.com/1/050/764.htm",
+    "source": "IT之家",
+    "time": "01-01 14:32",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "游戏圈越来越乱！正品独游未发售，截胡的仿品 Steam 32万在线？",
@@ -288,7 +322,30 @@
     "angle": ""
    }
   ],
-  "消费/以旧换新/新餐饮": []
+  "消费/以旧换新/新餐饮": [
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元",
+    "url": "https://www.ithome.com/1/050/779.htm",
+    "source": "IT之家",
+    "time": "01-01 16:07",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "消费/以旧换新/新餐饮",
+    "title": "空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争",
+    "url": "https://www.ithome.com/1/050/777.htm",
+    "source": "IT之家",
+    "time": "01-01 15:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ]
  },
  "flash": [],
  "stats": {
@@ -296,7 +353,7 @@
    "IT之家(60)",
    "GameLook(8)",
    "HackerNews(4)",
-   "Bing新闻(9)"
+   "Bing新闻(10)"
   ],
   "fail": [
    "36氪(no entries)"
