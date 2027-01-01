@@ -1,0 +1,305 @@
+{
+ "id": "2027-01-01-wubao",
+ "title": "线口监测午报 · 2027年01月01日(周五)",
+ "shift": "午报",
+ "date": "2027-01-01 15:02",
+ "docx": "../briefings/线口监测午报-2027-01-01.docx",
+ "sections": {
+  "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+    "url": "https://www.ithome.com/1/050/766.htm",
+    "source": "IT之家",
+    "time": "01-01 14:37",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+    "url": "https://www.ithome.com/1/050/761.htm",
+    "source": "IT之家",
+    "time": "01-01 14:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+    "url": "https://www.ithome.com/1/050/743.htm",
+    "source": "IT之家",
+    "time": "01-01 13:19",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+    "url": "https://www.ithome.com/1/050/732.htm",
+    "source": "IT之家",
+    "time": "01-01 12:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+    "url": "https://www.ithome.com/1/050/731.htm",
+    "source": "IT之家",
+    "time": "01-01 12:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+    "url": "https://www.ithome.com/1/050/721.htm",
+    "source": "IT之家",
+    "time": "01-01 11:28",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+    "url": "https://www.ithome.com/1/050/719.htm",
+    "source": "IT之家",
+    "time": "01-01 11:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜路线生变：无屏无摄成新风口，2026年‘记忆型眼镜’杀出重围！",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122663047_122066679&c=6747499955592458244&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "01-01 07:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "极刻觅镜 | AI眼镜日报｜西班牙警示Meta屈光眼镜过热、荷兰法院禁止Meta在荷销售智能眼镜、工信部要求智能眼镜取得进网许可",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "01-01 07:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "source": "Hacker News",
+    "time": "01-01 06:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Humans will walk on the moon again before HS2 is finished",
+    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "source": "Hacker News",
+    "time": "01-01 03:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "荷兰拒绝 AI 眼镜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 19:13",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜，能不能先把颜值搞上去？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 19:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-31%2fdoc-inkfyxmh8914634.shtml&c=15466434772676502442&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 11:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "EPIC中国李洁谈 UE 5.9 ：AI选择权交给开发者，UE页游已实现！",
+    "url": "http://www.gamelook.com.cn/2026/12/610069/",
+    "source": "GameLook",
+    "time": "12-31 09:35",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果2027年产品线前瞻：iPhone 20周年版与AI眼镜领衔，新品密度或创历史之最",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C2027%25E5%25B9%25B4%25E4%25BA%25A7%25E5%2593%2581%25E7%25BA%25BF%25E5%2589%258D%25E7%259E%25BB-iphone-20%25E5%2591%25A8%25E5%25B9%25B4%25E7%2589%2588%25E4%25B8%258Eai%25E7%259C%25BC%25E9%2595%259C%25E9%25A2%2586%25E8%25A1%2594-%25E6%2596%25B0%25E5%2593%2581%25E5%25AF%2586%25E5%25BA%25A6%25E6%2588%2596%25E5%2588%259B%25E5%258E%2586%25E5%258F%25B2%25E4%25B9%258B%25E6%259C%2580%2far-AA2kEgcI&c=15877048848354609836&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 04:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "元旦假期Vlog神器! 小米AI眼镜Pro体验，第一视角创作新选择",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%2583%25E6%2597%25A6%25E5%2581%2587%25E6%259C%259Fvlog%25E7%25A5%259E%25E5%2599%25A8-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E4%25BD%2593%25E9%25AA%258C-%25E7%25AC%25AC%25E4%25B8%2580%25E8%25A7%2586%25E8%25A7%2592%25E5%2588%259B%25E4%25BD%259C%25E6%2596%25B0%25E9%2580%2589%25E6%258B%25A9%2far-AA2kE46W&c=10558680488271303749&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "视频大模型密集迭代 能力差距缩小竞争拐点隐现",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f9385c64acbac0085f8ae04687a&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-12-31%2fdoc-inkfyafu4951489.shtml&c=16834875227453511216&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-31 00:00",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "苹果火力全开!2027年新品大爆发:20周年iPhone、首款AI眼镜、桌面机器人齐上阵",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374f950ab24fdda1afbd71d48b54df&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C%25E7%2581%25AB%25E5%258A%259B%25E5%2585%25A8%25E5%25BC%2580-2027%25E5%25B9%25B4%25E6%2596%25B0%25E5%2593%2581%25E5%25A4%25A7%25E7%2588%2586%25E5%258F%2591-20%25E5%2591%25A8%25E5%25B9%25B4iphone-%25E9%25A6%2596%25E6%25AC%25BEai%25E7%259C%25BC%25E9%2595%259C-%25E6%25A1%258C%25E9%259D%25A2%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E9%25BD%2590%25E4%25B8%258A%25E9%2598%25B5%2far-AA2kD5Ur&c=9731980009360070361&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "12-30 23:47",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "从内容到AI，游戏行业的下一个增长锚点在哪？2026OEGC巨量引擎游戏大会给出新解法",
+    "url": "http://www.gamelook.com.cn/2026/12/610004/",
+    "source": "GameLook",
+    "time": "12-30 21:23",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "机器人/AI硬件": [
+   {
+    "beat": "机器人/AI硬件",
+    "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+    "url": "https://www.ithome.com/1/050/738.htm",
+    "source": "IT之家",
+    "time": "01-01 12:57",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "机器人/AI硬件",
+    "title": "特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”",
+    "url": "https://www.ithome.com/1/050/713.htm",
+    "source": "IT之家",
+    "time": "01-01 10:49",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "无人驾驶/低空/智慧出行": [],
+  "电商/直播/即时零售": [],
+  "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "游戏圈越来越乱！正品独游未发售，截胡的仿品 Steam 32万在线？",
+    "url": "http://www.gamelook.com.cn/2026/12/610154/",
+    "source": "GameLook",
+    "time": "12-31 12:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "独占全国超八成！广东游戏首破3000亿元大关，小游戏,出海双双破500亿！",
+    "url": "http://www.gamelook.com.cn/2026/12/610112/",
+    "source": "GameLook",
+    "time": "12-31 10:50",
+    "summary": "",
+    "grade": "C",
+    "local": true,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "226款国产7款进口游戏获版号：米哈游《雨之城》网易《风华决战》过审！",
+    "url": "http://www.gamelook.com.cn/2026/12/610145/",
+    "source": "GameLook",
+    "time": "12-31 10:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
+  "消费/以旧换新/新餐饮": []
+ },
+ "flash": [],
+ "stats": {
+  "ok": [
+   "IT之家(60)",
+   "GameLook(8)",
+   "HackerNews(4)",
+   "Bing新闻(9)"
+  ],
+  "fail": [
+   "36氪(no entries)"
+  ]
+ }
+}
