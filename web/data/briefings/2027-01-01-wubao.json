@@ -2,13 +2,112 @@
  "id": "2027-01-01-wubao",
  "title": "线口监测午报 · 2027年01月01日(周五)",
  "shift": "午报",
- "date": "2027-01-01 16:25",
+ "date": "2027-01-01 23:44",
  "docx": "../briefings/线口监测午报-2027-01-01.docx",
  "sections": {
   "AI/大模型": [
    {
     "beat": "AI/大模型",
-    "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
+    "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+    "url": "https://www.ithome.com/1/050/840.htm",
+    "source": "IT之家",
+    "time": "01-01 23:15",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
+    "url": "https://www.ithome.com/1/050/831.htm",
+    "source": "IT之家",
+    "time": "01-01 22:17",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+    "url": "https://www.ithome.com/1/050/822.htm",
+    "source": "IT之家",
+    "time": "01-01 21:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "source": "Hacker News",
+    "time": "01-01 20:46",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "source": "Hacker News",
+    "time": "01-01 20:02",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+    "url": "https://www.ithome.com/1/050/796.htm",
+    "source": "IT之家",
+    "time": "01-01 17:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
+    "url": "https://www.ithome.com/1/050/790.htm",
+    "source": "IT之家",
+    "time": "01-01 17:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删",
+    "url": "https://www.ithome.com/1/050/788.htm",
+    "source": "IT之家",
+    "time": "01-01 17:04",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+    "url": "https://www.ithome.com/1/050/784.htm",
+    "source": "IT之家",
+    "time": "01-01 16:24",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
     "url": "https://www.ithome.com/1/050/780.htm",
     "source": "IT之家",
     "time": "01-01 16:18",
@@ -30,120 +129,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-    "url": "https://www.ithome.com/1/050/766.htm",
-    "source": "IT之家",
-    "time": "01-01 14:37",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
-    "url": "https://www.ithome.com/1/050/761.htm",
-    "source": "IT之家",
-    "time": "01-01 14:02",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
-    "url": "https://www.ithome.com/1/050/743.htm",
-    "source": "IT之家",
-    "time": "01-01 13:19",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
-    "url": "https://www.ithome.com/1/050/732.htm",
-    "source": "IT之家",
-    "time": "01-01 12:15",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
-    "url": "https://www.ithome.com/1/050/731.htm",
-    "source": "IT之家",
-    "time": "01-01 12:02",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
-    "url": "https://www.ithome.com/1/050/721.htm",
-    "source": "IT之家",
-    "time": "01-01 11:28",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
-    "url": "https://www.ithome.com/1/050/719.htm",
-    "source": "IT之家",
-    "time": "01-01 11:09",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI眼镜路线生变：无屏无摄成新风口，2026年‘记忆型眼镜’杀出重围！",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122663047_122066679&c=6747499955592458244&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "01-01 08:25",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "极刻觅镜 | AI眼镜日报｜西班牙警示Meta屈光眼镜过热、荷兰法院禁止Meta在荷销售智能眼镜、工信部要求智能眼镜取得进网许可",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c9f66abf4a4db97ce63c51a35439&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
     "source": "Bing新闻",
-    "time": "01-01 08:25",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "source": "Hacker News",
-    "time": "01-01 06:05",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Humans will walk on the moon again before HS2 is finished",
-    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-    "source": "Hacker News",
-    "time": "01-01 03:26",
+    "time": "01-01 10:09",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -152,7 +141,7 @@
    {
     "beat": "AI/大模型",
     "title": "荷兰拒绝 AI 眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c9f66abf4a4db97ce63c51a35439&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 19:13",
     "summary": "",
@@ -163,7 +152,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜，能不能先把颜值搞上去？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c9f66abf4a4db97ce63c51a35439&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 19:09",
     "summary": "",
@@ -174,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-31%2fdoc-inkfyxmh8914634.shtml&c=15466434772676502442&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c9f66abf4a4db97ce63c51a35439&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-31%2fdoc-inkfyxmh8914634.shtml&c=15466434772676502442&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 11:10",
     "summary": "",
@@ -184,54 +173,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "EPIC中国李洁谈 UE 5.9 ：AI选择权交给开发者，UE页游已实现！",
-    "url": "http://www.gamelook.com.cn/2026/12/610069/",
-    "source": "GameLook",
-    "time": "12-31 09:35",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "苹果2027年产品线前瞻：iPhone 20周年版与AI眼镜领衔，新品密度或创历史之最",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C2027%25E5%25B9%25B4%25E4%25BA%25A7%25E5%2593%2581%25E7%25BA%25BF%25E5%2589%258D%25E7%259E%25BB-iphone-20%25E5%2591%25A8%25E5%25B9%25B4%25E7%2589%2588%25E4%25B8%258Eai%25E7%259C%25BC%25E9%2595%259C%25E9%25A2%2586%25E8%25A1%2594-%25E6%2596%25B0%25E5%2593%2581%25E5%25AF%2586%25E5%25BA%25A6%25E6%2588%2596%25E5%2588%259B%25E5%258E%2586%25E5%258F%25B2%25E4%25B9%258B%25E6%259C%2580%2far-AA2kEgcI&c=15877048848354609836&mkt=en-us",
+    "title": "极刻觅镜 | AI眼镜日报｜Rokid、李未可将亮相CES 2027，智能眼镜退出2027年国补",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c9f66abf4a4db97ce63c51a35439&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122257754_123023378&c=800648666700895744&mkt=en-us",
     "source": "Bing新闻",
-    "time": "12-31 04:20",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "元旦假期Vlog神器! 小米AI眼镜Pro体验，第一视角创作新选择",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E5%2585%2583%25E6%2597%25A6%25E5%2581%2587%25E6%259C%259Fvlog%25E7%25A5%259E%25E5%2599%25A8-%25E5%25B0%258F%25E7%25B1%25B3ai%25E7%259C%25BC%25E9%2595%259Cpro%25E4%25BD%2593%25E9%25AA%258C-%25E7%25AC%25AC%25E4%25B8%2580%25E8%25A7%2586%25E8%25A7%2592%25E5%2588%259B%25E4%25BD%259C%25E6%2596%25B0%25E9%2580%2589%25E6%258B%25A9%2far-AA2kE46W&c=10558680488271303749&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-31 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "视频大模型密集迭代 能力差距缩小竞争拐点隐现",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762f9752a497f9bb85b7953c81f47&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-12-31%2fdoc-inkfyafu4951489.shtml&c=16834875227453511216&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-31 00:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "苹果火力全开!2027年新品大爆发:20周年iPhone、首款AI眼镜、桌面机器人齐上阵",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3762fb9ab94602bb4a27e1651039d3&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25AC%25E5%258F%25B8%2f%25E8%258B%25B9%25E6%259E%259C%25E7%2581%25AB%25E5%258A%259B%25E5%2585%25A8%25E5%25BC%2580-2027%25E5%25B9%25B4%25E6%2596%25B0%25E5%2593%2581%25E5%25A4%25A7%25E7%2588%2586%25E5%258F%2591-20%25E5%2591%25A8%25E5%25B9%25B4iphone-%25E9%25A6%2596%25E6%25AC%25BEai%25E7%259C%25BC%25E9%2595%259C-%25E6%25A1%258C%25E9%259D%25A2%25E6%259C%25BA%25E5%2599%25A8%25E4%25BA%25BA%25E9%25BD%2590%25E4%25B8%258A%25E9%2598%25B5%2far-AA2kD5Ur&c=9731980009360070361&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-30 23:47",
+    "time": "12-31 11:10",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -241,10 +186,10 @@
   "机器人/AI硬件": [
    {
     "beat": "机器人/AI硬件",
-    "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
-    "url": "https://www.ithome.com/1/050/738.htm",
+    "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+    "url": "https://www.ithome.com/1/050/817.htm",
     "source": "IT之家",
-    "time": "01-01 12:57",
+    "time": "01-01 20:48",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -252,18 +197,63 @@
    },
    {
     "beat": "机器人/AI硬件",
-    "title": "特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”",
-    "url": "https://www.ithome.com/1/050/713.htm",
+    "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
+    "url": "https://www.ithome.com/1/050/811.htm",
     "source": "IT之家",
-    "time": "01-01 10:49",
+    "time": "01-01 19:24",
     "summary": "",
     "grade": "C",
     "local": false,
     "angle": ""
    }
   ],
-  "无人驾驶/低空/智慧出行": [],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+    "url": "https://www.ithome.com/1/050/843.htm",
+    "source": "IT之家",
+    "time": "01-01 23:34",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "电商/直播/即时零售": [
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "《跨境赌博防治条例》今日施行：明确境内远程投注涉赌，禁止为相关网站提供域名解析",
+    "url": "https://www.ithome.com/1/050/830.htm",
+    "source": "IT之家",
+    "time": "01-01 22:05",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "只赚回 0.006% 学费：“月入过万”直播骗局围猎中老年人，连环推销掏空退休金",
+    "url": "https://www.ithome.com/1/050/819.htm",
+    "source": "IT之家",
+    "time": "01-01 20:59",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "电商/直播/即时零售",
+    "title": "禁止中国相关机动车进入美国市场，中国机电商会坚决反对美《2026 年网联汽车安全法案》签署成法",
+    "url": "https://www.ithome.com/1/050/792.htm",
+    "source": "IT之家",
+    "time": "01-01 17:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "电商/直播/即时零售",
     "title": "“年入 500 万以内都是穷人”：7 万元“金字塔尖”直播课未达预期，学员跨省讨钱",
@@ -279,10 +269,21 @@
   "游戏/电竞/平台公司": [
    {
     "beat": "游戏/电竞/平台公司",
-    "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
-    "url": "https://www.ithome.com/1/050/764.htm",
+    "title": "让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps",
+    "url": "https://www.ithome.com/1/050/833.htm",
     "source": "IT之家",
-    "time": "01-01 14:32",
+    "time": "01-01 22:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "米哈游 UE5 奇幻游戏新作《源初之结》再释实机片段，暗藏《山海经》九尾狐彩蛋",
+    "url": "https://www.ithome.com/1/050/829.htm",
+    "source": "IT之家",
+    "time": "01-01 22:00",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -351,9 +352,9 @@
  "stats": {
   "ok": [
    "IT之家(60)",
-   "GameLook(8)",
+   "GameLook(7)",
    "HackerNews(4)",
-   "Bing新闻(10)"
+   "Bing新闻(9)"
   ],
   "fail": [
    "36氪(no entries)"
