@@ -2,10 +2,98 @@
  "id": "2027-01-02-wubao",
  "title": "线口监测午报 · 2027年01月02日(周六)",
  "shift": "午报",
- "date": "2027-01-02 15:46",
+ "date": "2027-01-02 22:23",
  "docx": "../briefings/线口监测午报-2027-01-02.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "Steam 平台 2026 年上架 3.6 万款新游创新高：同比增长 71%，使用生成式 AI 占比 44.4%",
+    "url": "https://www.ithome.com/1/050/998.htm",
+    "source": "IT之家",
+    "time": "01-02 21:10",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持，Find X9 系列后续跟进",
+    "url": "https://www.ithome.com/1/050/990.htm",
+    "source": "IT之家",
+    "time": "01-02 19:51",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位",
+    "url": "https://www.ithome.com/1/050/989.htm",
+    "source": "IT之家",
+    "time": "01-02 19:36",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+    "url": "https://www.ithome.com/1/050/986.htm",
+    "source": "IT之家",
+    "time": "01-02 19:22",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+    "url": "https://www.ithome.com/1/050/976.htm",
+    "source": "IT之家",
+    "time": "01-02 17:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+    "url": "https://www.ithome.com/1/050/969.htm",
+    "source": "IT之家",
+    "time": "01-02 16:54",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+    "url": "https://www.ithome.com/1/050/962.htm",
+    "source": "IT之家",
+    "time": "01-02 15:44",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+    "url": "https://www.ithome.com/1/050/961.htm",
+    "source": "IT之家",
+    "time": "01-02 15:38",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
@@ -41,7 +129,18 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+    "title": "极刻觅镜 | AI眼镜日报｜EMOTE面瘫评估眼镜、MemoSpace开发者招募与荷兰禁售Meta眼镜",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b390874f641467d8e7b9e9b291e2238&url=https%3a%2f%2fwww.sohu.com%2fa%2f1123045370_123023378&c=10894377611216719065&mkt=en-us",
+    "source": "Bing新闻",
+    "time": "01-02 13:33",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
     "url": "https://www.ithome.com/1/050/943.htm",
     "source": "IT之家",
     "time": "01-02 13:23",
@@ -63,76 +162,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
-    "url": "https://www.ithome.com/1/050/877.htm",
-    "source": "IT之家",
-    "time": "01-02 10:13",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
-    "url": "https://www.ithome.com/1/050/871.htm",
-    "source": "IT之家",
-    "time": "01-02 09:50",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
-    "url": "https://www.ithome.com/1/050/866.htm",
-    "source": "IT之家",
-    "time": "01-02 09:15",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
-    "url": "https://www.ithome.com/1/050/864.htm",
-    "source": "IT之家",
-    "time": "01-02 09:08",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
-    "url": "https://www.ithome.com/1/050/862.htm",
-    "source": "IT之家",
-    "time": "01-02 08:45",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
-    "url": "https://www.ithome.com/1/050/858.htm",
-    "source": "IT之家",
-    "time": "01-02 08:27",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
-    "url": "https://www.ithome.com/1/050/853.htm",
-    "source": "IT之家",
-    "time": "01-02 07:40",
+    "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+    "url": "https://spacexsi.com/legal/terms-of-service",
+    "source": "Hacker News",
+    "time": "01-02 05:44",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -162,17 +195,6 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "极刻觅镜 | AI眼镜日报｜EMOTE面瘫评估眼镜、MemoSpace开发者招募与荷兰禁售Meta眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1123045370_123023378&c=10894377611216719065&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "01-01 23:33",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "Ask HN: What tools are you using to avoid AI lock in?",
     "url": "https://news.ycombinator.com/item?id=51147014",
     "source": "Hacker News",
@@ -184,54 +206,10 @@
    },
    {
     "beat": "AI/大模型",
-    "title": "Ask HN: What career will you switch to when AI replaces developers?",
-    "url": "https://news.ycombinator.com/item?id=51146328",
-    "source": "Hacker News",
-    "time": "01-01 21:04",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
     "title": "极刻觅镜 | AI眼镜日报｜西班牙警示Meta屈光眼镜过热、荷兰法院禁止Meta在荷销售智能眼镜、工信部要求智能眼镜取得进网许可",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b390874f641467d8e7b9e9b291e2238&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
     "source": "Bing新闻",
     "time": "01-01 10:09",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "荷兰拒绝 AI 眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-31 19:13",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "AI眼镜，能不能先把颜值搞上去？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
-    "source": "Bing新闻",
-    "time": "12-31 19:09",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "AI/大模型",
-    "title": "Turn your Mermaid architecture into claymotion",
-    "url": "https://suvirbhargav.github.io/claymaid/",
-    "source": "Hacker News",
-    "time": "12-31 16:43",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -239,70 +217,71 @@
    }
   ],
   "机器人/AI硬件": [],
-  "无人驾驶/低空/智慧出行": [],
+  "无人驾驶/低空/智慧出行": [
+   {
+    "beat": "无人驾驶/低空/智慧出行",
+    "title": "8.99 万元：奇瑞 QQ3 新增 420km 智享版，搭载猎鹰 500 智驾",
+    "url": "https://www.ithome.com/1/050/970.htm",
+    "source": "IT之家",
+    "time": "01-02 16:58",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   }
+  ],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "米哈游重回全球抽卡手游收入榜首：《原神》《绝区零》包揽 12 月冠亚军，环比大涨 147% 和 450%",
+    "url": "https://www.ithome.com/1/050/999.htm",
+    "source": "IT之家",
+    "time": "01-02 21:20",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "用电脑“烤鸡”：极客玩家改造 RTX 5050“空气炸锅”主机，边玩游戏边给炸鸡保温",
+    "url": "https://www.ithome.com/1/050/995.htm",
+    "source": "IT之家",
+    "time": "01-02 20:45",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "无需越狱就能开启苹果 iOS 版微信灰度功能：开源工具 WCLab 因“强开”WeChat 云备份收到腾讯通知而下架",
+    "url": "https://www.ithome.com/1/050/982.htm",
+    "source": "IT之家",
+    "time": "01-02 18:21",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "时隔 24 年：动视游戏《辛普森：横冲直撞》重制版通过 ESRB 分级，登陆 PC 及主机平台",
+    "url": "https://www.ithome.com/1/050/978.htm",
+    "source": "IT之家",
+    "time": "01-02 17:39",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "唱跳 rap 打篮球：玩家将《NBA 2K》系列运球机制移植至《GTA6》游戏中",
     "url": "https://www.ithome.com/1/050/947.htm",
     "source": "IT之家",
     "time": "01-02 14:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领",
-    "url": "https://www.ithome.com/1/050/888.htm",
-    "source": "IT之家",
-    "time": "01-02 11:21",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "Steam 喜加一：策略游戏《犯罪现场清洁工：序章》下架前免费领",
-    "url": "https://www.ithome.com/1/050/873.htm",
-    "source": "IT之家",
-    "time": "01-02 09:56",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "2012 年开发至今：《上古卷轴 5》Skyblivion 大型游戏模组 3 月 20 日正式发布，用五代引擎重制四代体验",
-    "url": "https://www.ithome.com/1/050/872.htm",
-    "source": "IT之家",
-    "time": "01-02 09:51",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "GOG 喜加一：点击式冒险解谜游戏《Anna's Quest》免费领",
-    "url": "https://www.ithome.com/1/050/867.htm",
-    "source": "IT之家",
-    "time": "01-02 09:17",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站",
-    "url": "https://www.ithome.com/1/050/859.htm",
-    "source": "IT之家",
-    "time": "01-02 08:32",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -316,8 +295,8 @@
   "ok": [
    "IT之家(60)",
    "GameLook(0)",
-   "HackerNews(7)",
-   "Bing新闻(4)"
+   "HackerNews(6)",
+   "Bing新闻(2)"
   ],
   "fail": [
    "36氪(no entries)"
