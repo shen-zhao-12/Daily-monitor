@@ -2,7 +2,7 @@
  "id": "2027-01-02-wubao",
  "title": "线口监测午报 · 2027年01月02日(周六)",
  "shift": "午报",
- "date": "2027-01-02 22:23",
+ "date": "2027-01-02 23:15",
  "docx": "../briefings/线口监测午报-2027-01-02.docx",
  "sections": {
   "AI/大模型": [
@@ -130,7 +130,7 @@
    {
     "beat": "AI/大模型",
     "title": "极刻觅镜 | AI眼镜日报｜EMOTE面瘫评估眼镜、MemoSpace开发者招募与荷兰禁售Meta眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b390874f641467d8e7b9e9b291e2238&url=https%3a%2f%2fwww.sohu.com%2fa%2f1123045370_123023378&c=10894377611216719065&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3914a4c4b047d09b3796661e087494&url=https%3a%2f%2fwww.sohu.com%2fa%2f1123045370_123023378&c=10894377611216719065&mkt=en-us",
     "source": "Bing新闻",
     "time": "01-02 13:33",
     "summary": "",
@@ -207,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "极刻觅镜 | AI眼镜日报｜西班牙警示Meta屈光眼镜过热、荷兰法院禁止Meta在荷销售智能眼镜、工信部要求智能眼镜取得进网许可",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b390874f641467d8e7b9e9b291e2238&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3914a4c4b047d09b3796661e087494&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
     "source": "Bing新闻",
     "time": "01-01 10:09",
     "summary": "",
@@ -232,6 +232,17 @@
   ],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
+   {
+    "beat": "游戏/电竞/平台公司",
+    "title": "Steam Deck 玩家爱爬塔：《杀戮尖塔》登顶 2026 热玩游戏榜，《星露谷物语》《博德之门 3》《幻兽帕鲁》《赛博朋克 2077》紧随其后",
+    "url": "https://www.ithome.com/1/051/004.htm",
+    "source": "IT之家",
+    "time": "01-02 22:41",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "游戏/电竞/平台公司",
     "title": "米哈游重回全球抽卡手游收入榜首：《原神》《绝区零》包揽 12 月冠亚军，环比大涨 147% 和 450%",
