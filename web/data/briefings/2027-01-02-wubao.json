@@ -2,10 +2,32 @@
  "id": "2027-01-02-wubao",
  "title": "线口监测午报 · 2027年01月02日(周六)",
  "shift": "午报",
- "date": "2027-01-02 14:32",
+ "date": "2027-01-02 15:46",
  "docx": "../briefings/线口监测午报-2027-01-02.docx",
  "sections": {
   "AI/大模型": [
+   {
+    "beat": "AI/大模型",
+    "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+    "url": "https://www.ithome.com/1/050/952.htm",
+    "source": "IT之家",
+    "time": "01-02 14:50",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
+    "url": "https://www.ithome.com/1/050/949.htm",
+    "source": "IT之家",
+    "time": "01-02 14:26",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
    {
     "beat": "AI/大模型",
     "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
@@ -141,7 +163,7 @@
    {
     "beat": "AI/大模型",
     "title": "极刻觅镜 | AI眼镜日报｜EMOTE面瘫评估眼镜、MemoSpace开发者招募与荷兰禁售Meta眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b389a1a0d464fe5a31ee131f67f9901&url=https%3a%2f%2fwww.sohu.com%2fa%2f1123045370_123023378&c=10894377611216719065&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1123045370_123023378&c=10894377611216719065&mkt=en-us",
     "source": "Bing新闻",
     "time": "01-01 23:33",
     "summary": "",
@@ -174,7 +196,7 @@
    {
     "beat": "AI/大模型",
     "title": "极刻觅镜 | AI眼镜日报｜西班牙警示Meta屈光眼镜过热、荷兰法院禁止Meta在荷销售智能眼镜、工信部要求智能眼镜取得进网许可",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b389a1a0d464fe5a31ee131f67f9901&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1122685316_123023378&c=14840329537286628938&mkt=en-us",
     "source": "Bing新闻",
     "time": "01-01 10:09",
     "summary": "",
@@ -185,7 +207,7 @@
    {
     "beat": "AI/大模型",
     "title": "荷兰拒绝 AI 眼镜",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b389a1a0d464fe5a31ee131f67f9901&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DQNJ00&c=18205935413267763281&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 19:13",
     "summary": "",
@@ -196,9 +218,20 @@
    {
     "beat": "AI/大模型",
     "title": "AI眼镜，能不能先把颜值搞上去？",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b389a1a0d464fe5a31ee131f67f9901&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ab4626d64dda9ddf5bf7d6225c0f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A0DOJU00&c=6320287386850239040&mkt=en-us",
     "source": "Bing新闻",
     "time": "12-31 19:09",
+    "summary": "",
+    "grade": "C",
+    "local": false,
+    "angle": ""
+   },
+   {
+    "beat": "AI/大模型",
+    "title": "Turn your Mermaid architecture into claymotion",
+    "url": "https://suvirbhargav.github.io/claymaid/",
+    "source": "Hacker News",
+    "time": "12-31 16:43",
     "summary": "",
     "grade": "C",
     "local": false,
@@ -206,19 +239,7 @@
    }
   ],
   "机器人/AI硬件": [],
-  "无人驾驶/低空/智慧出行": [
-   {
-    "beat": "无人驾驶/低空/智慧出行",
-    "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
-    "url": "https://www.ithome.com/1/050/843.htm",
-    "source": "IT之家",
-    "time": "01-01 23:34",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   }
-  ],
+  "无人驾驶/低空/智慧出行": [],
   "电商/直播/即时零售": [],
   "游戏/电竞/平台公司": [
    {
@@ -286,28 +307,6 @@
     "grade": "C",
     "local": false,
     "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "微软 XBOX CEO 夏尔马：去年 12 月诞生的新游戏，数量或超 2026 年前历史总和",
-    "url": "https://www.ithome.com/1/050/849.htm",
-    "source": "IT之家",
-    "time": "01-02 07:21",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
-   },
-   {
-    "beat": "游戏/电竞/平台公司",
-    "title": "运营超 17 年，NCSoft 经典游戏《永恒之塔》北美服将于 1 月 19 日停运",
-    "url": "https://www.ithome.com/1/050/847.htm",
-    "source": "IT之家",
-    "time": "01-02 07:00",
-    "summary": "",
-    "grade": "C",
-    "local": false,
-    "angle": ""
    }
   ],
   "消费/以旧换新/新餐饮": []
@@ -317,7 +316,7 @@
   "ok": [
    "IT之家(60)",
    "GameLook(0)",
-   "HackerNews(6)",
+   "HackerNews(7)",
    "Bing新闻(4)"
   ],
   "fail": [
